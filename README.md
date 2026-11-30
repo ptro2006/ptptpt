@@ -227,6 +227,47 @@ In de les heb ik een zelfevaluatieformulier ingevuld en de schetsoefeningen van 
 <img width="192" height="131" alt="WhatsApp Image 2026-11-27 at 12 32 31" src="https://github.com/user-attachments/assets/e79f9f65-b286-4927-bc17-3d387ce41f51" />
 <img width="135" height="184" alt="WhatsApp Image 2026-11-27 at 12 32 13" src="https://github.com/user-attachments/assets/c32a3f6b-40ed-4563-bf29-38a3211450e2" />
 
+<h2> Zondag 29 November </h2>
+Omdat ik al echt een tijdje heel erg twijfel over wat ik met mijn design moet, ook qua accessibility (omdat het idee wat ik nu heb niet mega accessible is) heb ik een nieuwe versie van mijn idee bedacht. 
+
+Om duidelijk te maken waarom ik dit doe, ga ik hier uitleggen wat precies mijn oude idee was want ik weet eigenlijk niet meer of ik het eerder al duidelijk heb uitgelegd:
+Oude idee, light mode dark mode, op allebei 3 album covers met lyrics en de naam van de artiest en het liedje erbij, een img op de achtergrond die mee verandert met de mode (dus light of dark). De covers/liedjes veranderen dan ook in de dark/light mode. Maar dit was niet accessible want dan zouden mensen die moeite hebben met bijvoorbeeld op 1 van de modes lezen (te licht/te donker). En ook te moeilijk denk ik. Tekst laten veranderen in dark/light mode lijkt me lastig, als het uberhaupt al kan (anders had je screenshots kunnen maken van de tekst misschien, bg weghalen en dan, maar alsnog, het blijft lastig). Ook was ik niet blij met de layout van de pagina. In een vlak heb je 3 covers onder elkaar met tekst en dan een bg img. Het voelde te simpel, misschien is simpel wat ik nodig heb maar dan heb ik liever dat ik het iets moeilijker maak voor mezelf.
+
+Mijn nieuwe idee kreeg ik eigenlijk net voordat ik ging slapen dus heb ik snel een schets gemaakt op mijn telefoon en later een betere schets gemaakt. Schets voor telefoon en desktop.
+
+<img width="204" height="153" alt="WhatsApp Image 2026-11-30 at 11 58 44 (1)" src="https://github.com/user-attachments/assets/bbd779a3-cf51-437f-8b87-bcdae6951e8b" />
+<img width="153" height="204" alt="WhatsApp Image 2026-11-30 at 11 58 44" src="https://github.com/user-attachments/assets/0abf41d7-63b3-49ec-90f0-9001ede7746f" />
+<img width="192" height="137" alt="WhatsApp Image 2026-11-30 at 20 32 25" src="https://github.com/user-attachments/assets/5f13599e-f4dc-43c1-9ea5-fede2b9a2550" />
+<img width="160" height="204" alt="WhatsApp Image 2026-11-30 at 20 32 44" src="https://github.com/user-attachments/assets/95d6ea81-f1bb-43a9-a0e6-4913376f7192" />
+
+Dit idee is dan dat ik twee rijen met covers onder elkaar heb (die eerst dus op de dark en light mode zouden gaan) en dan de lyrics en naam van het liedje weer ernaast, en je zou kunnen scrollen. 
+
+<h2> Maandag 30 november </h2>
+Om meteen met het nieuwe idee aan de slag te gaan heb ik overlegd met de vriendin die mij helpt met coderen, over of het haalbaar is en wat de beste manier is om het idee in code uit te werken. De twee kolommen onder elkaar zetten is mogelijk, met de meerdere plaatjes. Ze zei alleen dat voor het scrollen ik javascript zou moeten gebruiken en uhm, dat vind ik zelf iets te ambitieus, want ik heb dat vorig jaar een klein beetje moeten doen en ik snapte er helemaal niks van. Ik heb al veel moeite met html en css.
+Dus heb ik geprobeerd het idee WEER aan te passen. En toen ben ik weer op een heel nieuw idee gekomen. Waarbij ik meerdere pagina's maak, en ik buttons maak in de vorm van symbolen naar de pagina's. Die symbolen komen dan te staan op een soort, ja beginscherm.
+MAAR omdat ik niet weet of dit haalbaar is maak ik een hele simpele versie (echt de basis), waarin ik ook de de dingen die ik nu in de header heb staan verwerk. Ik pas min of meer dit design een beetje aan. Ik weet echt nog niet wat ik moet met de versie voor op de telefoon. Het is heel moeilijk om alles groot genoeg te maken zodat mensen alles kunnen lezen en goed op knoppen kunnen klikken (finger-friendly) en het visueel er ook nog goed uitziet. En dat ook daadwerkelijk uitwerken in code is echt heel lastig.
+
+<img width="204" height="190" alt="WhatsApp Image 2026-11-30 at 20 33 49" src="https://github.com/user-attachments/assets/bb94dbe7-44aa-48af-80c9-810a97178181" />
+Mijn idee was eerst om verschillende symbolen te doen of album covers maar een knop maken van een album cover zou verwarrend zijn want dan kan de gebruiker ook denken dat de rest van de covers knoppen zijn, ik moet wel consistent blijven met de vorm van knoppen. Dus dahct ik verschillende symbolen maar dan had ik een maantje voor donkere covers en een zonnetje voor lichte covers maar dat zou weer verwarrend kunnen zijn omdat het symbolen zijn die worden gebruikt om dark en light mode aan te geven. En straks dat bezoekers dan denken dat het een grote knop is om van mode te switchen (ik denk niet dat de bezoekers dom zijn maar zo kan het overkomen en ik wil verwarring voorkomen).
+
+
+Verder heb ik in de les een opdracht gemaakt samen met Liz en Thanja (vriendin die helpt met coderen). Deze opdracht ging over cookies en ik moet zeggen dat ik zelf altijd al op 'alleen noodzakelijk cookies' of 'weiger cookies' klik, na leren over dark patterns vorig jaar bij wijzer op het web, maar deze opdracht nog steeds best wel leerzaam vond. Ik lees nooit echt welke informatie er bij de cookies staan, maar dat heb ik voor deze opdracht wel gedaan en je kan best veel leren over wat er precies met je data wordt gedaan door de informatie die bij de cookies staat te lezen.
+
+<img width="193" height="136" alt="WhatsApp Image 2026-11-30 at 20 33 01" src="https://github.com/user-attachments/assets/1aae33b0-b9ec-4f78-a2ec-5124712418ce" />
+
+In de les heb ik ook een 'slecht formulier' op mijn website gezet en getest of deze het deed. In deze sprint moet ik een formulier in de website verwerken en dus van het slechte formulier een oke of zelfs goed formulier maken. Kijk als ik zelf mag weten wat ik met dat formulier doe (ik heb de opdracht nog niet gelezen) dan zou ik zeggen, zet song recs in dat formulier voor mij. Maar dat is mijn idee nu, ik weet niet echt wat de opdracht is. Het lijkt mij verstandig als ik een lijst maak van alles wat ik moet doen.
+
+<img width="94" height="204" alt="WhatsApp Image 2026-11-30 at 12 55 32" src="https://github.com/user-attachments/assets/33e326df-10e4-4e61-ae76-37a74cecee11" />
+<img width="137" height="71" alt="Scherm­afbeelding 2026-11-09 om 13 29 44" src="https://github.com/user-attachments/assets/aadf7fae-7db7-40ec-a0af-15514f76a4b5" />
+
+
+
+
+
+
+
+
+
 
 
 
