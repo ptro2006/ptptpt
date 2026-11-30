@@ -117,3 +117,9 @@ section {
   font-weight: 400;
   font-style: normal;
 }
+
+/*@media screen {
+  img {
+    width: 90vw;
+  }
+}
