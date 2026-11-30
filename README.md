@@ -102,6 +102,14 @@ Ik ben zelfstandig ook nog verder gegaan met werken en ik heb de dark en light c
 <img width="680" height="348" alt="Scherm­afbeelding 2026-11-20 om 16 16 59" src="https://github.com/user-attachments/assets/44164ca5-ace2-4dee-84f4-bbf2dc9c38d3" />
 <img width="690" height="367" alt="Scherm­afbeelding 2026-11-20 om 16 17 10" src="https://github.com/user-attachments/assets/fcbdc217-868b-4001-9864-8b0dda9af3e3" />
 
+Ook heb ik nog kleurenpalletten gemaakt en gebrainstormed over wat ik kan doen voor de achtergrond voor de dark en light mode en de inspiratie daarvoor heb ik dan van musicvideos gepakt (letterlijk screenshots van de music videos). Ik heb de kleurenpalleten van de screenshots van de music video gepakt.
+Het tweede kleurenpallet heb ik uiteindelijk gecombineerd met een ander kleurenpallet om er 1 van te maken.
+
+<img width="141" height="64" alt="Scherm­afbeelding 2026-11-20 om 21 05 25" src="https://github.com/user-attachments/assets/2d48de21-5299-4fe6-bef0-2d24e09f97f9" />
+<img width="140" height="59" alt="Scherm­afbeelding 2026-11-20 om 21 07 07" src="https://github.com/user-attachments/assets/25425148-93b5-4b5b-bc3a-3fa889ad5cc8" />
+
+
+
 Check-out : Welke feedback heb je gehad?
 Dat het idee gemaakt kan worden, dat het haalbaar is en dat ik een filmpje kan toevoegen of geluid. En dat het idee van de stijl/vibe er al is maar ik nog moet kijken hoe ik dit ga laten zien op mijn digital garden zelf en ga combineren met met de muziek (en kleuren en lettertype), dat het allemaal bij elkaar past.
 
@@ -193,120 +201,43 @@ Omdat ik er echt niet uitkwam heb ik bijna alles uit de css gehaald en langzaam 
 <img width="140" height="68" alt="Scherm­afbeelding 2026-11-26 om 22 40 24" src="https://github.com/user-attachments/assets/66e5f8a0-6ed5-4ae3-b026-e3d9bd83711d" />
 
 
+Ik was begonnen met alles weer terug in de css zetten toen een vriendin langskwam om mij te helpen. Die had meteen het probleem gevonden met de afbeeldingen, ze stonden op display:fixed en zo ging het fout. Ze heeft mij geholpen met dit fixen en voor de rest uitgelegd hoe ik de lyrics kon verplaatsen omdat die ook niet op de goede plek zaten. Het lijkt nu door die aanpassingen iets meer op het plaatje dat ik in mijn hoofd had van wat ik wilde maken.
+
+<img width="142" height="70" alt="Scherm­afbeelding 2026-11-27 om 08 17 59" src="https://github.com/user-attachments/assets/ca512cab-bfc0-4ffc-b432-f50126a77abf" />
 
 
-html {
-  color-scheme: light dark;
-  --mainbackground: light-dark(#d9b0c6, #533c73);
-  --color: light-dark(#71d9d9, #578bf2);
-  --header: light-dark(rgb(160, 160, 160), black);
-  --headertext: light-dark(black, white);
-  --headerborder: light-dark(rgb(234, 165, 177), rgb(75, 0, 128));
-}
 
-html:has([value="light"]:checked) {
-  color-scheme: light;
-}
+<h2> Vrijdag 27 November </h2>
 
-html:has([value="dark"]:checked) {
-  color-scheme: dark;
-}
+Ik heb nog het andere lettertype wat ik had gevonden snel uitgeprobeerd, alleen het was een beetje helemaal in elkaar gedrukt en ik wist zo snel niet hoe ik dat kon veranderen.
+Ook heb ik nog de kleur van de tekst en de achtergrond nog een paar keer verandert omdat ik er niet blij mee was, en uiteindelijk nog steeds niet. Het past niet bij die afbeeldingen die ik had verzamelt en voor die sfeer wil ik wel gaan. Ik kan kijken of ik een gradient kan toevoegen, maar het liefst wil ik gewoon een afbeelding op de achtergrond, die verandert als je switched van dark naar light mode en andersom.
+Ik had de kleuren paars en geel geprobeerd voor light mode omdat het complementaire kleuren zijn en de achtergrondkleur van de main ook paars was en ik dacht dat dat beter zou passen dan het roze of het paarse. En de roze en blauwe kleuren heb ik uit mijn kleurenpalleten die ik had gemaakt.
 
-/**************************
-* MARK: Algemene Styling
-**************************/
+<img width="69" height="53" alt="Scherm­afbeelding 2026-11-27 om 08 10 08" src="https://github.com/user-attachments/assets/1f13285f-c539-4222-b1ce-54f84e715d17" />
+<img width="41" height="29" alt="Scherm­afbeelding 2026-11-27 om 08 13 05" src="https://github.com/user-attachments/assets/d627724e-b121-49a5-b08c-757ffb2e7383" />
 
-*,
-*::after,
-*::before {
-  box-sizing: border-box;
-}
+<img width="143" height="71" alt="Scherm­afbeelding 2026-11-27 om 08 17 40" src="https://github.com/user-attachments/assets/4a55f420-3567-40a2-9b14-6820db7c7022" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-11-27 om 08 19 31" src="https://github.com/user-attachments/assets/c2a0b84c-6399-47d2-ac4e-9294eab3a7d2" />
+<img width="142" height="70" alt="Scherm­afbeelding 2026-11-27 om 08 17 59" src="https://github.com/user-attachments/assets/e2c73e0c-9003-41c5-bd66-1fe15ac22d7b" />
 
-main {
-  width: 100%;
-  max-width: 40em;
-  padding: 20px;
-  margin: auto;
-  background-color: var(--mainbackground);
-  border-style: solid;
-  border-radius: 12px;
-  border-color: white;
-  display: flex;
-  align-items: left;
-  flex-direction: column;
-}
+In de les heb ik een zelfevaluatieformulier ingevuld en de schetsoefeningen van retrospect 1 gedaan. In het zelfevalutieformulier was ik niet heel positief omdat ik op dit moment gewoon absoluut niet blij ben met wat ik nu heb, maar dat geeft alleen maar meer motivatie om een manier uit te zoeken om het wel zo te krijgen zoals ik wil. Titel van dat metafoor is mijn tijdelijke ondergang btw.
 
-img {
-  max-width: 100%;
-  width: 10em;
-  height: auto;
-  position: fixed;
-}
+<img width="200" height="150" alt="WhatsApp Image 2026-11-27 at 12 32 04" src="https://github.com/user-attachments/assets/8665a634-b6e2-45c5-a61b-e709077c9656" />
+<img width="184" height="131" alt="WhatsApp Image 2026-11-27 at 12 32 46" src="https://github.com/user-attachments/assets/e7382e5f-6c30-4530-afa0-962050cb4627" />
+<img width="192" height="131" alt="WhatsApp Image 2026-11-27 at 12 32 31" src="https://github.com/user-attachments/assets/e79f9f65-b286-4927-bc17-3d387ce41f51" />
+<img width="135" height="184" alt="WhatsApp Image 2026-11-27 at 12 32 13" src="https://github.com/user-attachments/assets/c32a3f6b-40ed-4563-bf29-38a3211450e2" />
 
-body {
-  font-family: "MedievalSharp", system-ui;
-  color: var(--color);
-}
 
-/**************************
-* MARK: Header
-**************************/
 
-header {
-  background-color: var(--header);
-  color: var(--headertext);
-  border: 5px;
-  border-style: solid;
-  border-color: var(--headerborder);
-  border-radius: 10px;
-  padding-top: 10px;
-  padding-bottom: 25px;
-  padding-left: 25px;
-  padding-right: 25px;
-}
 
-/**************************
-* MARK: Footer
-**************************/
 
-/*footer {
-} */
 
-/**************************
-* MARK: Main
-**************************/
 
-h1 {
-  /*text-align: center;*/
-  color: var(--color);
-}
 
-h2 {
-  font-size: 2em;
-  /*text-align: left; */
-  margin: 200px;
-}
 
-p {
-  font-size: 1em;
-  text-align: right;
-}
 
-/**************************
-* MARK: Section ...
-**************************/
 
-.blaka-hollow-regular {
-  font-family: "Blaka Hollow", system-ui;
-  font-weight: 100;
-  font-style: normal;
-}
 
-.medievalsharp-regular {
-  font-family: "MedievalSharp", cursive;
-  font-weight: 400;
-  font-style: normal;
-}
 
 
 
