@@ -266,6 +266,14 @@ In de les heb ik ook een 'slecht formulier' op mijn website gezet en getest of d
 
 Voor mij is het heel lastig om hulp te vragen aan docenten, omdat ik me echt schaam voor mijn ideeën, zeker als het gaat om zo iets persoonlijks als dit. Waarom heb ik dit onderwerp gekozen? Goede vraag. Maar daarom vraag ik dus veel hulp aan die vriendin van mij, zij weet aardig wat over coderen en legt het uit op een manier waarop ik het snap en ook zelf ideeën krijg voor wat ik zou kunnen doen met de code om de website er zo uit te laten zien zoals ik wil. 
 
+Verder heb ik ook nog van de 'learning log' en 'home' linkjes knoppen gemaakt omdat ik die linkjes echt heel lelijk vond staan (zelfs in de footer). Ze vallen nu minder op en passen meer bij de stijl die ik nu heb.
+
+<img width="103" height="53" alt="Scherm­afbeelding 2026-11-30 om 22 36 43" src="https://github.com/user-attachments/assets/96d39e88-c44b-4f2c-9ad6-9a98aec93e65" />
+<img width="104" height="54" alt="Scherm­afbeelding 2026-11-30 om 22 36 37" src="https://github.com/user-attachments/assets/e0c3d1b7-44e8-4e89-945b-45868f88b769" />
+
+
+
+
 
 
 
