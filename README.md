@@ -250,6 +250,10 @@ MAAR omdat ik niet weet of dit haalbaar is maak ik een hele simpele versie (echt
 <img width="204" height="190" alt="WhatsApp Image 2026-11-30 at 20 33 49" src="https://github.com/user-attachments/assets/bb94dbe7-44aa-48af-80c9-810a97178181" />
 Mijn idee was eerst om verschillende symbolen te doen of album covers maar een knop maken van een album cover zou verwarrend zijn want dan kan de gebruiker ook denken dat de rest van de covers knoppen zijn, ik moet wel consistent blijven met de vorm van knoppen. Dus dahct ik verschillende symbolen maar dan had ik een maantje voor donkere covers en een zonnetje voor lichte covers maar dat zou weer verwarrend kunnen zijn omdat het symbolen zijn die worden gebruikt om dark en light mode aan te geven. En straks dat bezoekers dan denken dat het een grote knop is om van mode te switchen (ik denk niet dat de bezoekers dom zijn maar zo kan het overkomen en ik wil verwarring voorkomen).
 
+Dus heb ik gekozen in mijn schets voor sterren en dan krijgen ze allemaal een andere kleur. Sterren omdat ik sinds ik jong was al van de maan en sterren hield (bij natuurkunde leren over sterren is een ander verhaal) en deze dus ook echt een deel van mij uitmaken. De tekeningen die ik vroegen maakte, op schriften, in mijn kamer, overal heb ik sterren. Dat is de reden dus. En ik heb ook nog proberen mijn vogel erin te verwerken omdat ze mijn alles is. Op de manier dat er een tekstbubbeltje bij haar staat en daarin de uitleg staat over waar de knoppen voor zijn of gewoon simpel een leuke tekst, want ja ze is schattig). Dit zou ik gewoon een deel van de achtergrond maken, denk ik. Maar het kan ook zijn dat hij dan te groot wordt op mobiel en dat wil ik ook niet. Natuurlijk zijn geen van deze elementen verplicht, ze zouden alleen nog een deel van mij toevoegen aan het design. Alleen voor de hoeveelheid tijd die ik nu heb. Weet ik niet of het haalbaar is, ik denk het eerlijk gezegd niet. Maar ik denk er wel heel erg overna, over mijn opties en wat misschien visueel interessant zou kunnen zijn en hoe ik veel van mezelf in de website kan stoppen qua kleuren, vormen, etcetc.
+
+<img width="204" height="146" alt="WhatsApp Image 2026-11-30 at 20 33 31" src="https://github.com/user-attachments/assets/c2eaf7e8-f497-4c7a-a442-ef53aadd0a22" />
+
 
 Verder heb ik in de les een opdracht gemaakt samen met Liz en Thanja (vriendin die helpt met coderen). Deze opdracht ging over cookies en ik moet zeggen dat ik zelf altijd al op 'alleen noodzakelijk cookies' of 'weiger cookies' klik, na leren over dark patterns vorig jaar bij wijzer op het web, maar deze opdracht nog steeds best wel leerzaam vond. Ik lees nooit echt welke informatie er bij de cookies staan, maar dat heb ik voor deze opdracht wel gedaan en je kan best veel leren over wat er precies met je data wordt gedaan door de informatie die bij de cookies staat te lezen.
 
@@ -259,6 +263,10 @@ In de les heb ik ook een 'slecht formulier' op mijn website gezet en getest of d
 
 <img width="94" height="204" alt="WhatsApp Image 2026-11-30 at 12 55 32" src="https://github.com/user-attachments/assets/33e326df-10e4-4e61-ae76-37a74cecee11" />
 <img width="58" height="13" alt="Scherm­afbeelding 2026-11-30 om 22 01 10" src="https://github.com/user-attachments/assets/6ffc7ad0-3777-4b62-8a5a-49cd5c2b8083" />
+
+Voor mij is het heel lastig om hulp te vragen aan docenten, omdat ik me echt schaam voor mijn ideeën, zeker als het gaat om zo iets persoonlijks als dit. Waarom heb ik dit onderwerp gekozen? Goede vraag. Maar daarom vraag ik dus veel hulp aan die vriendin van mij, zij weet aardig wat over coderen en legt het uit op een manier waarop ik het snap en ook zelf ideeën krijg voor wat ik zou kunnen doen met de code om de website er zo uit te laten zien zoals ik wil. 
+
+
 
 
 
