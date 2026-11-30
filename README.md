@@ -255,10 +255,12 @@ Verder heb ik in de les een opdracht gemaakt samen met Liz en Thanja (vriendin d
 
 <img width="193" height="136" alt="WhatsApp Image 2026-11-30 at 20 33 01" src="https://github.com/user-attachments/assets/1aae33b0-b9ec-4f78-a2ec-5124712418ce" />
 
-In de les heb ik ook een 'slecht formulier' op mijn website gezet en getest of deze het deed. In deze sprint moet ik een formulier in de website verwerken en dus van het slechte formulier een oke of zelfs goed formulier maken. Kijk als ik zelf mag weten wat ik met dat formulier doe (ik heb de opdracht nog niet gelezen) dan zou ik zeggen, zet song recs in dat formulier voor mij. Maar dat is mijn idee nu, ik weet niet echt wat de opdracht is. Het lijkt mij verstandig als ik een lijst maak van alles wat ik moet doen.
+In de les heb ik ook een 'slecht formulier' op mijn website gezet en getest of deze het deed. Hij deed het. In deze sprint moet ik een formulier in de website verwerken en dus van het slechte formulier een oke of zelfs goed formulier maken. Kijk als ik zelf mag weten wat ik met dat formulier doe (ik heb de opdracht nog niet gelezen) dan zou ik zeggen, zet song recs in dat formulier voor mij. Maar dat is mijn idee nu, ik weet niet echt wat de opdracht is. Het lijkt mij verstandig als ik een lijst maak van alles wat ik moet doen.
 
 <img width="94" height="204" alt="WhatsApp Image 2026-11-30 at 12 55 32" src="https://github.com/user-attachments/assets/33e326df-10e4-4e61-ae76-37a74cecee11" />
-<img width="137" height="71" alt="Scherm­afbeelding 2026-11-09 om 13 29 44" src="https://github.com/user-attachments/assets/aadf7fae-7db7-40ec-a0af-15514f76a4b5" />
+<img width="58" height="13" alt="Scherm­afbeelding 2026-11-30 om 22 01 10" src="https://github.com/user-attachments/assets/6ffc7ad0-3777-4b62-8a5a-49cd5c2b8083" />
+
+
 
 
 
