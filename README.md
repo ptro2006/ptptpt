@@ -271,6 +271,30 @@ Verder heb ik ook nog van de 'learning log' en 'home' linkjes knoppen gemaakt om
 <img width="103" height="53" alt="Scherm­afbeelding 2026-11-30 om 22 36 43" src="https://github.com/user-attachments/assets/96d39e88-c44b-4f2c-9ad6-9a98aec93e65" />
 <img width="104" height="54" alt="Scherm­afbeelding 2026-11-30 om 22 36 37" src="https://github.com/user-attachments/assets/e0c3d1b7-44e8-4e89-945b-45868f88b769" />
 
+<h2> Dinsdag 1 December </h2>
+Vandaag heb ik het practicum formulieren gedaan. Ik heb alle stappen gevolgd en vervolgens nog een paar aanpassingen gedaan (kleur, stijl/dikte van de border, margin, padding). Ik had eigenlijk tussendoor de kleuren ook al verandert daarom had ik op een gegeven moment toen de --highlight-valid enzo werden toegevoegd ik even vastliep. Ik heb gekozen om het eerst in codepen te maken en later toe te voegen aan mijn website, omdat ik niet weet of ik dat oude 'slechte' formulier dan moet vervangen of het niet weghalen maar aanpassen. Ik heb voor nu aan klasgenoten gevraagd of zij weten wat we ermee moeten doen en als zij het niet weten vraag ik het morgen in de les. Ik heb terwijl ik bezig was screenshots gemaakt:
+
+<img width="114" height="42" alt="Scherm­afbeelding 2026-12-01 om 14 55 15" src="https://github.com/user-attachments/assets/6a705f22-0a0a-4636-bb8e-c5acae2bc2d4" />
+<img width="111" height="60" alt="Scherm­afbeelding 2026-12-01 om 14 58 47" src="https://github.com/user-attachments/assets/fd5acb34-0929-4701-ac8f-6bf58c525a23" />
+<img width="27" height="50" alt="Scherm­afbeelding 2026-12-01 om 14 59 40" src="https://github.com/user-attachments/assets/d5ab51bf-ffed-4ecd-84a0-ac884248a894" />
+<img width="127" height="50" alt="Scherm­afbeelding 2026-12-01 om 15 16 20" src="https://github.com/user-attachments/assets/5839c473-22d9-41ae-b7b6-66ab03c33e78" />
+<img width="114" height="62" alt="Scherm­afbeelding 2026-12-01 om 15 24 46" src="https://github.com/user-attachments/assets/56f0138c-2305-4857-b977-82a01987e0c9" />
+<img width="49" height="35" alt="Scherm­afbeelding 2026-12-01 om 15 26 06" src="https://github.com/user-attachments/assets/ef1406c1-5213-4f1b-a4fc-0a722d878b17" />
+<img width="114" height="66" alt="Scherm­afbeelding 2026-12-01 om 15 47 00" src="https://github.com/user-attachments/assets/0442bb2e-0781-48c1-aa28-24184554c765" />
+<img width="97" height="32" alt="Scherm­afbeelding 2026-12-01 om 15 59 20" src="https://github.com/user-attachments/assets/4ebabccf-8cba-4f24-ba85-5dc9dfcb406d" />
+<img width="62" height="31" alt="Scherm­afbeelding 2026-12-01 om 16 04 09" src="https://github.com/user-attachments/assets/2c4ff047-b4a6-4971-ae7f-5125bed11866" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-01 om 18 02 46" src="https://github.com/user-attachments/assets/1a8c8cb3-13b8-4623-9a52-6e9606f78295" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
