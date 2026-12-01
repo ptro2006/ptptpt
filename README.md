@@ -284,6 +284,8 @@ Vandaag heb ik het practicum formulieren gedaan. Ik heb alle stappen gevolgd en 
 <img width="97" height="32" alt="Scherm­afbeelding 2026-12-01 om 15 59 20" src="https://github.com/user-attachments/assets/4ebabccf-8cba-4f24-ba85-5dc9dfcb406d" />
 <img width="62" height="31" alt="Scherm­afbeelding 2026-12-01 om 16 04 09" src="https://github.com/user-attachments/assets/2c4ff047-b4a6-4971-ae7f-5125bed11866" />
 
+Ik heb vandaag ook van het huiswerk nog de twee artikelen gelezen en de 2 talks bekeken.
+
 
 
 
