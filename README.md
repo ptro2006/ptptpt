@@ -272,7 +272,7 @@ Verder heb ik ook nog van de 'learning log' en 'home' linkjes knoppen gemaakt om
 <img width="104" height="54" alt="Scherm­afbeelding 2026-11-30 om 22 36 37" src="https://github.com/user-attachments/assets/e0c3d1b7-44e8-4e89-945b-45868f88b769" />
 
 <h2> Dinsdag 1 December </h2>
-Vandaag heb ik het practicum formulieren gedaan. Ik heb alle stappen gevolgd en vervolgens nog een paar aanpassingen gedaan (kleur, stijl/dikte van de border, margin, padding). Ik had eigenlijk tussendoor de kleuren ook al verandert daarom had ik op een gegeven moment toen de --highlight-valid enzo werden toegevoegd ik even vastliep. Ik heb gekozen om het eerst in codepen te maken en later toe te voegen aan mijn website, omdat ik niet weet of ik dat oude 'slechte' formulier dan moet vervangen of het niet weghalen maar aanpassen. Ik heb voor nu aan klasgenoten gevraagd of zij weten wat we ermee moeten doen en als zij het niet weten vraag ik het morgen in de les. Ik heb terwijl ik bezig was screenshots gemaakt:
+Vandaag heb ik het practicum formulieren gedaan. Ik heb alle stappen gevolgd en vervolgens nog een paar aanpassingen gedaan (kleur, stijl/dikte van de border, margin, padding). Ik had eigenlijk tussendoor de kleuren ook al verandert daarom had ik op een gegeven moment toen de --highlight-valid enzo werden toegevoegd ik even vastliep. Ik heb voor de verschillende borderstyles op w3 school gekeken maar ik wist dat dashed een stijl was, ik wilde alleen weten welke opties ik nog meer had. Ik heb gekozen om het eerst in codepen te maken en later toe te voegen aan mijn website, omdat ik niet weet of ik dat oude 'slechte' formulier dan moet vervangen of het niet weghalen maar aanpassen. Ik heb voor nu aan klasgenoten gevraagd of zij weten wat we ermee moeten doen en als zij het niet weten vraag ik het morgen in de les. Ik heb terwijl ik bezig was screenshots gemaakt:
 
 <img width="114" height="42" alt="Scherm­afbeelding 2026-12-01 om 14 55 15" src="https://github.com/user-attachments/assets/6a705f22-0a0a-4636-bb8e-c5acae2bc2d4" />
 <img width="111" height="60" alt="Scherm­afbeelding 2026-12-01 om 14 58 47" src="https://github.com/user-attachments/assets/fd5acb34-0929-4701-ac8f-6bf58c525a23" />
@@ -283,7 +283,7 @@ Vandaag heb ik het practicum formulieren gedaan. Ik heb alle stappen gevolgd en 
 <img width="114" height="66" alt="Scherm­afbeelding 2026-12-01 om 15 47 00" src="https://github.com/user-attachments/assets/0442bb2e-0781-48c1-aa28-24184554c765" />
 <img width="97" height="32" alt="Scherm­afbeelding 2026-12-01 om 15 59 20" src="https://github.com/user-attachments/assets/4ebabccf-8cba-4f24-ba85-5dc9dfcb406d" />
 <img width="62" height="31" alt="Scherm­afbeelding 2026-12-01 om 16 04 09" src="https://github.com/user-attachments/assets/2c4ff047-b4a6-4971-ae7f-5125bed11866" />
-<img width="143" height="71" alt="Scherm­afbeelding 2026-12-01 om 18 02 46" src="https://github.com/user-attachments/assets/1a8c8cb3-13b8-4623-9a52-6e9606f78295" />
+
 
 
 
