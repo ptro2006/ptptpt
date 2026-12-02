@@ -319,6 +319,31 @@ Ik ben verder gegaan met het practicum waar ik vorige keer mee was gestopt omdat
 <img width="137" height="67" alt="Scherm­afbeelding 2026-12-02 om 22 09 04" src="https://github.com/user-attachments/assets/06ffbfa5-f43e-421b-afad-6f762378c617" />
 <img width="138" height="64" alt="Scherm­afbeelding 2026-12-02 om 22 03 56" src="https://github.com/user-attachments/assets/3dc2b422-6de0-4051-a457-499bb1497910" />
 
+Oefening 2 en 3 gingen prima, ik heb wel gehad dat bij sommige stappen ik dan niet hetzelfde resultaat kreeg als dat in het stappenplan stond. Meestal was ik in de code dan iets vergeten of had ik een foutje gemaakt (spatie waar geen spatie moet bijvoorbeeld). Dit heb ik opgelost door zelf eerst naar de code te kijken, of ik ergens een fout kan vinden, en als ik de fout niet kon vinden ging ik bij de uitwerking kijken en mijn code met die code vergelijken.
+
+Wat foto's van terwijl ik bezig was (heb screenshots gemaakt van momenten dat je echt iets zag veranderen, dat is wat ik altijd doe):
+
+<img width="138" height="69" alt="Scherm­afbeelding 2026-12-02 om 22 34 10" src="https://github.com/user-attachments/assets/bb350304-60b9-4f81-b813-6808081e1e41" />
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-02 om 22 27 32" src="https://github.com/user-attachments/assets/b06aaed5-6265-4df7-bbc2-bbf0a90f88ce" />
+<img width="113" height="60" alt="Scherm­afbeelding 2026-12-02 om 22 23 03" src="https://github.com/user-attachments/assets/6a6ece62-30c2-4e6b-aabb-73a31e202fff" />
+<img width="138" height="69" alt="Scherm­afbeelding 2026-12-02 om 22 45 09" src="https://github.com/user-attachments/assets/82564511-5b94-40ec-a0f3-0444091d2b9c" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-02 om 22 44 04" src="https://github.com/user-attachments/assets/b7e9a71d-e999-441b-baff-54d9d140f17b" />
+
+Oefening 3 ging wat moeilijker, omdat dit ook meteen als heel veel voor mij voelde, ik was een beetje overweldigd en om dan bij te houden wat ik waar heb gezet en of er misschien een fout ergens staat (als het niet ging zoals gepland) was echt lastig. Ik heb hier ook echt een uur over gedaan maar ik snap het nu opzich wel en dat is fijn, dan kan ik dit gebruiken voor mijn website. Ik heb een idee van hoe ik mijn aangepast idee kan uitwerken (die andere ideeën die ik had bedacht worden geschrapt, en ik ga en combinatie van ideeën uitwerken en wat ik nu al heb als basis gebruiken ervoor, dan hoef ik niet opnieuw te beginnen).
+
+Bij oefening 3 ging vanaf stap 8 volgensmij iets fout, maar ik wilden niet meteen naar de uitwerking kijken want dat zou de volgende stappen ook een beetje spoilen. Dus ik ben zelf eerst naar oplossingen gaan kijken. Het ging bij de stap van de button op de juiste row zetten fout en ik heb dat geprobeerd te fixen met gridrowstart en end, ik had een tijdelijke optie gevonden en ben verder gegaan met de rest van de stappen. Later kwam ik erachter dat ik een stuk code op de verkeerde plek had neergezet. De afbeelding van het tweede poppetje werd ook steeds te groot en dat heb ik niet zelf kunnen fixen. Ik heb uiteindelijk wel het probleem gevonden toen ik mijn code met de uitwerking ging vergelijken.
+
+<img width="94" height="51" alt="Scherm­afbeelding 2026-12-02 om 23 32 28" src="https://github.com/user-attachments/assets/18396786-49b9-42fa-8085-e11197b1904c" />
+<img width="114" height="64" alt="Scherm­afbeelding 2026-12-02 om 23 25 26" src="https://github.com/user-attachments/assets/badf3335-eb4f-449c-9a5e-6287386c2c40" />
+<img width="141" height="63" alt="Scherm­afbeelding 2026-12-02 om 23 15 55" src="https://github.com/user-attachments/assets/5533a93c-fba2-4743-9fb5-a5976667c603" />
+<img width="114" height="63" alt="Scherm­afbeelding 2026-12-02 om 23 13 07" src="https://github.com/user-attachments/assets/9c55a830-025c-4aee-acd1-0f828993ec7d" />
+<img width="129" height="67" alt="Scherm­afbeelding 2026-12-02 om 23 07 53" src="https://github.com/user-attachments/assets/cd240fc9-2dfd-4a9d-8528-8a69b266ac43" />
+<img width="120" height="64" alt="Scherm­afbeelding 2026-12-02 om 23 03 36" src="https://github.com/user-attachments/assets/76f5a579-5a36-4d31-ba34-e91dfde26e37" />
+<img width="137" height="60" alt="Scherm­afbeelding 2026-12-02 om 22 52 37" src="https://github.com/user-attachments/assets/403c9886-a9ab-4d1c-983b-1747327db40d" />
+
+
+
+
 
 
 
