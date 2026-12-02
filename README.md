@@ -140,6 +140,14 @@ Toen ik al die code weer had weggehaald om opnieuw te beginnen, deden de kleuren
 
 <img width="89" height="41" alt="Scherm­afbeelding 2026-11-23 om 22 26 51" src="https://github.com/user-attachments/assets/7199573d-96ae-4f34-883f-1914345c5911" />
 
+Ik heb ook nog een deel van het practicum grid 101 gedaan.
+<img width="133" height="63" alt="Scherm­afbeelding 2026-11-22 om 14 50 33" src="https://github.com/user-attachments/assets/c3ae0966-53b3-4c14-b06f-0d54ce96c51c" />
+<img width="114" height="64" alt="Scherm­afbeelding 2026-11-22 om 14 50 41" src="https://github.com/user-attachments/assets/c723d183-0976-46ea-85f7-ba45b30cd2b9" />
+<img width="137" height="58" alt="Scherm­afbeelding 2026-11-22 om 14 51 47" src="https://github.com/user-attachments/assets/2ca40e44-2e1b-4844-8273-e61b51766eb6" />
+<img width="114" height="60" alt="Scherm­afbeelding 2026-11-22 om 15 02 09" src="https://github.com/user-attachments/assets/2a1fb3e6-5069-4c7e-af63-138e6e11b469" />
+
+
+
 <h2> Maandag 23 November </h2>
 
 Ik heb vandaag vooral geprobeerd mijn code verder te fixen. Maar na een tijdje kwam ik erachter dat dat me niet ging lukken vandaag (geen concentratie) dus heb ik mij gefocust op de juiste aesthetic kweken voor de lightmode. De album covers die ik al had staan pasten meer bij een dark mode, dus heb ik de album covers (en dus ook liedjes) aangepast. Daarnaast heb ik ook de titels van de liedjes toegevoegd en een stukje van de lyrics (meestal mijn favoriete stuk).
@@ -285,6 +293,22 @@ Vandaag heb ik het practicum formulieren gedaan. Ik heb alle stappen gevolgd en 
 <img width="62" height="31" alt="Scherm­afbeelding 2026-12-01 om 16 04 09" src="https://github.com/user-attachments/assets/2c4ff047-b4a6-4971-ae7f-5125bed11866" />
 
 Ik heb vandaag ook van het huiswerk nog de twee artikelen gelezen en de 2 talks bekeken.
+
+<h2> Woensdag 2 December </h2>
+We hebben voor de dark pattern opdracht de website van h&m gekozen.
+
+
+
+
+
+Checkout
+Wat is een wireflow en wat heb je er aan?
+Een wireflow is een aantal schetsen van een interactie waarbij uitdenkt wat de gebruiker ziet tijdens de interactie
+
+Wat zijn dark UX patterns? Dark patterns zijn design patterns die gebruikers verleiden om keuzes te maken die ze normaal niet zouden maken (waar de bedrijven van profiteren), het is design voor het bedrijf en niet voor de gebruiker. Drie voorbeelden van dark patterns zijn hidden costs, forced continuity en roach motel.
+
+Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?
+Ik weet niet wat dit is.
 
 
 
