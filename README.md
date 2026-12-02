@@ -296,9 +296,10 @@ Ik heb vandaag ook van het huiswerk nog de twee artikelen gelezen en de 2 talks 
 
 <h2> Woensdag 2 December </h2>
 We hebben voor de dark pattern opdracht de website van h&m gekozen.
-
-
-
+<img width="153" height="204" alt="WhatsApp Image 2026-12-02 at 12 04 53" src="https://github.com/user-attachments/assets/a801ad24-2091-4fc5-a041-7fbef5b6c6bb" />
+Voor de screenreader opdracht is het mij wel gelukt om een reis te plannen op de NS website maar het kostte zeker wel veel tijd en moeite dus dit zal ik nog moeten oefenen.
+<img width="150" height="200" alt="WhatsApp Image 2026-12-02 at 12 04 54" src="https://github.com/user-attachments/assets/f8cdc2ac-4fb1-440e-bf0b-5e4e5f3f3dec" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-02 at 12 04 54 (1)" src="https://github.com/user-attachments/assets/7c52ca16-2bcc-47a9-b242-edec24b8fc05" />
 
 
 Checkout
