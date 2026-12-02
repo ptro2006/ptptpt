@@ -312,6 +312,14 @@ Waar moet je als ontwerper rekening mee houden bij het maken van een human conse
 Ik weet niet wat dit is.
 
 
+Na de les:
+Ik ben verder gegaan met het practicum waar ik vorige keer mee was gestopt omdat ik niet verder kwam (grid 101). Van oefening 1 heb ik de meeste oefeningen nu kunnen doen en ik snap ook wel hoe het werkt nu (kan het niet uit mijn hoofd). Alleen 11 kwam ik niet uit en als ik de uitwerking bekijk dan snap ik nog steeds niet hoe het werkt. Als ik het nodig voor mijn site heb vraag ik wel om hulp.
+
+<img width="137" height="63" alt="Scherm­afbeelding 2026-12-02 om 22 12 48" src="https://github.com/user-attachments/assets/28e9c92a-b858-4409-93c6-2c826a9ac01e" />
+<img width="137" height="67" alt="Scherm­afbeelding 2026-12-02 om 22 09 04" src="https://github.com/user-attachments/assets/06ffbfa5-f43e-421b-afad-6f762378c617" />
+<img width="138" height="64" alt="Scherm­afbeelding 2026-12-02 om 22 03 56" src="https://github.com/user-attachments/assets/3dc2b422-6de0-4051-a457-499bb1497910" />
+
+
 
 
 
