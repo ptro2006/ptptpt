@@ -37,18 +37,6 @@ html:has([value="dark"]:checked) {
   box-sizing: border-box;
 }
 
-main {
-  width: 100%;
-  max-width: 40em;
-  padding: 20px;
-  margin: auto;
-  display: flex;
-  align-items: left;
-  flex-direction: column;
-  background-color: rgb(197, 174, 255);
-  border-radius: 12px;
-}
-
 img {
   max-width: 100%;
   width: 15em;
@@ -58,6 +46,7 @@ img {
 }
 
 body {
+  margin: 0;
   font-family: "MedievalSharp", system-ui;
   color: var(--color);
   background-color: var(--mainbackground);
@@ -72,7 +61,7 @@ article {
 
 section {
   display: flex;
-  align-items: left;
+  justify-content: left;
   flex-direction: column;
 }
 
@@ -80,21 +69,62 @@ section {
 * MARK: Header
 **************************/
 
-/*header {
-  
-  
+nav {
+  width: 100%; /*zorgt ervoor dat het de hele breedte pakt*/
+  display: flex; /* zorgt ervoor dat de item naast elkaar staan ipv onder elkaar */
+  justify-content: space-between; /* zorgt ervoor dat de dingen zo staan: links midden rechts maar dan met juiste hoeveelheid afstand */
+  align-items: center; /* op de verticale as staat de tekst in het midden */
+  background-color: rgb(197, 174, 255);
+  padding: 10px 20px; /*eerste getal is de ruimte binnen de box van boven en benden en het andere getal doet hetzelfde maar dan van de zijkant */
+  margin-bottom: 50px; /*ruimte onder de box maar dan van buiten en exclusief beneden */
 }
 
+nav ul {
+  list-style: none; /* haalt de bolletjes weg van de lijst */
+  display: flex; 
+  gap: 2em; /* ruimte tussen de 2 linkjes */
+  margin: 0; /*ruimte binnenin de box */
+  padding: 0; /*ruimte buiten de box maar dan alles */
+}
+
+nav ul a {
+  display: inline-block; /* zorgt ervoor dat de linkjes een box worden ipv alleen de tekst en alles op 1 regel blijft */
+  padding: 10px 16px;
+  background-color: var(--mainbackground);
+  color: var(--color);
+  text-decoration: none; /* haalt de streepjes onder de linkjes weg */
+  border-radius: 8px; /* maakt de hoekjes van de boxen rond */
+}
+
+nav ul a:hover { /* hover zorgt ervoor dat als je met je muis erover heen gaat dat er iets gebeurt */
+  background-color: var(--color);
+  color: var(--mainbackground);
+}
 /**************************
 * MARK: Footer
 **************************/
 
-/*footer {
-} */
+footer {
+  background-color: rgb(197, 174, 255);
+  padding: 20px;
+  margin-top: 50px;
+} 
 
 /**************************
 * MARK: Main
 **************************/
+
+main {
+  width: 100%;
+  max-width: 40em;
+  padding: 30px;
+  margin: auto;
+  display: flex;
+  align-items: left;
+  flex-direction: column;
+  background-color: rgb(197, 174, 255);
+  border-radius: 12px;
+}
 
 /**************************
 * MARK: Section ...

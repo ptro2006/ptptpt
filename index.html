@@ -1,35 +1,40 @@
 <!doctype html>
 <html lang="nl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="jouw naam" />
-    <meta name="color-scheme" content="dark light" />
 
-    <title>Digital garden van Row</title>
-    <link rel="stylesheet" href="./css/normal.css" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="jouw naam" />
+  <meta name="color-scheme" content="dark light" />
 
-    <!-- Voeg jouw eigen domein toe in data-page -->
-    <script>
-      data - page;
-      ("https://example.com");
-      src = "./scripts/main.js";
-      defer;
-    </script>
-  </head>
+  <title>Digital garden van Row</title>
+  <link rel="stylesheet" href="./css/normal.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Blaka+Hollow&family=Jacquard+24+Charted&family=MedievalSharp&display=swap"
+    rel="stylesheet" />
 
-  <body>
-    <header>
+  <!-- Voeg jouw eigen domein toe in data-page -->
+  <script>
+    data - page;
+    ("https://example.com");
+    src = "./scripts/main.js";
+    defer;
+  </script>
+</head>
+
+<body>
+  <header>
+    <nav>
       <h1>Muziek</h1>
-
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="https://github.com/account/repo">Learning Log</a></li>
+      </ul>
       <form>
         <label for="light-mode">
-          <input
-            type="radio"
-            id="light-mode"
-            name="color-theme"
-            value="light"
-          />
+          <input type="radio" id="light-mode" name="color-theme" value="light" />
           Licht
         </label>
         <label for="dark-mode">
@@ -37,73 +42,48 @@
           Donker
         </label>
       </form>
+    </nav>
+  </header>
 
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Blaka+Hollow&family=Jacquard+24+Charted&family=MedievalSharp&display=swap"
-        rel="stylesheet"
-      />
-    </header>
+  <main>
+    <article>
+      <img src="/images/tutuwawa.jpeg"
+        alt="xlov's i=! album, niet de officiÃ«le cover, maar de 'i' versie van het album" />
+      <section>
+        <h2>Tooth Gem Chiwawa - XLOV</h2>
+        <p>Have you ever felt nostalgia?</p>
+      </section>
+    </article>
 
-    <main>
-      <article>
-        <img
-          src="/images/tutuwawa.jpeg"
-          alt="xlov's i=! album, niet de officiële cover, maar de 'i' versie van het album"
-        />
-        <section>
-          <h2>Tooth Gem Chiwawa - XLOV</h2>
-          <p>Have you ever felt nostalgia?</p>
-        </section>
-      </article>
+    <article>
+      <img src="/images/junhee_umbrella.jpeg" alt="Album cover van Junhee's 'The first day & night' album" />
+      <section>
+        <h2>Umbrella (10:00) - Junhee</h2>
+        <p>You always said we'd be together, forever, whatever the weather</p>
+      </section>
+    </article>
 
-      <article>
-        <img
-          src="/images/junhee_umbrella.jpeg"
-          alt="Album cover van Junhee's 'The first day & night' album"
-        />
-        <section>
-          <h2>Umbrella (10:00) - Junhee</h2>
-          <p>You always said we'd be together, forever, whatever the weather</p>
-        </section>
-      </article>
+    <article>
+      <img src="/images/epikhighstrawberry.png" alt="Album cover van Epik High's 'Strawberry'" />
+      <section>
+        <h2>Catch - Epik High, Hwasa</h2>
+        <p>
+          Call me when ur feeling down. Before you hit the ground. I'll be
+          there to catch you.
+        </p>
+      </section>
+    </article>
+  </main>
 
-      <article>
-        <img
-          src="/images/epikhighstrawberry.png"
-          alt="Album cover van Epik High's 'Strawberry'"
-        />
-        <section>
-          <h2>Catch - Epik High, Hwasa</h2>
-          <p>
-            Call me when ur feeling down. Before you hit the ground. I'll be
-            there to catch you.
-          </p>
-        </section>
-      </article>
-    </main>
+  <footer>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="2c13a4e7-1805-4ee2-ba1b-6d24a358be84" />
+      <input type="text" name="name" required />
+      <input type="email" name="email" required />
+      <textarea name="message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </footer>
+</body>
 
-    <footer>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="https://github.com/account/repo">Learning Log</a></li>
-        </ul>
-      </nav>
-
-      <form action="https://api.web3forms.com/submit" method="POST">
-        <input
-          type="hidden"
-          name="access_key"
-          value="2c13a4e7-1805-4ee2-ba1b-6d24a358be84"
-        />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
-      </form>
-
-    </footer>
-  </body>
 </html>
