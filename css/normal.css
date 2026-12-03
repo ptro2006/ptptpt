@@ -16,6 +16,13 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: "Jacquard24";
+  src: url('../fonts/Jacquard24Charted-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 
 /**************************
@@ -58,7 +65,9 @@ body {
   margin: 0;
   font-family: "MedievalSharp", system-ui;
   color: var(--color);
-  background-color: var(--mainbackground);
+  background-image: light-dark(url(../images/glitterrui.png), url(../images/lightmodebackground.jpeg));
+  background-repeat: no-repeat;
+  background-size:cover;
 }
 
 /* article */
