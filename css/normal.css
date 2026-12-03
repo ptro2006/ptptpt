@@ -37,8 +37,8 @@
 
 html {
   color-scheme: light dark;
-  --color: light-dark(#ffc2ff, #27005a);
-  --mainbackground: light-dark(#f8ffbb, #521d9d);
+  --color: light-dark(#521d9d, #521d9d);
+  --mainbackground: light-dark(#f8ffbb, #27005a);
 }
 
 html:has([value="light"]:checked) {
