@@ -65,7 +65,7 @@ body {
   margin: 0;
   font-family: "MedievalSharp", system-ui;
   color: var(--color);
-  background-image: light-dark(url(../images/glitterrui.png), url(../images/lightmodebackground.jpeg));
+  background-image: light-dark(url(../images/glitterrui.png), url(../images/darkmodewallpaper.jpeg));
   background-repeat: no-repeat;
   background-size:cover;
 }
