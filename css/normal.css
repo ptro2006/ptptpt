@@ -37,7 +37,7 @@
 
 html {
   color-scheme: light dark;
-  --color: light-dark(#ea95fa, #5b1db1);
+  --color: light-dark(#ea95fa, #752adf);
   --mainbackground: light-dark(#ecff8f, #27005a);
 }
 
@@ -69,9 +69,9 @@ img {
 
 body {
   margin: 0;
-  font-family: "MedievalSharp", system-ui;
+  font-family: "BitcountSingle", system-ui;
   color: var(--color);
-  background-image: light-dark(url(../images/glitterrui.png), url(../images/bright.jpeg));
+  background-image: light-dark(url(../images/glitterrui.png), url(../images/tabberface.jpeg));
   background-repeat: no-repeat;
   background-size:cover;
 }
@@ -98,7 +98,7 @@ nav {
   display: flex; /* zorgt ervoor dat de item naast elkaar staan ipv onder elkaar */
   justify-content: space-between; /* zorgt ervoor dat de dingen zo staan: links midden rechts maar dan met juiste hoeveelheid afstand */
   align-items: center; /* op de verticale as staat de tekst in het midden */
-  background-color: rgb(197, 174, 255);
+  background-color: var(--mainbackground);
   padding: 10px 20px; /*eerste getal is de ruimte binnen de box van boven en benden en het andere getal doet hetzelfde maar dan van de zijkant */
   margin-bottom: 50px; /*ruimte onder de box maar dan van buiten en exclusief beneden */
 }
@@ -129,7 +129,7 @@ nav ul a:hover { /* hover zorgt ervoor dat als je met je muis erover heen gaat d
 **************************/
 
 footer {
-  background-color: rgb(197, 174, 255);
+  background-color: var(--mainbackground);
   padding: 20px;
   margin-top: 50px;
 } 
@@ -146,7 +146,7 @@ main {
   display: flex;
   align-items: left;
   flex-direction: column;
-  background-color: rgb(197, 174, 255);
+  background-color: var(--mainbackground);
   border-radius: 12px;
 }
 
