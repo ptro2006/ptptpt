@@ -38,7 +38,7 @@
 html {
   color-scheme: light dark;
   --color: light-dark(#ea95fa, #752adf);
-  --mainbackground: light-dark(#ecff8f, #27005a);
+  --mainbackground: light-dark(#e2c9ff, #27005a);
 }
 
 html:has([value="light"]:checked) {
@@ -60,10 +60,13 @@ html:has([value="dark"]:checked) {
 }
 
 img {
-  max-width: 15em;
+  max-width: 12em;
   height: auto;
   position: flex;
-  padding: 30px;
+  padding: 0px;
+  margin: 2em;
+  border: white 5px solid;
+  border-radius: 10px;
 }
 
 body {
@@ -94,7 +97,7 @@ section {
 
 nav {
   width: 100%; /*zorgt ervoor dat het de hele breedte pakt*/
-  display: flex; /* zorgt ervoor dat de item naast elkaar staan ipv onder elkaar */
+  display: flex; /* zorgt ervoor dat de items naast elkaar staan ipv onder elkaar */
   justify-content: space-between; /* zorgt ervoor dat de dingen zo staan: links midden rechts maar dan met juiste hoeveelheid afstand */
   align-items: center; /* op de verticale as staat de tekst in het midden */
   background-color: var(--mainbackground);
