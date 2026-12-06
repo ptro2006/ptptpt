@@ -11,25 +11,24 @@
 
 @font-face {
   font-family: "MedievalSharp";
-  src: url('../fonts/MedievalSharp-Regular.ttf');
+  src: url("../fonts/MedievalSharp-Regular.ttf");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Jacquard24";
-  src: url('../fonts/Jacquard24Charted-Regular.ttf');
+  src: url("../fonts/Jacquard24Charted-Regular.ttf");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "BitcountSingle";
-  src: url('../fonts/BitcountSingle-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf');
+  src: url("../fonts/BitcountSingle-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf");
   font-weight: 400;
   font-style: normal;
 }
-
 
 /**************************
 * MARK: Custom properties
@@ -73,9 +72,12 @@ body {
   margin: 0;
   font-family: "BitcountSingle", system-ui;
   color: var(--color);
-  background-image: light-dark(url(../images/glitterrui.png), url(../images/tabberface.jpeg));
+  background-image: light-dark(
+    url(../images/glitterrui.png),
+    url(../images/tabberface.jpeg)
+  );
   background-repeat: no-repeat;
-  background-size:cover;
+  background-size: cover;
 }
 
 /* article */
@@ -107,7 +109,7 @@ nav {
 
 nav ul {
   list-style: none; /* haalt de bolletjes weg van de lijst */
-  display: flex; 
+  display: flex;
   gap: 2em; /* ruimte tussen de 2 linkjes */
   margin: 0; /*ruimte binnenin de box */
   padding: 0; /*ruimte buiten de box maar dan alles */
@@ -122,7 +124,8 @@ nav ul a {
   border-radius: 8px; /* maakt de hoekjes van de boxen rond */
 }
 
-nav ul a:hover { /* hover zorgt ervoor dat als je met je muis erover heen gaat dat er iets gebeurt */
+nav ul a:hover {
+  /* hover zorgt ervoor dat als je met je muis erover heen gaat dat er iets gebeurt */
   background-color: var(--color);
   color: var(--mainbackground);
 }
@@ -134,7 +137,7 @@ footer {
   background-color: var(--mainbackground);
   padding: 20px;
   margin-top: 50px;
-} 
+}
 
 /**************************
 * MARK: Main
@@ -156,7 +159,6 @@ main {
 * MARK: Section ...
 **************************/
 
-
 .jacquard-24-charted-regular {
   font-family: "Jacquard 24 Charted", system-ui;
   font-weight: 400;
@@ -175,61 +177,57 @@ main {
 **********************/
 
 textarea {
- field-sizing: content;
- min-height: 10em;
- min-width: 7em;
- padding:  1em;
- margin-bottom: 15px;
- margin-top: 5px;
- caret-color: var(--highlight-valid);
+  field-sizing: content;
+  min-height: 5em;
+  min-width: 10em;
+  padding: 1em;
+  margin-bottom: 15px;
+  margin-top: 5px;
+  caret-color: var(--highlight-valid);
 }
 
-input, textarea {
- font: inherit;
- border: 1px solid;
+input,
+textarea {
+  font: inherit;
+  border: 1px solid;
 }
 
 form {
- max-width: 30em;
-}
-
-form:valid {
-  background: var(--bg-valid);
+  max-width: 30em;
+  background: light-dark;
 }
 
 label {
- display: grid;
- gap: .25em
- margin-block-end: 1em;
+  display: grid;
+  gap: 0.25em;
 }
 
 label:has(input[type="checkbox"]) {
- display: flex;
- align-items: baseline;
+  display: flex;
+  align-items: baseline;
 }
 
 fieldset {
- padding: 10px;
- background: var(--bg-invalid);
- margin-block-end: 1em;
- border: 1px solid;
+  padding: 12px;
+  margin-block-end: 1em;
+  border: 1px solid;
+  background: light-dark(#e2c9ff, #27005a);
 }
 
 fieldset:valid {
-    background: var(--bg-valid);
+  background: light-dark(#e2c9ff, #27005a);
 }
 
 fieldset:focus {
-   border: 1px solid;
+  border: 0.5px solid;
 }
 
-
 button {
-  background-color: light-dark (#ea95fa , #752adf);
+  background-color: light-dark(#ea95fa, #7614ff);
   color: white;
   padding: 10px 15px 10px 15px;
   margin-bottom: 10px;
-  border-radius: .5em;
+  border-radius: 0.5em;
 }
 
 button:hover {
@@ -238,26 +236,24 @@ button:hover {
 
 input:focus,
 textarea:focus,
-button:focus{
-    outline: 2px solid var(--hightlight-invalid);
-    outline-offset: .2em;
+button:focus {
+  outline: 2px solid;
+  outline-offset: 0.2em;
 }
 
 input:hover,
 textarea:hover,
-button:hover{
-    outline: 2px dotted whitesmoke;
-    outline-offset: .2em;
+button:hover {
+  outline: 2px dotted whitesmoke;
+  outline-offset: 0.2em;
 }
 
 input:valid,
-textarea:valid{
- border: 1px solid ;
+textarea:valid {
+  border: 1px solid;
 }
 
 input:valid:focus,
-textarea:valid:focus{
- outline: .2em solid var(--highlight-valid);
+textarea:valid:focus {
+  outline: 0.2em solid white;
 }
-
-
