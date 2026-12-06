@@ -168,3 +168,96 @@ main {
     width: 90vw;
   }
 }
+
+
+/**********************
+* MARK: Form 
+**********************/
+
+textarea {
+ field-sizing: content;
+ min-height: 10em;
+ min-width: 7em;
+ padding:  1em;
+ margin-bottom: 15px;
+ margin-top: 5px;
+ caret-color: var(--highlight-valid);
+}
+
+input, textarea {
+ font: inherit;
+ border: 1px solid;
+}
+
+form {
+ max-width: 30em;
+}
+
+form:valid {
+  background: var(--bg-valid);
+}
+
+label {
+ display: grid;
+ gap: .25em
+ margin-block-end: 1em;
+}
+
+label:has(input[type="checkbox"]) {
+ display: flex;
+ align-items: baseline;
+}
+
+fieldset {
+ padding: 10px;
+ background: var(--bg-invalid);
+ margin-block-end: 1em;
+ border: 1px solid;
+}
+
+fieldset:valid {
+    background: var(--bg-valid);
+}
+
+fieldset:focus {
+   border: 1px solid;
+}
+
+
+button {
+  background-color: light-dark (#ea95fa , #752adf);
+  color: white;
+  padding: 10px 15px 10px 15px;
+  margin-bottom: 10px;
+  border-radius: .5em;
+}
+
+button:hover {
+  background-color: light-dark(#ea95fa, #27005a);
+}
+
+input:focus,
+textarea:focus,
+button:focus{
+    outline: 2px solid var(--hightlight-invalid);
+    outline-offset: .2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover{
+    outline: 2px dotted whitesmoke;
+    outline-offset: .2em;
+}
+
+input:valid,
+textarea:valid{
+ border: 1px solid ;
+}
+
+input:valid:focus,
+textarea:valid:focus{
+ outline: .2em solid var(--highlight-valid);
+}
+
+
