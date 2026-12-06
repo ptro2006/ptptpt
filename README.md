@@ -342,6 +342,42 @@ Bij oefening 3 ging vanaf stap 8 volgensmij iets fout, maar ik wilden niet metee
 <img width="137" height="60" alt="Scherm­afbeelding 2026-12-02 om 22 52 37" src="https://github.com/user-attachments/assets/403c9886-a9ab-4d1c-983b-1747327db40d" />
 
 
+<h2> Woensdag 2 December </h2>
+Vandaag heb ik het practicum formulieren gedaan, ik ben er best lang mee bezig geweest, maar ik snap nu wel ongeveer wat alles doet (dingen die staan in de html en css en wat er gebeurt als je daar iets aanpast). Er is 1 ding wat nog niet helemaal goed is nu, en dat is de border die om het 'Berichten' stukje heenzit. Deze is om 1 of andere reden paars en ik weet niet waar in de code ik heb neergezet dat hij paars moet zijn. Ik heb al meerdere keren naar de code gekeken en meerdere dingen geprobeerd om het te fixen, maar ik kan het nu even niet vinden. Omdat het nutteloos is om te blijven kijken als ik het nu al een tijdje niet kan vinden, ga ik er later weer naar kijken. 
+
+
+
+
+<h2> Donderdag 3 December </h2>
+Vandaag heb ik samen met een vriendin van mij, die mij al sinds het begin helpt, verder gekeken naar de website. Ik heb met haar besproken welke veranderingen ik wilde doen en zij heeft aan mij uitgelegd hoe ik die dingen uit zou kunnen werken in code. Ik heb de topbar samen met haar gedaan en samen ook gekeken naar hoe ik de fonts in @fontface kon zetten i.p.v. hoe ik het eerst had, dit hebben we met de hulp van Liz gedaan ook, omdat zij het al eerder had gedaan. Ik heb vandaag ook de achtergrond verandert naar images (ik had eerst gewoon een kleur, wilde de hele tijd images maar het lukte me steeds niet om het voor elkaar te krijgen in code), daar heeft Liz me ook mee geholpen, omdat zij dit ook al had gedaan voor haar website, heeft ze mij uitgelegd hoe ik dit eenvoudig kon doen. 
+
+Ik heb de images voor de darkmode achtergrond zelf nog vandaag uit een music video gehaald, de music video van Tabber's New Moon, de precieze seconde weet ik niet meer maar dat kan ik gemakkelijk weer vinden. Ik had 3 screenshots gemaakt (om opties te hebben), de originele afbeelding die ik wilde gebruiken was niet goed te zien door de main die in het midden staat dus ik heb nu een andere afbeelding gekozen. Ik ga het vak in het midden nog vervangen met een grid, als ik dat heb gedaan ga ik nog een keer kijken naar de achtergrond. Ook al is de achtergrond die ik nu heb ook goed, het is gewoon niet mijn eerste keuze.
+
+<img width="142" height="87" alt="Scherm­afbeelding 2026-12-03 om 16 59 21" src="https://github.com/user-attachments/assets/0af31b4a-68e3-4e51-ad13-7e3fc34825c0" />
+<img width="120" height="82" alt="Scherm­afbeelding 2026-12-03 om 16 59 48" src="https://github.com/user-attachments/assets/0a02e1c0-f016-494a-bdcb-30fdcfad4cc5" />
+
+
+Ik heb ook nog geprobeerd om een gradient van het gradients practicum te gebruiken voor de achtergrond van de main, maar zo dat ik in de lightmode de gradient heb als achtergrond en ik de darkmode gewoon een kleur. Ik heb gegoogled om te zien of dit kon, ik heb het eerst zelf ook op een manier geprobeerd waarop ik dacht dat het mogelijk zou zijn. Maar na 1.5 uur kwam ik er nog steeds niet uit en heb ik het opgegeven. Ik weet dat Serenity ook een gradient als achtergrond heeft, die verandert in dark en light mode, maar zij heeft twee gradients en niet 1 en dan een 'normale' kleur. Ik zal het wel aan haar vragen morgen, of zij misschien haar code met mij wilt delen, dat ik er nog even naar kan kijken en het nog een keer kan proberen
+
+<h2> Vrijdag 4 December </h2>
+
+Ik heb vandaag de kleuren van de website nog een beetje aangepast, omdat ik de felle kleur geel met roze toch niet echt vond passen, zeker nu ik ook de background image had toegevoegd. Dus heb ik geel aangepast naar roze, wat beter bij de afbeelding past en de vibe van de lightmode. Ik heb nog gekeken naar de gradient achtergrond, Serenity heeft mij een foto gestuurd van haar stukje code met de gradient achtergrond, en dat heb ik geprobeerd, maar het lukte alsnog niet, dus geef ik het op. Ik vind wat ik op dit moment heb wel goed genoeg.
+
+Ook ben ik begonnen met een de grid maken in codepen, die ik later wil toevoegen aan mijn code. Maar ik wil eerst gewoon een goed begin hebben voordat ik het aan mijn website/mijn code toevoeg en dan alles sloop. Dat is echt mijn ergste nachtmerrie op dit moment. Ik moest wel weer het practicum erbij pakken, omdat bij het bouwen 'from scratch' het helemaal fout ging en ik niet wist waarom. Na een tijdje heb ik een somewhat werkende grid kunnen maken. Nog niet met de afbeeldingen enzo, omdat je in codepen niet zoveel files mag hebben ??? Maar ik heb wel alvast de andere informatie toegevoegd, zodat ik straks meteen de afbeeldingen en de styling kan doen als ik de grid heb toegevoegd aan mijn website.
+
+
+
+
+Ik kreeg feedback van de docenten. Dus ik was opzich goed opweg, het idee van de grid toevoegen was prima omdat het er dan ook beter uitziet op een telefoon/beter functioneert op telefoons. Het formulier moest ik nog aanpassen, en dan die vakjes toevoegen waar je de gebruiker laat weten waar je hun gegevens voor gaat gebruiken. De topbar die ik had gemaakt was netjes en de code ook redelijk netjes, had van het weekend/afgelopen week mooie vooruitgang gemaakt. Het contrast tussen de twee roze kleuren die ik had gebruikt voor de lightmode was nog niet helemaal goed en daar moest ik dus nog even naar kijken. Ik kreeg ook nog een tip voor als ik iets van een effect wilde toevoegen voor over de images, wat mij opzich best wel een interessant iets lijkt, als ik genoeg tijd heb zal ik er zeker naar kijken.
+
+<h2> Zondag 5 December </h2>
+
+Ik heb vandaag elementen van het formulier die ik had gemaakt tijdens het practicum van afgelopen dinsdag (wat ik woensdag heb gedaan) toegevoegd aan de website. het was even sleutelen en ik heb sommige dingen die ik had toegevoegd tijdens het practicum weggehaald omdat ik ze overbodig vond (zoals dat de achtergrondkleur verandert als je bijv je e-mailadres 'goed' hebt ingevuld). Ik heb ook een paar kleine aanpassingen gedaan aan bijvoorbeeld de breedte van het formulier en de padding. Omdat het formulier nu in de stijl van mijn website is en met het font en de kleuren die ik heb uitgekozen, moest ik wel wat dingen aanpassen. Ik moet nog wel de tekst bij de disclaimer dingen, die vakjes die je aan moet vinken, aanpassen maar ik weet nog niet precies wat ik er wil neerzetten omdat ik ook nog niet precies weet waar ik het formulier precies voor wil gebruiken.
+
+
+
+Ik ben ook verder gegaan met waar ik vrijdag mee bezig was in de les (het album cover gedeelte, nog niet de grid). Ik heb de lyrics die ik dan op de site wil zetten heb ik voor het grootste gedeelte uitgekozen en een plan bedacht van hoe ik het ga maken. 
+
 
 
 
