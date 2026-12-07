@@ -455,6 +455,24 @@ Ik heb ook misschien een idee gekregen voor iets wat ik kan toevoegen maar ik we
 
 Ook heb ik de voorbereiding voor de weekly geek gedaan (het extra artikel ook gelezen en het filmpje zelfs 2 keer gekeken, vraag me niet waarom). Ik vond het opzich best wel interessant, die rechtzaak van meta wist ik al wel van, vind het wel terecht.
 
+<h2> Maandag 7 December</h2>
+
+Vandaag de Bi-weekly geek gedaan, ik zat in een groepje met Liz en Emily (en Thanja). Het was wel een interessant onderwerp.
+<img width="204" height="153" alt="WhatsApp Image 2026-12-07 at 15 08 30" src="https://github.com/user-attachments/assets/5149a925-1367-42e0-a6a4-bbe9cce33ad1" />
+<img width="204" height="153" alt="WhatsApp Image 2026-12-07 at 15 08 18" src="https://github.com/user-attachments/assets/461ce7b5-893d-4ce0-b1eb-1fe4673b16ea" />
+
+En verder heb ik nog met de screenreader gewerkt in de les, eerst met mn touchpad nog wel erbij en later met alleen mijn toetsenbord. Het was nog best wel lastig en ik moet er nog wel mee oefenen. Ik had nog geen Engelse stem gedownload, dus heb ik er 1 uitgezocht en die gedownload. Die kan ik nu ook gebruiken. Omdat veel tekst op mijn website in het Engels is, zit ik eraan te denken om mijn hele website in het Engels te maken.
+
+Ik heb ook nog de WCAG checklist gedaan met Liz en Thanja, ik heb met Thanja naar Liz haar website gekeken en Liz heeft met Thanja naar mijn website gekeken. Bij de checklist van mijn website zijn sommige yes/no vragen niet ingevuld maar dat is omdat ik er nog naar moet kijken, omdat het nog niet klaar is.
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25" src="https://github.com/user-attachments/assets/0b8e4dbe-165d-4c8b-a29c-a5dcb73e0fed" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (4)" src="https://github.com/user-attachments/assets/f0f61851-669d-427a-8745-ad932c2696f4" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (3)" src="https://github.com/user-attachments/assets/8547ad5b-cb7c-48c3-94b3-91a4fc673b74" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (2)" src="https://github.com/user-attachments/assets/216819a1-aa0f-4a58-bc17-967e5946f99c" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (1)" src="https://github.com/user-attachments/assets/04c2443c-2fa7-41c6-a5b2-ea372d8c3b27" />
+
+
+
+
 
 
 
