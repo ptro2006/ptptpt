@@ -16,6 +16,9 @@ Dit weet ik niet precies.
 <h2>Donderdag 12 November 2026 - Thuis </h2>
 Weer opgepakt waar ik maandag aan begonnen was, maar mee was gestopt omdat ik vastliep. VSCodium gedownload en de stappen op DLO gevolgd. Kom er niet helemaal uit maar zal om hulp vragen.
 
+<img width="137" height="71" alt="Scherm­afbeelding 2026-11-09 om 13 29 44" src="https://github.com/user-attachments/assets/1ab67a00-2033-43b9-85b3-2387b512e756" />
+
+
 <h2> Vrijdag 13 November - Checkout </h2>
 Bij de tweede les 'leren schetsen' op een goede, duidelijke manier. We begonnen met kijken naar onze oude schetsen, ik had die van mij niet mee dus heb ik samen met Shajiah en Serenity naar die van Serenity gekeken (beste naar minste). Daarna hebben we lijnen, vierkanten en onze telefoon op ware grootte geschetst. Ook hebben we geleerd over highlights en schaduwen gebruiken in de schets om dingen extra duidelijk aan te geven (aan jezelf en andere mensen) en annotaties bij schetsen zetten. Daarna gingen we wat we hadden geoefend combineren in een opdracht, waar we een mi-fi schets moesten maken van een scherm van een website/app die we veel gebruiken. Dit ging goed, ik heb zelf al veel ervaring met schetsen dus dit was een goede refresher voor mij.
 
