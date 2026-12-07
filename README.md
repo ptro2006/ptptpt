@@ -452,8 +452,6 @@ Ik had ook de kleur van het verkeerde gedeelte eerst en vroeg me af waarom er ni
 <img width="115" height="115" alt="Scherm­afbeelding 2026-12-06 om 20 04 43" src="https://github.com/user-attachments/assets/65975135-9afd-4c10-a535-ab1cc91e7d35" />
 
 
-
-
 Ik ben ook verder gegaan met waar ik vrijdag mee bezig was in de les (het album cover gedeelte, nog niet de grid). Ik heb de lyrics die ik dan op de site wil zetten heb ik voor het grootste gedeelte uitgekozen en een plan bedacht van hoe ik het ga maken. 
 
 <img width="51" height="44" alt="Scherm­afbeelding 2026-12-06 om 20 28 17" src="https://github.com/user-attachments/assets/a5346d03-95a5-48fe-90db-5678b97dc3a3" />
@@ -490,7 +488,8 @@ Ik heb de lijst met lyrics + albumcover vandaag afgemaakt (een overzicht van wel
 
 Ik heb terwijl ik bezig was ook meteen een lijst met bronnen gemaakt, van welke site ik de vertaalde lyrics heb. De meeste heb ik van genius, maar sommige liedjes waren denk ik niet populair genoeg voor een vertaling dus die heb ik ergens anders op moeten zoeken.
 
-<img width="70" height="28" alt="Scherm­afbeelding 2026-12-07 om 20 08 59" src="https://github.com/user-attachments/assets/b477f327-5ede-418c-8bb2-6d33209143d9" />
+<img width="701" height="288" alt="Scherm­afbeelding 2026-12-07 om 20 08 59" src="https://github.com/user-attachments/assets/6fdf29bd-0fca-426d-ab19-03b02ce7f65e" />
+
 
 
 
