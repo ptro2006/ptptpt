@@ -484,6 +484,14 @@ Ik heb ook nog de WCAG checklist gedaan met Liz en Thanja, ik heb met Thanja naa
 <img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (2)" src="https://github.com/user-attachments/assets/216819a1-aa0f-4a58-bc17-967e5946f99c" />
 <img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (1)" src="https://github.com/user-attachments/assets/04c2443c-2fa7-41c6-a5b2-ea372d8c3b27" />
 
+Na de les:
+
+Ik heb de lijst met lyrics + albumcover vandaag afgemaakt (een overzicht van welke liedjes ik op mijn website zou willen + de bijbehorende lyrics). Ik heb in alle kleuren van de regenboog (rood, oranje, geel, groen, blauw, paars (indigo), roze (violet), en nog bruin en zwart/grijs) albumcovers verzameld. Voor sommige kleuren heb ik meer covers/liedjes kunnen verzamelen dan anderen. Ik heb in ieder geval van elke kleur 2, en dan ben ik van plan mee te beginnen. Als alles goed gaat met de grid, dan ga ik de rest ook toevoegen want ik wil ze wel graag op de website, ik maak me alleen gewoon zorgen dat het misschien te veel is en de website te vol staat of dat het onoverzichtelijk wordt.
+
+Ik heb terwijl ik bezig was ook meteen een lijst met bronnen gemaakt, van welke site ik de vertaalde lyrics heb. De meeste heb ik van genius, maar sommige liedjes waren denk ik niet populair genoeg voor een vertaling dus die heb ik ergens anders op moeten zoeken.
+
+<img width="70" height="28" alt="Scherm­afbeelding 2026-12-07 om 20 08 59" src="https://github.com/user-attachments/assets/b477f327-5ede-418c-8bb2-6d33209143d9" />
+
 
 
 
