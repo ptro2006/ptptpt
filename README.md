@@ -361,6 +361,8 @@ Oh ja ik had eerst wel de verkeerde background verandert.
 
 <img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 19 04 16" src="https://github.com/user-attachments/assets/359ac5fa-c1c4-40ec-a9a7-57f8f51503f4" />
 <img width="142" height="74" alt="Scherm­afbeelding 2026-12-03 om 17 19 00" src="https://github.com/user-attachments/assets/fa60d80c-dbe2-4c0f-a48b-fc1bdae50d5b" />
+<img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 19 09 52" src="https://github.com/user-attachments/assets/27e6895d-a835-476a-9add-df85b6bf8f32" />
+<img width="142" height="72" alt="Scherm­afbeelding 2026-12-03 om 19 07 11" src="https://github.com/user-attachments/assets/1dd81868-4113-4515-9eba-cf0c3bd891a0" />
 
 
 De afbeelding op de achtergrond van de lightmode heb ik van de music video van XLOV's 'Tooth Gem Chiwawa', wat mijn hele inspiratie achter de stijl van de website is (ook voor de visual research van sprint 1 heb ik dit als inspiratie gebruikt). Een combinatie van XLOV's seasons greetings 2026, de Tooth Gem Chiwawa music video (die toen net uit was gekomen), en Tabber's New Moon music video is waar ik al mijn inspiratie vandaan heb gehaald. Later zijn er ook andere dingen bij gekomen, zoals de music video van SHINee's Atmos bijvoorbeeld, andere Tabber music videos en Instagram posts van onder andere XLOV.
@@ -409,12 +411,46 @@ Ik kreeg feedback van de docenten. Dus ik was opzich goed opweg, het idee van de
 
 <h2> Zondag 5 December </h2>
 
-Ik heb vandaag elementen van het formulier die ik had gemaakt tijdens het practicum van afgelopen dinsdag (wat ik woensdag heb gedaan) toegevoegd aan de website. het was even sleutelen en ik heb sommige dingen die ik had toegevoegd tijdens het practicum weggehaald omdat ik ze overbodig vond (zoals dat de achtergrondkleur verandert als je bijv je e-mailadres 'goed' hebt ingevuld). Ik heb ook een paar kleine aanpassingen gedaan aan bijvoorbeeld de breedte van het formulier en de padding. Omdat het formulier nu in de stijl van mijn website is en met het font en de kleuren die ik heb uitgekozen, moest ik wel wat dingen aanpassen. Ik moet nog wel de tekst bij de disclaimer dingen, die vakjes die je aan moet vinken, aanpassen maar ik weet nog niet precies wat ik er wil neerzetten omdat ik ook nog niet precies weet waar ik het formulier precies voor wil gebruiken.
+Ik heb vandaag elementen van het formulier die ik had gemaakt tijdens het practicum van afgelopen dinsdag (wat ik woensdag heb gedaan) toegevoegd aan de website. het was even sleutelen. Ik wist bijvoorbeeld niet meer waar de fieldset dinges in html voor was. Dus heb ik dat opgezocht, daar werd ik niet veel wijzer van, toen heb ik op DLO gekeken bij het practicum en toen snapte ik het wel weer goed genoeg om het in mijn code te zetten.
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-06 om 19 29 05" src="https://github.com/user-attachments/assets/3de25477-ca36-4082-b527-04f5b3ee5e7c" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-06 om 19 30 01" src="https://github.com/user-attachments/assets/f85302b9-9af2-4088-b43a-bfe53a38e117" />
+
+
+Ik heb sommige dingen die ik had toegevoegd tijdens het practicum weggehaald omdat ik ze overbodig vond (zoals dat de achtergrondkleur verandert als je bijv je e-mailadres 'goed' hebt ingevuld). Ik heb ook een paar kleine aanpassingen gedaan aan bijvoorbeeld de breedte van het formulier en de padding. Omdat het formulier nu in de stijl van mijn website is en met het font en de kleuren die ik heb uitgekozen, moest ik wel wat dingen aanpassen. Ik moet nog wel de tekst bij de disclaimer dingen, die vakjes die je aan moet vinken, aanpassen maar ik weet nog niet precies wat ik er wil neerzetten omdat ik ook nog niet precies weet waar ik het formulier precies voor wil gebruiken.
+
+<img width="99" height="61" alt="Scherm­afbeelding 2026-12-06 om 19 48 55" src="https://github.com/user-attachments/assets/4ae4be96-19e3-4a6c-82e1-ba0e60898c20" />
+<img width="91" height="59" alt="Scherm­afbeelding 2026-12-06 om 19 46 01" src="https://github.com/user-attachments/assets/bcd7be9d-ae4a-4a44-8843-fc37ce53d050" />
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-06 om 19 38 36" src="https://github.com/user-attachments/assets/ee15526c-9a51-4484-b93b-ad927d14a27c" />
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-06 om 19 38 29" src="https://github.com/user-attachments/assets/3ee02eba-9944-451b-894e-2e267646b53d" />
+<img width="106" height="56" alt="Scherm­afbeelding 2026-12-06 om 19 37 58" src="https://github.com/user-attachments/assets/66e46c09-6d31-4cef-ac82-98690d100de9" />
+<img width="405" height="76" alt="Scherm­afbeelding 2026-12-06 om 20 07 25" src="https://github.com/user-attachments/assets/11f28f7e-6923-4938-93e8-73912c4fb47e" />
+<img width="102" height="465" alt="Scherm­afbeelding 2026-12-06 om 20 01 54" src="https://github.com/user-attachments/assets/b28ad9ff-a09d-4764-a33b-7238450b85b0" />
+<img width="66" height="73" alt="Scherm­afbeelding 2026-12-06 om 19 56 30" src="https://github.com/user-attachments/assets/cef76268-b0c5-4009-bcad-5373bc47571d" />
+<img width="57" height="72" alt="Scherm­afbeelding 2026-12-06 om 19 55 40" src="https://github.com/user-attachments/assets/3afa619f-79ea-4909-818a-2b3485be5ea4" />
+<img width="70" height="60" alt="Scherm­afbeelding 2026-12-06 om 19 50 44" src="https://github.com/user-attachments/assets/8869122a-6fe5-464f-8b7e-ca0353a190e7" />
+<img width="64" height="55" alt="Scherm­afbeelding 2026-12-06 om 20 22 36" src="https://github.com/user-attachments/assets/ff63db13-d8f4-4a03-8508-80b9bbabf924" />
+<img width="548" height="90" alt="Scherm­afbeelding 2026-12-06 om 20 22 04" src="https://github.com/user-attachments/assets/7fcd046b-9bab-4d7f-b58d-8a90d2a5580d" />
+<img width="58" height="50" alt="Scherm­afbeelding 2026-12-06 om 20 21 39" src="https://github.com/user-attachments/assets/c18892a6-69ab-4bd2-96dc-bc61d482f622" />
+<img width="144" height="93" alt="Scherm­afbeelding 2026-12-06 om 20 21 35" src="https://github.com/user-attachments/assets/01cde8f9-3a88-4f5f-84ad-4c428685d716" />
+
+
+
+
+Ik had ook de kleur van het verkeerde gedeelte eerst en vroeg me af waarom er niks as gebeurd. Dan moet je ook niet de kleur van de forms aanpassen maar die van de fieldsets. 
+<img width="112" height="100" alt="Scherm­afbeelding 2026-12-06 om 20 04 52" src="https://github.com/user-attachments/assets/b68530aa-b7e2-41ce-8434-0089024bfedf" />
+<img width="115" height="115" alt="Scherm­afbeelding 2026-12-06 om 20 04 43" src="https://github.com/user-attachments/assets/65975135-9afd-4c10-a535-ab1cc91e7d35" />
 
 
 
 
 Ik ben ook verder gegaan met waar ik vrijdag mee bezig was in de les (het album cover gedeelte, nog niet de grid). Ik heb de lyrics die ik dan op de site wil zetten heb ik voor het grootste gedeelte uitgekozen en een plan bedacht van hoe ik het ga maken. 
+
+<img width="51" height="44" alt="Scherm­afbeelding 2026-12-06 om 20 28 17" src="https://github.com/user-attachments/assets/a5346d03-95a5-48fe-90db-5678b97dc3a3" />
+
+Ik heb ook misschien een idee gekregen voor iets wat ik kan toevoegen maar ik weet niet of de website er dan te druk van word, dat zie ik pas als ik het probeer en ik ben nog lang niet zo ver dus voor nu hou ik het idee in mijn achterhoofd.
+<img width="40" height="16" alt="Scherm­afbeelding 2026-12-07 om 01 12 54" src="https://github.com/user-attachments/assets/30c4fc92-04df-4ad7-8b5e-f02211846834" />
+<img width="596" height="244" alt="Scherm­afbeelding 2026-12-06 om 21 23 53" src="https://github.com/user-attachments/assets/d05b29b6-b66d-423c-8f37-3a8d6e4b5e00" />
+
 
 Ook heb ik de voorbereiding voor de weekly geek gedaan (het extra artikel ook gelezen en het filmpje zelfs 2 keer gekeken, vraag me niet waarom). Ik vond het opzich best wel interessant, die rechtzaak van meta wist ik al wel van, vind het wel terecht.
 
