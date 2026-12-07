@@ -490,6 +490,43 @@ Ik heb terwijl ik bezig was ook meteen een lijst met bronnen gemaakt, van welke 
 
 <img width="701" height="288" alt="Scherm­afbeelding 2026-12-07 om 20 08 59" src="https://github.com/user-attachments/assets/6fdf29bd-0fca-426d-ab19-03b02ce7f65e" />
 
+Ik heb vandaag ook meteen het practicum voor morgen gedaan. Dit zodat ik morgen de tijd heb om goed aan de slag met de website, om aan verder aan de grid te werken en deze toe te voegen aan de website. Over het practicum, ik vond het heel naar waarop er de hele tijd eigenlijk stond "je weet wel hoe dit moet" (niet letterlijk), terwijl ik het misschien een paar keer heb gedaan. Het kost mij gewoon veel onnodige tijd om alles weer op te zoeken en het voelt alsof ik een beetje word uitgelachen, en dat voelt absoluut helemaal niet fijn. Zeker omdat ik het al zo lastig vind. Ik ben er uiteindelijk wel uitgekomen.
+
+Ik had voor de navbar in het begin het verkeerd gedaan, omdat ik eigenlijk echt niet wist waar ik moest beginnen en wat de juiste element was voor een linkje en hoe je dat neer moest zetten. Dat is de eerste afbeelding, niet schrikken, ik heb het daarna gefixt omdat ik zag dat het niet klopte (er gebeurde ook niks in de preview).
+
+Ik vond de stap met de kleuren veranderen (beter contrast) heel makkelijk en ik wist eigenlijk ook meteen waar ik moest kijken in de code om de kleur te veranderen, en toen dat niet lukte ging ik in de code kijken en vond ik heel snel het probleem. Ik ben wel iets beter geworden in coderen, het is fijn om dat ook een beetje terug te zien. Andere dingen gingen iets minder soepel, maar wel beter dan de eerste keer (form dingen, hoverstate/focusstate coderen). 
+
+Het schrijven van de alt tekst voor de afbeelding vond ik wel echt lastig, want hoe leg je uit wat je precies ziet op een afbeelding aan iemand die blind is? Ik heb daar nog nooit eerder overna gedacht, en omdat ik het nu voor het eerst 'fatsoenlijk' heb gedaan, ben ik er wel overna gaan denken. Voor mij is dit ook wel interessant omdat ik natuurlijk veel afbeeldingen op mijn site ga zetten, moet ik dit voor elke afbeelding doen? Want ik weet nu al zeker dat ik bij sommige niet zal weten hoe ik ze moet beschrijven, zeker niet aan iemand die blind is.
+
+<img width="138" height="50" alt="Scherm­afbeelding 2026-12-07 om 21 06 44" src="https://github.com/user-attachments/assets/42b39903-f29c-49d3-a125-61b418af6bef" />
+<img width="143" height="76" alt="Scherm­afbeelding 2026-12-07 om 21 04 36" src="https://github.com/user-attachments/assets/5b6dbcfa-0ca6-4d7e-bc02-a515a08f8913" />
+<img width="138" height="61" alt="Scherm­afbeelding 2026-12-07 om 21 03 45" src="https://github.com/user-attachments/assets/dcce65af-ec93-45f8-bcce-ec4e04a47013" />
+<img width="137" height="31" alt="Scherm­afbeelding 2026-12-07 om 20 59 48" src="https://github.com/user-attachments/assets/999c04dc-3555-47c4-8106-6bb605a8e191" />
+<img width="69" height="31" alt="Scherm­afbeelding 2026-12-07 om 20 37 13" src="https://github.com/user-attachments/assets/e2cdb7d0-ee9e-44c3-9c2c-5ef0a6a88d7e" />
+<img width="47" height="39" alt="Scherm­afbeelding 2026-12-07 om 21 24 20" src="https://github.com/user-attachments/assets/abb1e0ae-743d-49fb-97a2-00718f21b363" />
+<img width="48" height="22" alt="Scherm­afbeelding 2026-12-07 om 21 24 08" src="https://github.com/user-attachments/assets/40d2b5a9-49bd-4897-a4a8-e938c881e29e" />
+<img width="123" height="48" alt="Scherm­afbeelding 2026-12-07 om 21 22 45" src="https://github.com/user-attachments/assets/3feffdfc-2cd4-4739-9723-4b57ff1cba49" />
+<img width="135" height="63" alt="Scherm­afbeelding 2026-12-07 om 21 16 52" src="https://github.com/user-attachments/assets/6b86e5be-3c01-4490-af94-b1e6a5b9133e" />
+<img width="67" height="23" alt="Scherm­afbeelding 2026-12-07 om 21 16 23" src="https://github.com/user-attachments/assets/5bef436b-c62f-48a5-b0a2-794193e5f5c8" />
+<img width="133" height="66" alt="Scherm­afbeelding 2026-12-07 om 21 09 46" src="https://github.com/user-attachments/assets/1c34a48e-93ac-4cf2-8c5d-90321b441b73" />
+<img width="136" height="62" alt="Scherm­afbeelding 2026-12-07 om 21 09 40" src="https://github.com/user-attachments/assets/e66ec437-916c-44bc-877b-9ec82a0b4c13" />
+<img width="70" height="57" alt="Scherm­afbeelding 2026-12-07 om 22 12 27" src="https://github.com/user-attachments/assets/84fcd9bd-185e-4c46-a443-41ea6852e5b0" />
+<img width="143" height="72" alt="Scherm­afbeelding 2026-12-07 om 22 08 56" src="https://github.com/user-attachments/assets/2835d576-bae2-4675-a6d3-1286909f4367" />
+<img width="138" height="63" alt="Scherm­afbeelding 2026-12-07 om 21 54 36" src="https://github.com/user-attachments/assets/caccfdf4-e9d3-4b48-b4c3-fc99f8698b79" />
+<img width="139" height="57" alt="Scherm­afbeelding 2026-12-07 om 21 45 07" src="https://github.com/user-attachments/assets/0e49c257-0105-4d9b-b589-4fdbd477fb4b" />
+<img width="137" height="43" alt="Scherm­afbeelding 2026-12-07 om 21 35 39" src="https://github.com/user-attachments/assets/dbbbcc26-d0ca-4ad0-80f8-0c79fb2ea7fd" />
+<img width="138" height="54" alt="Scherm­afbeelding 2026-12-07 om 21 30 09" src="https://github.com/user-attachments/assets/ffaaa999-8946-44c4-a415-3e7cbaeb19a2" />
+<img width="58" height="39" alt="Scherm­afbeelding 2026-12-07 om 21 29 34" src="https://github.com/user-attachments/assets/1a712a63-6892-4991-81f4-cdf4657fdb18" />
+<img width="143" height="60" alt="Scherm­afbeelding 2026-12-07 om 22 44 08" src="https://github.com/user-attachments/assets/a7370e76-6681-46c3-9b47-b9421b418003" />
+<img width="144" height="64" alt="Scherm­afbeelding 2026-12-07 om 22 44 01" src="https://github.com/user-attachments/assets/a39689b2-69bc-4e3f-ae79-e4874e1866e4" />
+<img width="60" height="52" alt="Scherm­afbeelding 2026-12-07 om 22 18 28" src="https://github.com/user-attachments/assets/31ecc87c-08ec-4578-bb23-d80cf8aa9ea9" />
+<img width="137" height="59" alt="Scherm­afbeelding 2026-12-07 om 22 12 43" src="https://github.com/user-attachments/assets/f380e08a-d9ec-4ff3-b570-e13f48058d41" />
+
+
+
+
+
+
 
 
 
