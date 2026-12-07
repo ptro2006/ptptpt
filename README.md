@@ -106,8 +106,15 @@ Ik ben zelfstandig ook nog verder gegaan met werken en ik heb de dark en light c
 <img width="680" height="348" alt="Scherm­afbeelding 2026-11-20 om 16 16 59" src="https://github.com/user-attachments/assets/44164ca5-ace2-4dee-84f4-bbf2dc9c38d3" />
 <img width="690" height="367" alt="Scherm­afbeelding 2026-11-20 om 16 17 10" src="https://github.com/user-attachments/assets/fcbdc217-868b-4001-9864-8b0dda9af3e3" />
 
-Ook heb ik nog kleurenpalletten gemaakt en gebrainstormed over wat ik kan doen voor de achtergrond voor de dark en light mode en de inspiratie daarvoor heb ik dan van musicvideos gepakt (letterlijk screenshots van de music videos). Ik heb de kleurenpalleten van de screenshots van de music video gepakt.
-Het tweede kleurenpallet heb ik uiteindelijk gecombineerd met een ander kleurenpallet om er 1 van te maken.
+Ook heb ik nog kleurenpalletten gemaakt en gebrainstormed over wat ik kan doen voor de achtergrond voor de dark en light mode en de inspiratie daarvoor heb ik dan van musicvideos gepakt (letterlijk screenshots van de music videos). 
+<img width="66" height="45" alt="Scherm­afbeelding 2026-11-20 om 21 18 55" src="https://github.com/user-attachments/assets/b54f41a1-44e6-4123-b1be-163b9454f5b8" />
+<img width="40" height="39" alt="Scherm­afbeelding 2026-12-07 om 18 51 44" src="https://github.com/user-attachments/assets/7ee5e0a6-b872-4ca1-b120-1365b5a130c9" />
+<img width="36" height="23" alt="Scherm­afbeelding 2026-12-07 om 18 51 35" src="https://github.com/user-attachments/assets/c22e9ae1-82fd-4a70-94b8-5c414c61dcca" />
+<img width="35" height="30" alt="Scherm­afbeelding 2026-12-07 om 18 51 30" src="https://github.com/user-attachments/assets/c36c026e-c523-4fe5-b51e-770e1fbe7b2d" />
+<img width="36" height="29" alt="Scherm­afbeelding 2026-12-07 om 18 51 51" src="https://github.com/user-attachments/assets/22daf441-1b12-4f38-8510-35100782795a" />
+
+
+Ik heb de kleurenpalleten gemaakt van de kleuren in de screenshots van de music videos. Het tweede kleurenpallet heb ik uiteindelijk gecombineerd met een ander kleurenpallet om er 1 van te maken.
 
 <img width="141" height="64" alt="Scherm­afbeelding 2026-11-20 om 21 05 25" src="https://github.com/user-attachments/assets/2d48de21-5299-4fe6-bef0-2d24e09f97f9" />
 <img width="140" height="59" alt="Scherm­afbeelding 2026-11-20 om 21 07 07" src="https://github.com/user-attachments/assets/25425148-93b5-4b5b-bc3a-3fa889ad5cc8" />
