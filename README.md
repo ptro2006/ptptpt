@@ -351,19 +351,51 @@ Vandaag heb ik het practicum formulieren gedaan, ik ben er best lang mee bezig g
 <h2> Donderdag 3 December </h2>
 Vandaag heb ik samen met een vriendin van mij, die mij al sinds het begin helpt, verder gekeken naar de website. Ik heb met haar besproken welke veranderingen ik wilde doen en zij heeft aan mij uitgelegd hoe ik die dingen uit zou kunnen werken in code. Ik heb de topbar samen met haar gedaan en samen ook gekeken naar hoe ik de fonts in @fontface kon zetten i.p.v. hoe ik het eerst had, dit hebben we met de hulp van Liz gedaan ook, omdat zij het al eerder had gedaan. Ik heb vandaag ook de achtergrond verandert naar images (ik had eerst gewoon een kleur, wilde de hele tijd images maar het lukte me steeds niet om het voor elkaar te krijgen in code), daar heeft Liz me ook mee geholpen, omdat zij dit ook al had gedaan voor haar website, heeft ze mij uitgelegd hoe ik dit eenvoudig kon doen. 
 
-Ik heb de images voor de darkmode achtergrond zelf nog vandaag uit een music video gehaald, de music video van Tabber's New Moon, de precieze seconde weet ik niet meer maar dat kan ik gemakkelijk weer vinden. Ik had 3 screenshots gemaakt (om opties te hebben), de originele afbeelding die ik wilde gebruiken was niet goed te zien door de main die in het midden staat dus ik heb nu een andere afbeelding gekozen. Ik ga het vak in het midden nog vervangen met een grid, als ik dat heb gedaan ga ik nog een keer kijken naar de achtergrond. Ook al is de achtergrond die ik nu heb ook goed, het is gewoon niet mijn eerste keuze.
+Ik heb de images voor de darkmode achtergrond zelf nog vandaag uit een music video gehaald, de music video van Tabber's New Moon, de precieze seconde weet ik niet meer maar dat kan ik gemakkelijk weer vinden. Ik had 3 screenshots gemaakt (om opties te hebben), de originele afbeelding die ik wilde gebruiken was niet goed te zien door de main die in het midden staat dus ik heb nu een andere afbeelding gekozen. Ik ga het vak in het midden nog vervangen met een grid, als ik dat heb gedaan ga ik nog een keer kijken naar de achtergrond. Ook al is de achtergrond die ik nu heb ook goed, het is gewoon niet mijn eerste keuze. 
+
+Voordat ik de screenshots van music videos had toegevoegd als achtergrond, heb ik ook nog afbeeldingen van pinterest geprobeerd die ik voor mijn visual research had uitgekozen. Om nog meer opties te verkennen echt, ik had het idee van de music video screenshots al sinds Charly dat had voorgesteld al echt in mijn hoofd zitten, ik wist meteen van welke music videos ik welke beelden willen pakken maar andere achtergronden proberen kan ook geen kwaad. Dus heb ik dat ook gedaan.
+Oh ja ik had eerst wel de verkeerde background verandert.
+
+<img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 16 29 20" src="https://github.com/user-attachments/assets/87de9a7f-a551-40dc-a69a-82f06c4c448c" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-03 om 16 29 10" src="https://github.com/user-attachments/assets/4f21be9b-09a0-4a9e-b352-d27a55e53655" />
+
+<img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 19 04 16" src="https://github.com/user-attachments/assets/359ac5fa-c1c4-40ec-a9a7-57f8f51503f4" />
+<img width="142" height="74" alt="Scherm­afbeelding 2026-12-03 om 17 19 00" src="https://github.com/user-attachments/assets/fa60d80c-dbe2-4c0f-a48b-fc1bdae50d5b" />
+
+
+De afbeelding op de achtergrond van de lightmode heb ik van de music video van XLOV's 'Tooth Gem Chiwawa', wat mijn hele inspiratie achter de stijl van de website is (ook voor de visual research van sprint 1 heb ik dit als inspiratie gebruikt). Een combinatie van XLOV's seasons greetings 2026, de Tooth Gem Chiwawa music video (die toen net uit was gekomen), en Tabber's New Moon music video is waar ik al mijn inspiratie vandaan heb gehaald. Later zijn er ook andere dingen bij gekomen, zoals de music video van SHINee's Atmos bijvoorbeeld, andere Tabber music videos en Instagram posts van onder andere XLOV.
 
 <img width="142" height="87" alt="Scherm­afbeelding 2026-12-03 om 16 59 21" src="https://github.com/user-attachments/assets/0af31b4a-68e3-4e51-ad13-7e3fc34825c0" />
 <img width="120" height="82" alt="Scherm­afbeelding 2026-12-03 om 16 59 48" src="https://github.com/user-attachments/assets/0a02e1c0-f016-494a-bdcb-30fdcfad4cc5" />
 
 
-Ik heb ook nog geprobeerd om een gradient van het gradients practicum te gebruiken voor de achtergrond van de main, maar zo dat ik in de lightmode de gradient heb als achtergrond en ik de darkmode gewoon een kleur. Ik heb gegoogled om te zien of dit kon, ik heb het eerst zelf ook op een manier geprobeerd waarop ik dacht dat het mogelijk zou zijn. Maar na 1.5 uur kwam ik er nog steeds niet uit en heb ik het opgegeven. Ik weet dat Serenity ook een gradient als achtergrond heeft, die verandert in dark en light mode, maar zij heeft twee gradients en niet 1 en dan een 'normale' kleur. Ik zal het wel aan haar vragen morgen, of zij misschien haar code met mij wilt delen, dat ik er nog even naar kan kijken en het nog een keer kan proberen
+
+Ik heb ook nog geprobeerd om een gradient van het gradients practicum te gebruiken voor de achtergrond van de main, maar zo dat ik in de lightmode de gradient heb als achtergrond en ik de darkmode gewoon een kleur. Ik heb gegoogled om te zien of dit kon, ik heb het eerst zelf ook op een manier geprobeerd waarop ik dacht dat het mogelijk zou zijn. Maar na 1.5 uur kwam ik er nog steeds niet uit en heb ik het opgegeven. Ik weet dat Serenity ook een gradient als achtergrond heeft, die verandert in dark en light mode, maar zij heeft twee gradients en niet 1 en dan een 'normale' kleur. Ik zal het wel aan haar vragen morgen, of zij misschien haar code met mij wilt delen, dat ik er nog even naar kan kijken en het nog een keer kan proberen.
+
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-04 om 09 48 59" src="https://github.com/user-attachments/assets/fb1d821e-960f-4856-b24d-d6d3863ed0f9" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-04 om 09 48 01" src="https://github.com/user-attachments/assets/f5cdbc0e-7bbf-43fb-8d25-b615d43f94a4" />
+<img width="76" height="33" alt="Scherm­afbeelding 2026-12-04 om 09 43 28" src="https://github.com/user-attachments/assets/a9ce4989-fc58-4300-85fb-886acc5eafc8" />
+<img width="112" height="61" alt="Scherm­afbeelding 2026-12-03 om 19 40 26" src="https://github.com/user-attachments/assets/91a67efd-fdaf-400e-b505-1aef48033669" />
+
 
 <h2> Vrijdag 4 December </h2>
 
 Ik heb vandaag de kleuren van de website nog een beetje aangepast, omdat ik de felle kleur geel met roze toch niet echt vond passen, zeker nu ik ook de background image had toegevoegd. Dus heb ik geel aangepast naar roze, wat beter bij de afbeelding past en de vibe van de lightmode. Ik heb nog gekeken naar de gradient achtergrond, Serenity heeft mij een foto gestuurd van haar stukje code met de gradient achtergrond, en dat heb ik geprobeerd, maar het lukte alsnog niet, dus geef ik het op. Ik vind wat ik op dit moment heb wel goed genoeg.
+De kleuren die ik nu heb passen ook goed, niet alleen bij de achtergrond images, maar ook bij mij. Iedereen die mij kent weet dat paars mijn favoriete kleur is (paarse tas, paars notitieboek, paarse laptophoes, paarse tandenborstel, paarse telefoon...ja) en mijn tweede favoriete kleur licht/babyroze is. Nog een stukje van mezelf wat ik in de website heb gestopt.
+
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-06 om 19 38 29" src="https://github.com/user-attachments/assets/6a9e98ce-7251-476b-a1e8-6354a75a353a" />
+
+
+
+
+
 
 Ook ben ik begonnen met een de grid maken in codepen, die ik later wil toevoegen aan mijn code. Maar ik wil eerst gewoon een goed begin hebben voordat ik het aan mijn website/mijn code toevoeg en dan alles sloop. Dat is echt mijn ergste nachtmerrie op dit moment. Ik moest wel weer het practicum erbij pakken, omdat bij het bouwen 'from scratch' het helemaal fout ging en ik niet wist waarom. Na een tijdje heb ik een somewhat werkende grid kunnen maken. Nog niet met de afbeeldingen enzo, omdat je in codepen niet zoveel files mag hebben ??? Maar ik heb wel alvast de andere informatie toegevoegd, zodat ik straks meteen de afbeeldingen en de styling kan doen als ik de grid heb toegevoegd aan mijn website.
+<img width="143" height="64" alt="Scherm­afbeelding 2026-12-04 om 10 36 07" src="https://github.com/user-attachments/assets/22a5a903-fc6f-4fa1-99c5-bb860e90024e" />
+<img width="137" height="61" alt="Scherm­afbeelding 2026-12-04 om 10 35 33" src="https://github.com/user-attachments/assets/dec23d6a-fd6c-4555-836b-ee4f90ec8c06" />
+<img width="142" height="64" alt="Scherm­afbeelding 2026-12-04 om 10 10 25" src="https://github.com/user-attachments/assets/8863bd98-5289-4380-87f4-138d4d4ed622" />
+
+
 
 
 
@@ -376,7 +408,10 @@ Ik heb vandaag elementen van het formulier die ik had gemaakt tijdens het practi
 
 
 
+
 Ik ben ook verder gegaan met waar ik vrijdag mee bezig was in de les (het album cover gedeelte, nog niet de grid). Ik heb de lyrics die ik dan op de site wil zetten heb ik voor het grootste gedeelte uitgekozen en een plan bedacht van hoe ik het ga maken. 
+
+Ook heb ik de voorbereiding voor de weekly geek gedaan (het extra artikel ook gelezen en het filmpje zelfs 2 keer gekeken, vraag me niet waarom). Ik vond het opzich best wel interessant, die rechtzaak van meta wist ik al wel van, vind het wel terecht.
 
 
 
