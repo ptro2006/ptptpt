@@ -378,6 +378,11 @@ Ik heb ook nog geprobeerd om een gradient van het gradients practicum te gebruik
 <img width="112" height="61" alt="Scherm­afbeelding 2026-12-03 om 19 40 26" src="https://github.com/user-attachments/assets/91a67efd-fdaf-400e-b505-1aef48033669" />
 
 
+De vriendin heeft ook meteen met mij gekeken naar het formulier van het practicum en gevonden waar het stukje code stond wat de border paars maakte en dat hebben aangepast.
+
+<img width="134" height="65" alt="Scherm­afbeelding 2026-12-03 om 13 22 56" src="https://github.com/user-attachments/assets/a54c3e33-feca-4ff6-a776-6b27b91e4cef" />
+
+
 <h2> Vrijdag 4 December </h2>
 
 Ik heb vandaag de kleuren van de website nog een beetje aangepast, omdat ik de felle kleur geel met roze toch niet echt vond passen, zeker nu ik ook de background image had toegevoegd. Dus heb ik geel aangepast naar roze, wat beter bij de afbeelding past en de vibe van de lightmode. Ik heb nog gekeken naar de gradient achtergrond, Serenity heeft mij een foto gestuurd van haar stukje code met de gradient achtergrond, en dat heb ik geprobeerd, maar het lukte alsnog niet, dus geef ik het op. Ik vind wat ik op dit moment heb wel goed genoeg.
