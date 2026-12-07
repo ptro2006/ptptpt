@@ -461,7 +461,11 @@ Vandaag de Bi-weekly geek gedaan, ik zat in een groepje met Liz en Emily (en Tha
 <img width="204" height="153" alt="WhatsApp Image 2026-12-07 at 15 08 30" src="https://github.com/user-attachments/assets/5149a925-1367-42e0-a6a4-bbe9cce33ad1" />
 <img width="204" height="153" alt="WhatsApp Image 2026-12-07 at 15 08 18" src="https://github.com/user-attachments/assets/461ce7b5-893d-4ce0-b1eb-1fe4673b16ea" />
 
-En verder heb ik nog met de screenreader gewerkt in de les, eerst met mn touchpad nog wel erbij en later met alleen mijn toetsenbord. Het was nog best wel lastig en ik moet er nog wel mee oefenen. Ik had nog geen Engelse stem gedownload, dus heb ik er 1 uitgezocht en die gedownload. Die kan ik nu ook gebruiken. Omdat veel tekst op mijn website in het Engels is, zit ik eraan te denken om mijn hele website in het Engels te maken.
+En verder heb ik nog met de screenreader gewerkt in de les, eerst met mn touchpad nog wel erbij en later met alleen mijn toetsenbord. Het was nog best wel lastig en ik heb ook gemerkt dat ik er echt nog mee moet oefenen. Ik had nog geen Engelse stem gedownload op mijn laptop voor de screenreader, dus heb ik er 1 uitgezocht en die gedownload. Die kan ik nu ook gebruiken. Omdat veel tekst op mijn website in het Engels is, zit ik eraan te denken om mijn hele website in het Engels te maken. Dat past beter bij de lyrics waarvan de meeste naar het Engels zijn vertaald. Ik denk als ze nog een keer vertaald worden naar het Nederlands, de betekenis van de tekst te veel zal veranderen. Sommige dingen kan je niet vertalen, of als je iets vertaald verandert de betekenis een klein beetje/komt het net iets anders over. Dus lijkt het mij verstandig om de lyrics zo te houden.
+
+<img width="137" height="77" alt="Scherm­afbeelding 2026-12-07 om 13 27 46" src="https://github.com/user-attachments/assets/0cd340ec-b999-4c75-8dcb-bd75e0241d34" />
+
+
 
 Ik heb ook nog de WCAG checklist gedaan met Liz en Thanja, ik heb met Thanja naar Liz haar website gekeken en Liz heeft met Thanja naar mijn website gekeken. Bij de checklist van mijn website zijn sommige yes/no vragen niet ingevuld maar dat is omdat ik er nog naar moet kijken, omdat het nog niet klaar is.
 <img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25" src="https://github.com/user-attachments/assets/0b8e4dbe-165d-4c8b-a29c-a5dcb73e0fed" />
