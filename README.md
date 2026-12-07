@@ -37,15 +37,13 @@ Opdracht van Nicky (eerste les vrijdag) gedaan en meteen toegepast wat ik heb ge
 
 
 
-
-
 <h2>Maandag 16 November</h2>
 Vandaag helaas niet veel kunnen doen. Ben bij de uitleg/intro geweest over sprint 1. Een vriendin heeft me wel geholpen met VsCodium en GitHub uitvogelen.
 
 <h2> Dinsdag 17 November</h2>
 Nog gekeken naar de opdrachten van vorige week met CSS, ik kwam er zelf niet uit, dus heb ik een vriendin die ervaring heeft met coderen gevraagd om hulp en zo ben ik een stukje verder gekomen. Maar ik heb het het nog niet af.
 Practicum light & dark theme gedaan, mooie kleuren ervoor uitgekozen. De eerste oefening heeft me heel veel tijd gekost, omdat het steeds niet goed ging. Om dit op te lossen heb ik de uitwerking bekeken en die code vergeleken met mijn code. Dit heb ik gedaan tot ik het probleem tegenkwam (was een paar ; vergeten en had op sommige plekken nog een pijltje staan. En toen deed het het wel, de kleuren veranderden naar de kleuren die ik had uitgekozen (in dark en light mode). Ben doorgegaan naar de tweede oefening, hier liep ik ook wel vast, maar ik heb er minder lang over gedaan dan oefening 1. Ik snap het dus, ondanks dat ik zoveel tijd nodig had voor de eerste opdracht, wel iets beter dan eerst.
-Ook gekeken naar hoe ik de presentatie kon maken, ben lang mee bezig geweest met proberen te kijken hoe ik aanpassingen kon maken maar ik kwma er niet uit. Uiteindelijk heb ik wel 50 fotos verzameld en bedacht welke patronen/kenmerkende dingen steeds terugkomen in de afbeeldingen.
+Ook gekeken naar hoe ik de presentatie kon maken, ben lang mee bezig geweest met proberen te kijken hoe ik aanpassingen kon maken maar ik kwma er niet uit. Uiteindelijk heb ik wel 50 fotos verzameld en bedacht welke patronen/kenmerkende dingen steeds terugkomen in de afbeeldingen en wat het verband is tussen de afbeeldingen.
 
 <img width="297" height="201" alt="Scherm­afbeelding 2026-11-17 om 21 01 46" src="https://github.com/user-attachments/assets/fefd9471-4122-4793-9c97-eb1080712e04" />
 <img width="292" height="220" alt="Scherm­afbeelding 2026-11-17 om 21 03 17" src="https://github.com/user-attachments/assets/45b663dd-7c30-4afc-ae9b-7d9bfd67fe7f" />
@@ -71,6 +69,10 @@ Na de les heb ik het practicum mooie kleuren en gradients gevolgd. Ik persoonlij
 <img width="282" height="332" alt="Scherm­afbeelding 2026-11-19 om 14 03 09" src="https://github.com/user-attachments/assets/fdc75644-3197-4159-adae-7bba8a799a0c" />
 <img width="285" height="223" alt="Scherm­afbeelding 2026-11-19 om 14 03 17" src="https://github.com/user-attachments/assets/a7954509-c340-49cd-b0c4-b0238b6019a0" />
 
+Crazy eight gedaan ook in de les.
+<img width="185" height="138" alt="WhatsApp Image 2026-12-07 at 15 00 27" src="https://github.com/user-attachments/assets/3e298fe7-f32b-4d84-a46c-9d831a10e741" />
+
+
 Check out
 <b>Leg uit waar het Visual Research in 3 stappen naartoe werkt: </b>
 ​Bij visuele research ga je vanuit visuele bronnen (in mijn geval pinterest en die typographic posters site) op zoek naar kleuren, vormen en lettertypen die goed passen bij je onderwerp.
@@ -86,7 +88,6 @@ Ik heb mijn favoriete ideeën gepakt van de crazy eight die ik gisteren in de le
 <img width="160" height="240" alt="AdobeColor-My Color Theme" src="https://github.com/user-attachments/assets/72995d5d-93b1-4c0e-b34f-518e63652411" />
 <img width="190" height="136" alt="WhatsApp Image 2026-11-20 at 15 13 39" src="https://github.com/user-attachments/assets/7101730e-53e1-4ab0-9f9c-97fd11eaf290" />
 <img width="133" height="187" alt="WhatsApp Image 2026-11-20 at 15 13 39 (1)" src="https://github.com/user-attachments/assets/b1ace57f-2d45-4969-8a7a-5bb6d5506be4" />
-
 
 
 
