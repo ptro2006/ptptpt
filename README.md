@@ -16,6 +16,9 @@ Dit weet ik niet precies.
 <h2>Donderdag 12 November 2026 - Thuis </h2>
 Weer opgepakt waar ik maandag aan begonnen was, maar mee was gestopt omdat ik vastliep. VSCodium gedownload en de stappen op DLO gevolgd. Kom er niet helemaal uit maar zal om hulp vragen.
 
+<img width="137" height="71" alt="Scherm­afbeelding 2026-11-09 om 13 29 44" src="https://github.com/user-attachments/assets/1ab67a00-2033-43b9-85b3-2387b512e756" />
+
+
 <h2> Vrijdag 13 November - Checkout </h2>
 Bij de tweede les 'leren schetsen' op een goede, duidelijke manier. We begonnen met kijken naar onze oude schetsen, ik had die van mij niet mee dus heb ik samen met Shajiah en Serenity naar die van Serenity gekeken (beste naar minste). Daarna hebben we lijnen, vierkanten en onze telefoon op ware grootte geschetst. Ook hebben we geleerd over highlights en schaduwen gebruiken in de schets om dingen extra duidelijk aan te geven (aan jezelf en andere mensen) en annotaties bij schetsen zetten. Daarna gingen we wat we hadden geoefend combineren in een opdracht, waar we een mi-fi schets moesten maken van een scherm van een website/app die we veel gebruiken. Dit ging goed, ik heb zelf al veel ervaring met schetsen dus dit was een goede refresher voor mij.
 
@@ -37,15 +40,13 @@ Opdracht van Nicky (eerste les vrijdag) gedaan en meteen toegepast wat ik heb ge
 
 
 
-
-
 <h2>Maandag 16 November</h2>
 Vandaag helaas niet veel kunnen doen. Ben bij de uitleg/intro geweest over sprint 1. Een vriendin heeft me wel geholpen met VsCodium en GitHub uitvogelen.
 
 <h2> Dinsdag 17 November</h2>
 Nog gekeken naar de opdrachten van vorige week met CSS, ik kwam er zelf niet uit, dus heb ik een vriendin die ervaring heeft met coderen gevraagd om hulp en zo ben ik een stukje verder gekomen. Maar ik heb het het nog niet af.
 Practicum light & dark theme gedaan, mooie kleuren ervoor uitgekozen. De eerste oefening heeft me heel veel tijd gekost, omdat het steeds niet goed ging. Om dit op te lossen heb ik de uitwerking bekeken en die code vergeleken met mijn code. Dit heb ik gedaan tot ik het probleem tegenkwam (was een paar ; vergeten en had op sommige plekken nog een pijltje staan. En toen deed het het wel, de kleuren veranderden naar de kleuren die ik had uitgekozen (in dark en light mode). Ben doorgegaan naar de tweede oefening, hier liep ik ook wel vast, maar ik heb er minder lang over gedaan dan oefening 1. Ik snap het dus, ondanks dat ik zoveel tijd nodig had voor de eerste opdracht, wel iets beter dan eerst.
-Ook gekeken naar hoe ik de presentatie kon maken, ben lang mee bezig geweest met proberen te kijken hoe ik aanpassingen kon maken maar ik kwma er niet uit. Uiteindelijk heb ik wel 50 fotos verzameld en bedacht welke patronen/kenmerkende dingen steeds terugkomen in de afbeeldingen.
+Ook gekeken naar hoe ik de presentatie kon maken, ben lang mee bezig geweest met proberen te kijken hoe ik aanpassingen kon maken maar ik kwma er niet uit. Uiteindelijk heb ik wel 50 fotos verzameld en bedacht welke patronen/kenmerkende dingen steeds terugkomen in de afbeeldingen en wat het verband is tussen de afbeeldingen.
 
 <img width="297" height="201" alt="Scherm­afbeelding 2026-11-17 om 21 01 46" src="https://github.com/user-attachments/assets/fefd9471-4122-4793-9c97-eb1080712e04" />
 <img width="292" height="220" alt="Scherm­afbeelding 2026-11-17 om 21 03 17" src="https://github.com/user-attachments/assets/45b663dd-7c30-4afc-ae9b-7d9bfd67fe7f" />
@@ -71,6 +72,10 @@ Na de les heb ik het practicum mooie kleuren en gradients gevolgd. Ik persoonlij
 <img width="282" height="332" alt="Scherm­afbeelding 2026-11-19 om 14 03 09" src="https://github.com/user-attachments/assets/fdc75644-3197-4159-adae-7bba8a799a0c" />
 <img width="285" height="223" alt="Scherm­afbeelding 2026-11-19 om 14 03 17" src="https://github.com/user-attachments/assets/a7954509-c340-49cd-b0c4-b0238b6019a0" />
 
+Crazy eight gedaan ook in de les.
+<img width="185" height="138" alt="WhatsApp Image 2026-12-07 at 15 00 27" src="https://github.com/user-attachments/assets/3e298fe7-f32b-4d84-a46c-9d831a10e741" />
+
+
 Check out
 <b>Leg uit waar het Visual Research in 3 stappen naartoe werkt: </b>
 ​Bij visuele research ga je vanuit visuele bronnen (in mijn geval pinterest en die typographic posters site) op zoek naar kleuren, vormen en lettertypen die goed passen bij je onderwerp.
@@ -89,7 +94,6 @@ Ik heb mijn favoriete ideeën gepakt van de crazy eight die ik gisteren in de le
 
 
 
-
 <h2> Vrijdag 20 November - Checkout </h2>
 Ik kreeg in de les een vel met de titel "Jouw schermschetsen beoordelen", we moesten naar onze eigen schetsen kijken en beoordelen of ze wel webby genoeg waren. Ik heb dit voor elke schets gemaakt die ik heb gemaakt als huiswerk gisteren (5 in totaal dus). In de les verder gegaan met ideeën bedenken voor mijn garden. Ik heb dan omdat mijn idee veel over muziek gaat, door mijn playlist (4000+ liedjes..) heengekeken en liedjes uitgekozen waar ik persoonlijk veel van hou en waarvan de cover goed zou kunnen passen bij mijn 'visie' (ik heb een idee in mijn hoofd). Verder heb ik erover nagedacht om misschien de inhoud van de dark en light mode anders te maken, dat zou wel interessant zijn maar het is minder accessible doordat er van elke versie maar 1 is dan Verder hebben we in de les gekeken naar hoe we onze ideeën kunnen vertalen naar code, bij de 3 voorbeelden werden manieren genoemd waarop dingen gecodeerd konden worden waar ik ook wel wat aan had, dus daar heb ik een foto van gemaakt. Verder heb ik van 2 docenten feedback gehad, over wat ik zou kunnen qua vormgeving (ook met de afbeeldingen die ik had verzameld bij de visual research) en over wat ik met code kan doen, om een begin te maken.
 
@@ -102,8 +106,15 @@ Ik ben zelfstandig ook nog verder gegaan met werken en ik heb de dark en light c
 <img width="680" height="348" alt="Scherm­afbeelding 2026-11-20 om 16 16 59" src="https://github.com/user-attachments/assets/44164ca5-ace2-4dee-84f4-bbf2dc9c38d3" />
 <img width="690" height="367" alt="Scherm­afbeelding 2026-11-20 om 16 17 10" src="https://github.com/user-attachments/assets/fcbdc217-868b-4001-9864-8b0dda9af3e3" />
 
-Ook heb ik nog kleurenpalletten gemaakt en gebrainstormed over wat ik kan doen voor de achtergrond voor de dark en light mode en de inspiratie daarvoor heb ik dan van musicvideos gepakt (letterlijk screenshots van de music videos). Ik heb de kleurenpalleten van de screenshots van de music video gepakt.
-Het tweede kleurenpallet heb ik uiteindelijk gecombineerd met een ander kleurenpallet om er 1 van te maken.
+Ook heb ik nog kleurenpalletten gemaakt en gebrainstormed over wat ik kan doen voor de achtergrond voor de dark en light mode en de inspiratie daarvoor heb ik dan van musicvideos gepakt (letterlijk screenshots van de music videos). 
+<img width="66" height="45" alt="Scherm­afbeelding 2026-11-20 om 21 18 55" src="https://github.com/user-attachments/assets/b54f41a1-44e6-4123-b1be-163b9454f5b8" />
+<img width="40" height="39" alt="Scherm­afbeelding 2026-12-07 om 18 51 44" src="https://github.com/user-attachments/assets/7ee5e0a6-b872-4ca1-b120-1365b5a130c9" />
+<img width="36" height="23" alt="Scherm­afbeelding 2026-12-07 om 18 51 35" src="https://github.com/user-attachments/assets/c22e9ae1-82fd-4a70-94b8-5c414c61dcca" />
+<img width="35" height="30" alt="Scherm­afbeelding 2026-12-07 om 18 51 30" src="https://github.com/user-attachments/assets/c36c026e-c523-4fe5-b51e-770e1fbe7b2d" />
+<img width="36" height="29" alt="Scherm­afbeelding 2026-12-07 om 18 51 51" src="https://github.com/user-attachments/assets/22daf441-1b12-4f38-8510-35100782795a" />
+
+
+Ik heb de kleurenpalleten gemaakt van de kleuren in de screenshots van de music videos. Het tweede kleurenpallet heb ik uiteindelijk gecombineerd met een ander kleurenpallet om er 1 van te maken.
 
 <img width="141" height="64" alt="Scherm­afbeelding 2026-11-20 om 21 05 25" src="https://github.com/user-attachments/assets/2d48de21-5299-4fe6-bef0-2d24e09f97f9" />
 <img width="140" height="59" alt="Scherm­afbeelding 2026-11-20 om 21 07 07" src="https://github.com/user-attachments/assets/25425148-93b5-4b5b-bc3a-3fa889ad5cc8" />
@@ -351,19 +362,58 @@ Vandaag heb ik het practicum formulieren gedaan, ik ben er best lang mee bezig g
 <h2> Donderdag 3 December </h2>
 Vandaag heb ik samen met een vriendin van mij, die mij al sinds het begin helpt, verder gekeken naar de website. Ik heb met haar besproken welke veranderingen ik wilde doen en zij heeft aan mij uitgelegd hoe ik die dingen uit zou kunnen werken in code. Ik heb de topbar samen met haar gedaan en samen ook gekeken naar hoe ik de fonts in @fontface kon zetten i.p.v. hoe ik het eerst had, dit hebben we met de hulp van Liz gedaan ook, omdat zij het al eerder had gedaan. Ik heb vandaag ook de achtergrond verandert naar images (ik had eerst gewoon een kleur, wilde de hele tijd images maar het lukte me steeds niet om het voor elkaar te krijgen in code), daar heeft Liz me ook mee geholpen, omdat zij dit ook al had gedaan voor haar website, heeft ze mij uitgelegd hoe ik dit eenvoudig kon doen. 
 
-Ik heb de images voor de darkmode achtergrond zelf nog vandaag uit een music video gehaald, de music video van Tabber's New Moon, de precieze seconde weet ik niet meer maar dat kan ik gemakkelijk weer vinden. Ik had 3 screenshots gemaakt (om opties te hebben), de originele afbeelding die ik wilde gebruiken was niet goed te zien door de main die in het midden staat dus ik heb nu een andere afbeelding gekozen. Ik ga het vak in het midden nog vervangen met een grid, als ik dat heb gedaan ga ik nog een keer kijken naar de achtergrond. Ook al is de achtergrond die ik nu heb ook goed, het is gewoon niet mijn eerste keuze.
+Ik heb de images voor de darkmode achtergrond zelf nog vandaag uit een music video gehaald, de music video van Tabber's New Moon, de precieze seconde weet ik niet meer maar dat kan ik gemakkelijk weer vinden. Ik had 3 screenshots gemaakt (om opties te hebben), de originele afbeelding die ik wilde gebruiken was niet goed te zien door de main die in het midden staat dus ik heb nu een andere afbeelding gekozen. Ik ga het vak in het midden nog vervangen met een grid, als ik dat heb gedaan ga ik nog een keer kijken naar de achtergrond. Ook al is de achtergrond die ik nu heb ook goed, het is gewoon niet mijn eerste keuze. 
+
+Voordat ik de screenshots van music videos had toegevoegd als achtergrond, heb ik ook nog afbeeldingen van pinterest geprobeerd die ik voor mijn visual research had uitgekozen. Om nog meer opties te verkennen echt, ik had het idee van de music video screenshots al sinds Charly dat had voorgesteld al echt in mijn hoofd zitten, ik wist meteen van welke music videos ik welke beelden willen pakken maar andere achtergronden proberen kan ook geen kwaad. Dus heb ik dat ook gedaan.
+Oh ja ik had eerst wel de verkeerde background verandert.
+
+<img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 16 29 20" src="https://github.com/user-attachments/assets/87de9a7f-a551-40dc-a69a-82f06c4c448c" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-03 om 16 29 10" src="https://github.com/user-attachments/assets/4f21be9b-09a0-4a9e-b352-d27a55e53655" />
+
+<img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 19 04 16" src="https://github.com/user-attachments/assets/359ac5fa-c1c4-40ec-a9a7-57f8f51503f4" />
+<img width="142" height="74" alt="Scherm­afbeelding 2026-12-03 om 17 19 00" src="https://github.com/user-attachments/assets/fa60d80c-dbe2-4c0f-a48b-fc1bdae50d5b" />
+<img width="142" height="73" alt="Scherm­afbeelding 2026-12-03 om 19 09 52" src="https://github.com/user-attachments/assets/27e6895d-a835-476a-9add-df85b6bf8f32" />
+<img width="142" height="72" alt="Scherm­afbeelding 2026-12-03 om 19 07 11" src="https://github.com/user-attachments/assets/1dd81868-4113-4515-9eba-cf0c3bd891a0" />
+
+
+De afbeelding op de achtergrond van de lightmode heb ik van de music video van XLOV's 'Tooth Gem Chiwawa', wat mijn hele inspiratie achter de stijl van de website is (ook voor de visual research van sprint 1 heb ik dit als inspiratie gebruikt). Een combinatie van XLOV's seasons greetings 2026, de Tooth Gem Chiwawa music video (die toen net uit was gekomen), en Tabber's New Moon music video is waar ik al mijn inspiratie vandaan heb gehaald. Later zijn er ook andere dingen bij gekomen, zoals de music video van SHINee's Atmos bijvoorbeeld, andere Tabber music videos en Instagram posts van onder andere XLOV.
 
 <img width="142" height="87" alt="Scherm­afbeelding 2026-12-03 om 16 59 21" src="https://github.com/user-attachments/assets/0af31b4a-68e3-4e51-ad13-7e3fc34825c0" />
 <img width="120" height="82" alt="Scherm­afbeelding 2026-12-03 om 16 59 48" src="https://github.com/user-attachments/assets/0a02e1c0-f016-494a-bdcb-30fdcfad4cc5" />
 
 
-Ik heb ook nog geprobeerd om een gradient van het gradients practicum te gebruiken voor de achtergrond van de main, maar zo dat ik in de lightmode de gradient heb als achtergrond en ik de darkmode gewoon een kleur. Ik heb gegoogled om te zien of dit kon, ik heb het eerst zelf ook op een manier geprobeerd waarop ik dacht dat het mogelijk zou zijn. Maar na 1.5 uur kwam ik er nog steeds niet uit en heb ik het opgegeven. Ik weet dat Serenity ook een gradient als achtergrond heeft, die verandert in dark en light mode, maar zij heeft twee gradients en niet 1 en dan een 'normale' kleur. Ik zal het wel aan haar vragen morgen, of zij misschien haar code met mij wilt delen, dat ik er nog even naar kan kijken en het nog een keer kan proberen
+
+Ik heb ook nog geprobeerd om een gradient van het gradients practicum te gebruiken voor de achtergrond van de main, maar zo dat ik in de lightmode de gradient heb als achtergrond en ik de darkmode gewoon een kleur. Ik heb gegoogled om te zien of dit kon, ik heb het eerst zelf ook op een manier geprobeerd waarop ik dacht dat het mogelijk zou zijn. Maar na 1.5 uur kwam ik er nog steeds niet uit en heb ik het opgegeven. Ik weet dat Serenity ook een gradient als achtergrond heeft, die verandert in dark en light mode, maar zij heeft twee gradients en niet 1 en dan een 'normale' kleur. Ik zal het wel aan haar vragen morgen, of zij misschien haar code met mij wilt delen, dat ik er nog even naar kan kijken en het nog een keer kan proberen.
+
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-04 om 09 48 59" src="https://github.com/user-attachments/assets/fb1d821e-960f-4856-b24d-d6d3863ed0f9" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-04 om 09 48 01" src="https://github.com/user-attachments/assets/f5cdbc0e-7bbf-43fb-8d25-b615d43f94a4" />
+<img width="76" height="33" alt="Scherm­afbeelding 2026-12-04 om 09 43 28" src="https://github.com/user-attachments/assets/a9ce4989-fc58-4300-85fb-886acc5eafc8" />
+<img width="112" height="61" alt="Scherm­afbeelding 2026-12-03 om 19 40 26" src="https://github.com/user-attachments/assets/91a67efd-fdaf-400e-b505-1aef48033669" />
+
+
+De vriendin heeft ook meteen met mij gekeken naar het formulier van het practicum en gevonden waar het stukje code stond wat de border paars maakte en dat hebben aangepast.
+
+<img width="134" height="65" alt="Scherm­afbeelding 2026-12-03 om 13 22 56" src="https://github.com/user-attachments/assets/a54c3e33-feca-4ff6-a776-6b27b91e4cef" />
+
 
 <h2> Vrijdag 4 December </h2>
 
 Ik heb vandaag de kleuren van de website nog een beetje aangepast, omdat ik de felle kleur geel met roze toch niet echt vond passen, zeker nu ik ook de background image had toegevoegd. Dus heb ik geel aangepast naar roze, wat beter bij de afbeelding past en de vibe van de lightmode. Ik heb nog gekeken naar de gradient achtergrond, Serenity heeft mij een foto gestuurd van haar stukje code met de gradient achtergrond, en dat heb ik geprobeerd, maar het lukte alsnog niet, dus geef ik het op. Ik vind wat ik op dit moment heb wel goed genoeg.
+De kleuren die ik nu heb passen ook goed, niet alleen bij de achtergrond images, maar ook bij mij. Iedereen die mij kent weet dat paars mijn favoriete kleur is (paarse tas, paars notitieboek, paarse laptophoes, paarse tandenborstel, paarse telefoon...ja) en mijn tweede favoriete kleur licht/babyroze is. Nog een stukje van mezelf wat ik in de website heb gestopt.
+
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-06 om 19 38 29" src="https://github.com/user-attachments/assets/6a9e98ce-7251-476b-a1e8-6354a75a353a" />
+
+
+
+
+
 
 Ook ben ik begonnen met een de grid maken in codepen, die ik later wil toevoegen aan mijn code. Maar ik wil eerst gewoon een goed begin hebben voordat ik het aan mijn website/mijn code toevoeg en dan alles sloop. Dat is echt mijn ergste nachtmerrie op dit moment. Ik moest wel weer het practicum erbij pakken, omdat bij het bouwen 'from scratch' het helemaal fout ging en ik niet wist waarom. Na een tijdje heb ik een somewhat werkende grid kunnen maken. Nog niet met de afbeeldingen enzo, omdat je in codepen niet zoveel files mag hebben ??? Maar ik heb wel alvast de andere informatie toegevoegd, zodat ik straks meteen de afbeeldingen en de styling kan doen als ik de grid heb toegevoegd aan mijn website.
+<img width="143" height="64" alt="Scherm­afbeelding 2026-12-04 om 10 36 07" src="https://github.com/user-attachments/assets/22a5a903-fc6f-4fa1-99c5-bb860e90024e" />
+<img width="137" height="61" alt="Scherm­afbeelding 2026-12-04 om 10 35 33" src="https://github.com/user-attachments/assets/dec23d6a-fd6c-4555-836b-ee4f90ec8c06" />
+<img width="142" height="64" alt="Scherm­afbeelding 2026-12-04 om 10 10 25" src="https://github.com/user-attachments/assets/8863bd98-5289-4380-87f4-138d4d4ed622" />
+
+
 
 
 
@@ -372,11 +422,70 @@ Ik kreeg feedback van de docenten. Dus ik was opzich goed opweg, het idee van de
 
 <h2> Zondag 5 December </h2>
 
-Ik heb vandaag elementen van het formulier die ik had gemaakt tijdens het practicum van afgelopen dinsdag (wat ik woensdag heb gedaan) toegevoegd aan de website. het was even sleutelen en ik heb sommige dingen die ik had toegevoegd tijdens het practicum weggehaald omdat ik ze overbodig vond (zoals dat de achtergrondkleur verandert als je bijv je e-mailadres 'goed' hebt ingevuld). Ik heb ook een paar kleine aanpassingen gedaan aan bijvoorbeeld de breedte van het formulier en de padding. Omdat het formulier nu in de stijl van mijn website is en met het font en de kleuren die ik heb uitgekozen, moest ik wel wat dingen aanpassen. Ik moet nog wel de tekst bij de disclaimer dingen, die vakjes die je aan moet vinken, aanpassen maar ik weet nog niet precies wat ik er wil neerzetten omdat ik ook nog niet precies weet waar ik het formulier precies voor wil gebruiken.
+Ik heb vandaag elementen van het formulier die ik had gemaakt tijdens het practicum van afgelopen dinsdag (wat ik woensdag heb gedaan) toegevoegd aan de website. het was even sleutelen. Ik wist bijvoorbeeld niet meer waar de fieldset dinges in html voor was. Dus heb ik dat opgezocht, daar werd ik niet veel wijzer van, toen heb ik op DLO gekeken bij het practicum en toen snapte ik het wel weer goed genoeg om het in mijn code te zetten.
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-06 om 19 29 05" src="https://github.com/user-attachments/assets/3de25477-ca36-4082-b527-04f5b3ee5e7c" />
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-06 om 19 30 01" src="https://github.com/user-attachments/assets/f85302b9-9af2-4088-b43a-bfe53a38e117" />
+
+
+Ik heb sommige dingen die ik had toegevoegd tijdens het practicum weggehaald omdat ik ze overbodig vond (zoals dat de achtergrondkleur verandert als je bijv je e-mailadres 'goed' hebt ingevuld). Ik heb ook een paar kleine aanpassingen gedaan aan bijvoorbeeld de breedte van het formulier en de padding. Omdat het formulier nu in de stijl van mijn website is en met het font en de kleuren die ik heb uitgekozen, moest ik wel wat dingen aanpassen. Ik moet nog wel de tekst bij de disclaimer dingen, die vakjes die je aan moet vinken, aanpassen maar ik weet nog niet precies wat ik er wil neerzetten omdat ik ook nog niet precies weet waar ik het formulier precies voor wil gebruiken.
+
+<img width="99" height="61" alt="Scherm­afbeelding 2026-12-06 om 19 48 55" src="https://github.com/user-attachments/assets/4ae4be96-19e3-4a6c-82e1-ba0e60898c20" />
+<img width="91" height="59" alt="Scherm­afbeelding 2026-12-06 om 19 46 01" src="https://github.com/user-attachments/assets/bcd7be9d-ae4a-4a44-8843-fc37ce53d050" />
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-06 om 19 38 36" src="https://github.com/user-attachments/assets/ee15526c-9a51-4484-b93b-ad927d14a27c" />
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-06 om 19 38 29" src="https://github.com/user-attachments/assets/3ee02eba-9944-451b-894e-2e267646b53d" />
+<img width="106" height="56" alt="Scherm­afbeelding 2026-12-06 om 19 37 58" src="https://github.com/user-attachments/assets/66e46c09-6d31-4cef-ac82-98690d100de9" />
+<img width="405" height="76" alt="Scherm­afbeelding 2026-12-06 om 20 07 25" src="https://github.com/user-attachments/assets/11f28f7e-6923-4938-93e8-73912c4fb47e" />
+<img width="102" height="465" alt="Scherm­afbeelding 2026-12-06 om 20 01 54" src="https://github.com/user-attachments/assets/b28ad9ff-a09d-4764-a33b-7238450b85b0" />
+<img width="66" height="73" alt="Scherm­afbeelding 2026-12-06 om 19 56 30" src="https://github.com/user-attachments/assets/cef76268-b0c5-4009-bcad-5373bc47571d" />
+<img width="57" height="72" alt="Scherm­afbeelding 2026-12-06 om 19 55 40" src="https://github.com/user-attachments/assets/3afa619f-79ea-4909-818a-2b3485be5ea4" />
+<img width="70" height="60" alt="Scherm­afbeelding 2026-12-06 om 19 50 44" src="https://github.com/user-attachments/assets/8869122a-6fe5-464f-8b7e-ca0353a190e7" />
+<img width="64" height="55" alt="Scherm­afbeelding 2026-12-06 om 20 22 36" src="https://github.com/user-attachments/assets/ff63db13-d8f4-4a03-8508-80b9bbabf924" />
+<img width="548" height="90" alt="Scherm­afbeelding 2026-12-06 om 20 22 04" src="https://github.com/user-attachments/assets/7fcd046b-9bab-4d7f-b58d-8a90d2a5580d" />
+<img width="58" height="50" alt="Scherm­afbeelding 2026-12-06 om 20 21 39" src="https://github.com/user-attachments/assets/c18892a6-69ab-4bd2-96dc-bc61d482f622" />
+<img width="144" height="93" alt="Scherm­afbeelding 2026-12-06 om 20 21 35" src="https://github.com/user-attachments/assets/01cde8f9-3a88-4f5f-84ad-4c428685d716" />
+
+
+
+
+Ik had ook de kleur van het verkeerde gedeelte eerst en vroeg me af waarom er niks as gebeurd. Dan moet je ook niet de kleur van de forms aanpassen maar die van de fieldsets. 
+<img width="112" height="100" alt="Scherm­afbeelding 2026-12-06 om 20 04 52" src="https://github.com/user-attachments/assets/b68530aa-b7e2-41ce-8434-0089024bfedf" />
+<img width="115" height="115" alt="Scherm­afbeelding 2026-12-06 om 20 04 43" src="https://github.com/user-attachments/assets/65975135-9afd-4c10-a535-ab1cc91e7d35" />
+
 
 
 
 Ik ben ook verder gegaan met waar ik vrijdag mee bezig was in de les (het album cover gedeelte, nog niet de grid). Ik heb de lyrics die ik dan op de site wil zetten heb ik voor het grootste gedeelte uitgekozen en een plan bedacht van hoe ik het ga maken. 
+
+<img width="51" height="44" alt="Scherm­afbeelding 2026-12-06 om 20 28 17" src="https://github.com/user-attachments/assets/a5346d03-95a5-48fe-90db-5678b97dc3a3" />
+
+Ik heb ook misschien een idee gekregen voor iets wat ik kan toevoegen maar ik weet niet of de website er dan te druk van word, dat zie ik pas als ik het probeer en ik ben nog lang niet zo ver dus voor nu hou ik het idee in mijn achterhoofd.
+<img width="40" height="16" alt="Scherm­afbeelding 2026-12-07 om 01 12 54" src="https://github.com/user-attachments/assets/30c4fc92-04df-4ad7-8b5e-f02211846834" />
+<img width="596" height="244" alt="Scherm­afbeelding 2026-12-06 om 21 23 53" src="https://github.com/user-attachments/assets/d05b29b6-b66d-423c-8f37-3a8d6e4b5e00" />
+
+
+Ook heb ik de voorbereiding voor de weekly geek gedaan (het extra artikel ook gelezen en het filmpje zelfs 2 keer gekeken, vraag me niet waarom). Ik vond het opzich best wel interessant, die rechtzaak van meta wist ik al wel van, vind het wel terecht.
+
+<h2> Maandag 7 December</h2>
+
+Vandaag de Bi-weekly geek gedaan, ik zat in een groepje met Liz en Emily (en Thanja). Het was wel een interessant onderwerp.
+<img width="204" height="153" alt="WhatsApp Image 2026-12-07 at 15 08 30" src="https://github.com/user-attachments/assets/5149a925-1367-42e0-a6a4-bbe9cce33ad1" />
+<img width="204" height="153" alt="WhatsApp Image 2026-12-07 at 15 08 18" src="https://github.com/user-attachments/assets/461ce7b5-893d-4ce0-b1eb-1fe4673b16ea" />
+
+En verder heb ik nog met de screenreader gewerkt in de les, eerst met mn touchpad nog wel erbij en later met alleen mijn toetsenbord. Het was nog best wel lastig en ik heb ook gemerkt dat ik er echt nog mee moet oefenen. Ik had nog geen Engelse stem gedownload op mijn laptop voor de screenreader, dus heb ik er 1 uitgezocht en die gedownload. Die kan ik nu ook gebruiken. Omdat veel tekst op mijn website in het Engels is, zit ik eraan te denken om mijn hele website in het Engels te maken. Dat past beter bij de lyrics waarvan de meeste naar het Engels zijn vertaald. Ik denk als ze nog een keer vertaald worden naar het Nederlands, de betekenis van de tekst te veel zal veranderen. Sommige dingen kan je niet vertalen, of als je iets vertaald verandert de betekenis een klein beetje/komt het net iets anders over. Dus lijkt het mij verstandig om de lyrics zo te houden.
+
+<img width="137" height="77" alt="Scherm­afbeelding 2026-12-07 om 13 27 46" src="https://github.com/user-attachments/assets/0cd340ec-b999-4c75-8dcb-bd75e0241d34" />
+
+
+
+Ik heb ook nog de WCAG checklist gedaan met Liz en Thanja, ik heb met Thanja naar Liz haar website gekeken en Liz heeft met Thanja naar mijn website gekeken. Bij de checklist van mijn website zijn sommige yes/no vragen niet ingevuld maar dat is omdat ik er nog naar moet kijken, omdat het nog niet klaar is.
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25" src="https://github.com/user-attachments/assets/0b8e4dbe-165d-4c8b-a29c-a5dcb73e0fed" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (4)" src="https://github.com/user-attachments/assets/f0f61851-669d-427a-8745-ad932c2696f4" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (3)" src="https://github.com/user-attachments/assets/8547ad5b-cb7c-48c3-94b3-91a4fc673b74" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (2)" src="https://github.com/user-attachments/assets/216819a1-aa0f-4a58-bc17-967e5946f99c" />
+<img width="150" height="200" alt="WhatsApp Image 2026-12-07 at 15 05 25 (1)" src="https://github.com/user-attachments/assets/04c2443c-2fa7-41c6-a5b2-ea372d8c3b27" />
+
+
+
 
 
 
