@@ -601,3 +601,5 @@ Het schrijven van de alt tekst voor de afbeelding vond ik wel echt lastig, want 
 
 
 
+
+
