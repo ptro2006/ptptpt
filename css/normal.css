@@ -91,6 +91,7 @@ section {
   display: flex;
   justify-content: left;
   flex-direction: column;
+  min-width: 10em;
 }
 
 /**************************
