@@ -578,17 +578,34 @@ Ik zag nadat ik de html die ik op codepen heb gemaakt dat 2 afbeeldingen niet go
 <img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 26 55" src="https://github.com/user-attachments/assets/35726ed3-51bf-4b96-9377-79d84589e02f" />
 
 
+Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat alles op de juiste plek staat EN het responsive maken. Hier ben ik nu al een paar uur mee bezig, ben begonnen ermee in de les en ben thuis verder gegaan en nu nog steeds niet verder gekomen. Ik heb geprobeerd de margin en padding aan te passen. met grid-column-start en end, de height en width aangepast. Maar ik kreeg niet het resultaat wat ik wilde. Zie hier alle pogingen:
+<img width="144" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 32 37" src="https://github.com/user-attachments/assets/c4b0be49-7a02-4409-a3a2-49d4e6870247" />
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 53 57" src="https://github.com/user-attachments/assets/854439f7-0904-4509-b06f-a5abbfd36dda" />
+<img width="144" height="73" alt="Scherm­afbeelding 2026-12-09 om 21 44 24" src="https://github.com/user-attachments/assets/b6f0358a-31f7-4590-ad8c-ec88ef55d31c" />
+<img width="80" height="75" alt="Scherm­afbeelding 2026-12-09 om 21 45 23" src="https://github.com/user-attachments/assets/54564770-3526-4455-b369-edb5ba9fb7b9" />
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-09 om 21 50 39" src="https://github.com/user-attachments/assets/ba0f4433-e4bd-42e5-94ae-4c5c93d21b9d" />
+<img width="302" height="79" alt="Scherm­afbeelding 2026-12-09 om 21 51 34" src="https://github.com/user-attachments/assets/094af844-29f2-4b4e-9982-200df846e4bb" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 21 54 50" src="https://github.com/user-attachments/assets/a18b2361-da40-450f-bd10-8b744e556ae1" />
+<img width="598" height="105" alt="Scherm­afbeelding 2026-12-09 om 21 54 57" src="https://github.com/user-attachments/assets/cd08d8fd-a022-440f-9a06-0564f383d118" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 22 01 18" src="https://github.com/user-attachments/assets/fc8bb765-08b9-452f-9ad0-dbd5c5b010f1" />
+<img width="563" height="748" alt="Scherm­afbeelding 2026-12-09 om 22 08 20" src="https://github.com/user-attachments/assets/f8af7022-6526-4474-80b1-0062c3562e74" />
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-09 om 22 13 15" src="https://github.com/user-attachments/assets/bc3729a3-5d89-4232-8e5c-b04fdc3922ac" />
+<img width="682" height="333" alt="Scherm­afbeelding 2026-12-09 om 22 13 20" src="https://github.com/user-attachments/assets/80262584-9ad5-4ff2-80f3-79c316bb1e2f" />
+<img width="202" height="97" alt="Scherm­afbeelding 2026-12-09 om 22 24 49" src="https://github.com/user-attachments/assets/438eb2f7-29b8-4f0a-aff3-ceadc8d29cbf" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 22 37 44" src="https://github.com/user-attachments/assets/1bad4f2b-49b7-4194-90c2-d6486eb05ba4" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 22 38 11" src="https://github.com/user-attachments/assets/36c71ec8-85cb-4b92-8cb6-592bd77f1c3f" />
+<img width="129" height="73" alt="Scherm­afbeelding 2026-12-09 om 23 00 28" src="https://github.com/user-attachments/assets/2c34b4e1-0ffb-4452-95e4-fca8ad534ea5" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 06 58" src="https://github.com/user-attachments/assets/41d64132-a03b-457b-bc2a-4c5a71f53131" />
+<img width="144" height="77" alt="Scherm­afbeelding 2026-12-09 om 11 07 58" src="https://github.com/user-attachments/assets/bb9d9e94-ad0f-4385-838a-e562d6d708c2" />
+<img width="635" height="752" alt="Scherm­afbeelding 2026-12-09 om 12 24 49" src="https://github.com/user-attachments/assets/0c07ef99-43ab-4b56-a0c4-3fa1d44f3df0" />
+
+Maar ik heb wel een idee van waar ik de intro/inleiding van de website kan neerzetten nu. Ik zat te denken in de grid en dan bovenaan. Dat je dan het eerste item in de grid de eerste regel laat innemen. Dan beweegt het ook meteen mee met de rest zegmaar. Als ik dat aan de praat krijg.
+
+<img width="108" height="192" alt="WhatsApp Image 2026-12-09 at 23 22 16" src="https://github.com/user-attachments/assets/01de76cf-c525-4d0d-876c-27c07b593cde" />
+
+<h2> Donderdag 10 December</h2>
 
 
-
-
-
-
-
-Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat alles op de juiste plek staat EN het responsive maken. Hier ben ik nu al een paar uur mee bezig, ben begonnen ermee in de les en ben thuis verder gegaan en nu nog steeds niet verder gekomen. Ik heb geprobeerd de margin en padding aan te passen. met grid-column-start en end, de height en width aangepast. Maar ik kreeg niet het resultaat wat ik wilde.
-
-
-Maar ik heb wel een idee van waar ik de intro/inleiding van de website kan neerzetten nu. Ik zat te denken in de grid en dan bovenaan.
 
 
 
