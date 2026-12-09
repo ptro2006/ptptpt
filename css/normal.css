@@ -85,13 +85,15 @@ article {
   display: flex;
   flex-direction: right;
   align-items: center;
+  padding: 1em;
+  background-color: var(--mainbackground);
 }
 
 section {
   display: flex;
   justify-content: left;
   flex-direction: column;
-  min-width: 10em;
+  min-width: 5cqmax;
 }
 
 /**************************
@@ -145,15 +147,9 @@ footer {
 **************************/
 
 main {
-  width: 100%;
-  max-width: 40em;
-  padding: 30px;
-  margin: auto;
-  display: flex;
-  align-items: left;
-  flex-direction: column;
-  background-color: var(--mainbackground);
-  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 10px;
 }
 
 /**************************
