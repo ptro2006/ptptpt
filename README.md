@@ -554,6 +554,29 @@ Ik ben vandaag verder gegaan met de grid in codepen, ik heb meteen de juiste cod
 Ik heb ook een playlist gemaakt met alle liedjes van de site erin, die ik graag ergens op de website wil zetten, misschien bovenaan bij de inleiding/introductie, dat je naar de playlist kan luisteren terwijl je naar de site kijkt. Als je kijkt naar de playlist, zie je ook meteen hoe mooi de volgorde is waar voor heb gekozen (als je naar de beneden scrollt, de kleuren). Behalve 1 cover, waarvoor ik de andere versie van het album heb gekozen om het te representeren, omdat de originele zo lelijk is dat ik er niet naar wil kijken.
 <img width="72" height="42" alt="Scherm­afbeelding 2026-12-09 om 10 05 51" src="https://github.com/user-attachments/assets/38e36570-4f16-4200-8e2f-f2eb69653575" />
 
+Ik heb de grid vandaag op de website gezet en de website dus een beetje gesloopt. Nadat ik de grid had geupload in de html en wat van de css ook erbij had gedaan, was de achtergrond die ik eerst had (de paarse, niet de afbeelding) verdwenen, dus dat was het eerste wat ik heb geprobeerd te fixen, en het is mij ook gelukt om dit te fixen. het was niet moeilijk.
+<img width="144" height="77" alt="Scherm­afbeelding 2026-12-09 om 11 07 58" src="https://github.com/user-attachments/assets/883a7d12-c913-4421-b422-b05de9689f8e" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 12 27" src="https://github.com/user-attachments/assets/8f5a8db4-7120-48f0-bbd4-6799110dcf9b" />
+
+
+Ik zag nadat ik de html die ik op codepen heb gemaakt dat 2 afbeeldingen niet goed waren, opzich een easy fix, bij 1 had ik daisy verkeerd geschreven (diasy), dat is omdat vaak ik te snel typ en dan maak ik zulke fouten. Dus toen ik dat had verbeterd, deed die afbeelding het wel. Bij de andere zat er nog aan beide kanten een grijze rand, die ik niet had gezien. Dus die moest ik bijsnijden en opnieuw in github oploaden. Toen ik dat had gedaan deed hij het wel.
+<img width="143" height="39" alt="Scherm­afbeelding 2026-12-09 om 11 26 04" src="https://github.com/user-attachments/assets/1f5ce058-10ec-46a0-bafd-fc1da2e6ad04" />
+<img width="297" height="161" alt="Scherm­afbeelding 2026-12-09 om 11 26 25" src="https://github.com/user-attachments/assets/5e59621f-5212-415f-95d4-f0c0d3f603f5" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 26 55" src="https://github.com/user-attachments/assets/35726ed3-51bf-4b96-9377-79d84589e02f" />
+
+
+
+
+
+
+
+
+
+Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat alles op de juiste plek staat EN het responsive maken. Hier ben ik nu al een paar uur mee bezig, ben begonnen ermee in de les en ben thuis verder gegaan en nu nog steeds niet verder gekomen. Ik heb geprobeerd de margin en padding aan te passen. met grid-column-start en end, de height en width aangepast. Maar ik kreeg niet het resultaat wat ik wilde.
+
+
+Maar ik heb wel een idee van waar ik de intro/inleiding van de website kan neerzetten nu. Ik zat te denken in de grid en dan bovenaan.
+
 
 
 
