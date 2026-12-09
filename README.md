@@ -599,6 +599,8 @@ Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat all
 <img width="144" height="77" alt="Scherm­afbeelding 2026-12-09 om 11 07 58" src="https://github.com/user-attachments/assets/bb9d9e94-ad0f-4385-838a-e562d6d708c2" />
 <img width="63" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 24 49" src="https://github.com/user-attachments/assets/0c07ef99-43ab-4b56-a0c4-3fa1d44f3df0" />
 
+Wat je trouwens ook kan zien wat ik heb gedaan is wel iets handigs, en dat is dat volgensmij dat ik de height van de articles op auto heb gezet want sommige stukken lyrics zijn langer dan de anderen en ik vond dat ze op sommige articles te erg gesquished werden door te weinig ruimte. Dat is iets wat ik er wel in ga houden, in de css. Want het werkt wel goed. Of er moet een andere manier zijn maar volgensmij werkt dit prima
+
 Ook al is het niet gelukt vandaag, is iets anders wel gelukt. Ik heb een idee van waar ik de intro/inleiding van de website kan neerzetten nu. Ik zat te denken in de grid en dan bovenaan. Dat je dan het eerste item in de grid de eerste regel laat innemen. Dan beweegt het ook meteen mee met de rest zegmaar. Als ik dat aan de praat krijg.
 
 <img width="108" height="192" alt="WhatsApp Image 2026-12-09 at 23 22 16" src="https://github.com/user-attachments/assets/01de76cf-c525-4d0d-876c-27c07b593cde" />
