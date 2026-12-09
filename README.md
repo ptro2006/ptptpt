@@ -523,13 +523,37 @@ Het schrijven van de alt tekst voor de afbeelding vond ik wel echt lastig, want 
 <img width="137" height="59" alt="Scherm­afbeelding 2026-12-07 om 22 12 43" src="https://github.com/user-attachments/assets/f380e08a-d9ec-4ff3-b570-e13f48058d41" />
 
 <h2> Dinsdag 8 December </h2>
-Verder gegaan met de grid uitwerken in Codepen, zodat ik het in 1 keer in mijn html kan zetten later. Ik heb alle liedjes en album covers toegevoegd, in de juiste volgorde. Met ook meteen de lyrics. Ik heb, omdat ik een oneven aantal album covers had er nog eentje bijgezocht, die heb ik bij de rode covers gedaan terwijl hij eigenlijk oranje is. Maar ik heb voor de oranje covers heb ik meer lichtoranje/covers met veel wit erin gekozen, dus hij past niet goed bij de oranje covers. Hij past beter bij rood, en je kan het ook een beetje zien als een transition shade (beetje die album gradient) naar de 'echte' oranje covers toe.
+Verder gegaan met de grid uitwerken in Codepen, zodat ik het in 1 keer in mijn html kan zetten later. Ik heb alle liedjes en album covers toegevoegd, in de juiste volgorde. Met ook meteen de lyrics. Ik heb, omdat ik een oneven aantal album covers had er nog eentje bijgezocht, die heb ik bij de rode covers gedaan terwijl hij eigenlijk oranje is. Maar ik heb voor de oranje covers heb ik meer lichtoranje/covers met veel wit erin gekozen, dus hij past niet goed bij de oranje covers. Hij past beter bij rood, en je kan het ook een beetje zien als een transition shade (beetje die album gradient) naar de 'echte' oranje covers toe. Dus van die EP heb ik nog een liedje uitgekozen en mijn fav lyrics gekozen om op de site te site.
+
+<img width="871" height="568" alt="Scherm­afbeelding 2026-12-08 om 20 17 55" src="https://github.com/user-attachments/assets/b659e1eb-3e3e-424d-a89f-1f2de238e89e" />
+<img width="117" height="50" alt="Scherm­afbeelding 2026-12-08 om 20 21 55" src="https://github.com/user-attachments/assets/1fc95aa6-a149-4b6d-96ae-12bd901ba551" />
+<img width="738" height="309" alt="Scherm­afbeelding 2026-12-08 om 20 28 17" src="https://github.com/user-attachments/assets/824b1292-b648-4733-844a-fd417f278979" />
+<img width="551" height="429" alt="Scherm­afbeelding 2026-12-08 om 21 35 46" src="https://github.com/user-attachments/assets/93b5e60a-839b-471f-b153-52e47873c60d" />
+
+
+
 
 Ik heb ook meteen de alt tekst voor de afbeeldingen gemaakt, echt de basis, als ik later nog tijd heb zal ik het nog uitgebreider maken. In ieder geval met informatie over welk album het is en welke artiest.
 
+Ik heb ook van elke cover een goede kwaliteit afbeelding proberen te vinden, dit is voor de meeste wel gelukt, en later toen ik ze allemaal in het img mapje had gezet in GitHub en in vs codium ernaar ging kijken kwam ik erachter dat sommige nog steeds een best wel slechte kwaliteit hadden. Ik zal, als ik een betere versie kan vinden, die toevoegen. Ik heb alle images ook een passende naam gegeven waaraan ik ze meteen kan herkennen, meestal de naam artiest + naam liedje of alleen de naam van het liedje (als ik maar 1 nummer van de artiest had).
+<img width="534" height="513" alt="Scherm­afbeelding 2026-12-08 om 22 37 12" src="https://github.com/user-attachments/assets/1a1c8f81-a320-42e5-adb5-603337494fba" />
+<img width="326" height="541" alt="Scherm­afbeelding 2026-12-08 om 23 19 33" src="https://github.com/user-attachments/assets/26bcaa69-b36d-4f50-9f18-2431be042be9" />
 
+Ik had ook opeens in de code een oneven aantal grid elements in mijn codepen, dus toen ik ging kijken zag ik dat ik 1 stukje code perongeluk dubbel in de html had staan (2 keer hetzelfde liedje). Want de manier waarop ik alle articles heb gemaakt is door de eerste te kopiëren en daarna de informatie erin te veranderen (de naam van het liedje en de lyrics en terwijl ik dat deed voegde ik meteen de alt tekst toe). Dit deed ik tot ik klaar was. Ik heb ook meerdere keren de alt tekst aangepast, omdat ik het lastig vond om eruit te komen hoe ik het beste kon uitleggen van wie het album was, welke termen ik moest gebruiken. In de 'fandom' heb je termen die gebruikt worden die anders zijn dan termen die in de media gebruikt worden, daarom was het wel lastig. Maar ik heb hier de tijd voor genomen.
+<img width="78" height="36" alt="Scherm­afbeelding 2026-12-08 om 21 54 45" src="https://github.com/user-attachments/assets/1561ec0a-2b67-42f9-91f3-5e3e3de25754" />
+
+
+Ik kreeg vandaag ook nog een idee over hoe ik meer mijn vogeltje kan betrekken bij de website op een leuke manier, en dus ook een manier om de website iets interessanter te maken. Het enige probleem met dit idee is dat het best tijdsintensief is en ik nu al niet genoeg tijd heb. Ik heb nog geen schetsen gemaakt voor dit idee, maar dat zal ik ergens deze week nog wel doen.
 
 <h2> Woensdag 9 December </h2>
+Ik ben vandaag verder gegaan met de grid in codepen, ik heb meteen de juiste code voor de images erin gezet zodat wanneer ik het upload in vs codium de images er meteen instaan. Dit ging relatief snel en makkelijk omdat ik alle images al een passende naam had gegeven.
+
+<img width="143" height="69" alt="Scherm­afbeelding 2026-12-09 om 08 15 37" src="https://github.com/user-attachments/assets/afedba13-e8e2-4329-b837-82f8e9bddfbf" />
+
+
+Ik heb ook een playlist gemaakt met alle liedjes van de site erin, die ik graag ergens op de website wil zetten, misschien bovenaan bij de inleiding/introductie, dat je naar de playlist kan luisteren terwijl je naar de site kijkt. Als je kijkt naar de playlist, zie je ook meteen hoe mooi de volgorde is waar voor heb gekozen (als je naar de beneden scrollt, de kleuren). Behalve 1 cover, waarvoor ik de andere versie van het album heb gekozen om het te representeren, omdat de originele zo lelijk is dat ik er niet naar wil kijken.
+<img width="72" height="42" alt="Scherm­afbeelding 2026-12-09 om 10 05 51" src="https://github.com/user-attachments/assets/38e36570-4f16-4200-8e2f-f2eb69653575" />
+
 
 
 
