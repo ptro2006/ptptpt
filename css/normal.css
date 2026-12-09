@@ -82,11 +82,15 @@ body {
 
 /* article */
 article {
+  color: var(--color);
+  background-color: var(--mainbackground);
   display: flex;
   flex-direction: right;
   align-items: center;
   padding: 1em;
-  background-color: var(--mainbackground);
+  width: auto;
+  max-width: 15em;
+  height: 100%;
 }
 
 section {
