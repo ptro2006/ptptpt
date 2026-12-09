@@ -566,7 +566,7 @@ Allen de afbeelding (van de achtergrond) was helemaal uitgerekt, dus heb ik dat 
 
 <img width="143" height="68" alt="Scherm­afbeelding 2026-12-09 om 12 08 10" src="https://github.com/user-attachments/assets/fae0cf77-e2dc-4110-9c10-1a37ce4feec7" />
 <img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 14 38" src="https://github.com/user-attachments/assets/b3ad1dde-b063-4d4c-ab9c-672443f5eadd" />
-<img width="635" height="752" alt="Scherm­afbeelding 2026-12-09 om 12 24 49" src="https://github.com/user-attachments/assets/c3bd0b06-888c-40ae-b4c5-fe70b50b57c5" />
+<img width="63" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 24 49" src="https://github.com/user-attachments/assets/c3bd0b06-888c-40ae-b4c5-fe70b50b57c5" />
 <img width="144" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 25 48" src="https://github.com/user-attachments/assets/df15a61d-65f1-43af-b731-e817cff9674d" />
 <img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 32 01" src="https://github.com/user-attachments/assets/12175c09-6ee0-4eb2-b21e-4090651b9cd1" />
 <img width="144" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 32 37" src="https://github.com/user-attachments/assets/65c526b9-ab86-4afc-9046-59244647205e" />
