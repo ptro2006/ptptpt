@@ -578,7 +578,7 @@ Ik zag nadat ik de html die ik op codepen heb gemaakt dat 2 afbeeldingen niet go
 <img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 26 55" src="https://github.com/user-attachments/assets/35726ed3-51bf-4b96-9377-79d84589e02f" />
 
 
-Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat alles op de juiste plek staat EN het responsive maken. Hier ben ik nu al een paar uur mee bezig, ben begonnen ermee in de les en ben thuis verder gegaan en nu nog steeds niet verder gekomen. Ik heb geprobeerd de margin en padding aan te passen. met grid-column-start en end, de height en width aangepast. Maar ik kreeg niet het resultaat wat ik wilde. Zie hier alle pogingen:
+Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat alles op de juiste plek staat EN het responsive maken. Hier ben ik nu al een paar uur mee bezig, ben begonnen ermee in de les en ben thuis verder gegaan en nu nog steeds niet verder gekomen. Ik heb geprobeerd de margin en padding aan te passen. met grid-column-start en end, de height en width aangepast. Maar ik kreeg niet het resultaat wat ik wilde. Ik heb opnieuw naar een paar practica gekeken, ik heb gegoogled, ik heb aan klasgenoten gevraagd hoe zij bepaalde dingen hebben gedaan, maar toch is het nog niet gelukt. Zie hier alle pogingen:
 <img width="144" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 32 37" src="https://github.com/user-attachments/assets/c4b0be49-7a02-4409-a3a2-49d4e6870247" />
 <img width="144" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 53 57" src="https://github.com/user-attachments/assets/854439f7-0904-4509-b06f-a5abbfd36dda" />
 <img width="144" height="73" alt="Scherm­afbeelding 2026-12-09 om 21 44 24" src="https://github.com/user-attachments/assets/b6f0358a-31f7-4590-ad8c-ec88ef55d31c" />
@@ -599,9 +599,11 @@ Ik zit nu heel erg te spelen (strugglen) met de grid  goed maken. Als in dat all
 <img width="144" height="77" alt="Scherm­afbeelding 2026-12-09 om 11 07 58" src="https://github.com/user-attachments/assets/bb9d9e94-ad0f-4385-838a-e562d6d708c2" />
 <img width="63" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 24 49" src="https://github.com/user-attachments/assets/0c07ef99-43ab-4b56-a0c4-3fa1d44f3df0" />
 
-Maar ik heb wel een idee van waar ik de intro/inleiding van de website kan neerzetten nu. Ik zat te denken in de grid en dan bovenaan. Dat je dan het eerste item in de grid de eerste regel laat innemen. Dan beweegt het ook meteen mee met de rest zegmaar. Als ik dat aan de praat krijg.
+Ook al is het niet gelukt vandaag, is iets anders wel gelukt. Ik heb een idee van waar ik de intro/inleiding van de website kan neerzetten nu. Ik zat te denken in de grid en dan bovenaan. Dat je dan het eerste item in de grid de eerste regel laat innemen. Dan beweegt het ook meteen mee met de rest zegmaar. Als ik dat aan de praat krijg.
 
 <img width="108" height="192" alt="WhatsApp Image 2026-12-09 at 23 22 16" src="https://github.com/user-attachments/assets/01de76cf-c525-4d0d-876c-27c07b593cde" />
+
+Ik ga morgen verder want ik ben nu gewoon helemaal kwijt wat ik allemaal heb gedaan en ik denk dat ik gewoon alles van de css een beetje weg moet halen (wat bij article, main, section, etc staat, niet ALLES alles) en opnieuw moet beginnen met dingen proberen.
 
 <h2> Donderdag 10 December</h2>
 
