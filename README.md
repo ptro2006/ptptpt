@@ -551,12 +551,25 @@ Ik ben vandaag verder gegaan met de grid in codepen, ik heb meteen de juiste cod
 <img width="143" height="69" alt="Scherm­afbeelding 2026-12-09 om 08 15 37" src="https://github.com/user-attachments/assets/afedba13-e8e2-4329-b837-82f8e9bddfbf" />
 
 
-Ik heb ook een playlist gemaakt met alle liedjes van de site erin, die ik graag ergens op de website wil zetten, misschien bovenaan bij de inleiding/introductie, dat je naar de playlist kan luisteren terwijl je naar de site kijkt. Als je kijkt naar de playlist, zie je ook meteen hoe mooi de volgorde is waar voor heb gekozen (als je naar de beneden scrollt, de kleuren). Behalve 1 cover, waarvoor ik de andere versie van het album heb gekozen om het te representeren, omdat de originele zo lelijk is dat ik er niet naar wil kijken.
+Ik heb ook een playlist gemaakt met alle liedjes van de site erin, die ik graag ergens op de website wil zetten, misschien bovenaan bij de inleiding/introductie, dat je naar de playlist kan luisteren terwijl je naar de site kijkt. Als je kijkt naar de playlist, zie je ook meteen hoe mooi de volgorde is waar voor heb gekozen (als je naar de beneden scrollt, de kleuren). Behalve 1 cover, waarvoor ik de andere versie van het album heb gekozen om het te representeren, omdat de originele zo lelijk is dat ik er niet naar wil kijken. Ik heb wel in de alt tekst vermeld dat het niet de originele cover is.
 <img width="72" height="42" alt="Scherm­afbeelding 2026-12-09 om 10 05 51" src="https://github.com/user-attachments/assets/38e36570-4f16-4200-8e2f-f2eb69653575" />
 
 Ik heb de grid vandaag op de website gezet en de website dus een beetje gesloopt. Nadat ik de grid had geupload in de html en wat van de css ook erbij had gedaan, was de achtergrond die ik eerst had (de paarse, niet de afbeelding) verdwenen, dus dat was het eerste wat ik heb geprobeerd te fixen, en het is mij ook gelukt om dit te fixen. het was niet moeilijk.
 <img width="144" height="77" alt="Scherm­afbeelding 2026-12-09 om 11 07 58" src="https://github.com/user-attachments/assets/883a7d12-c913-4421-b422-b05de9689f8e" />
 <img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 12 27" src="https://github.com/user-attachments/assets/8f5a8db4-7120-48f0-bbd4-6799110dcf9b" />
+
+Toen get wel gelukt was kon je de achtergrond niet meer zien, omdat er geen ruimte zat tussen de elementen. Dus dat is het volgende wat ik heb gedaan. Het duurde even voor het lukte maar ik heb een beetje met de padding en volgensmij ook de width en height van de articles gespeeld en toen is het mij gelukt om ruimte tussen de articles te krijgen, en toen kon je de achtergrond weer zien.
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 11 26 55" src="https://github.com/user-attachments/assets/122e7f3a-3579-421e-8806-1a8153b9a0c0" />
+
+
+Allen de afbeelding (van de achtergrond) was helemaal uitgerekt, dus heb ik dat ook verandert. Ik wist niet meteen hoe ik het kon fixen, dus ik heb gegoogled. background-size, deze site https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-size. Van de deze site heb ik een aantal dingen geprobeerd en de enige 2 opties die ik mooi vind/vind werken voor de site was de 30% of degene waar de afbeelding de goede size is en dan zich steeds herhaalt als je naar beneden scrollt, maar ik ben vergeten hoe je dat met code doet op dit moment.
+
+<img width="143" height="68" alt="Scherm­afbeelding 2026-12-09 om 12 08 10" src="https://github.com/user-attachments/assets/fae0cf77-e2dc-4110-9c10-1a37ce4feec7" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 14 38" src="https://github.com/user-attachments/assets/b3ad1dde-b063-4d4c-ab9c-672443f5eadd" />
+<img width="635" height="752" alt="Scherm­afbeelding 2026-12-09 om 12 24 49" src="https://github.com/user-attachments/assets/c3bd0b06-888c-40ae-b4c5-fe70b50b57c5" />
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 25 48" src="https://github.com/user-attachments/assets/df15a61d-65f1-43af-b731-e817cff9674d" />
+<img width="143" height="74" alt="Scherm­afbeelding 2026-12-09 om 12 32 01" src="https://github.com/user-attachments/assets/12175c09-6ee0-4eb2-b21e-4090651b9cd1" />
+<img width="144" height="75" alt="Scherm­afbeelding 2026-12-09 om 12 32 37" src="https://github.com/user-attachments/assets/65c526b9-ab86-4afc-9046-59244647205e" />
 
 
 Ik zag nadat ik de html die ik op codepen heb gemaakt dat 2 afbeeldingen niet goed waren, opzich een easy fix, bij 1 had ik daisy verkeerd geschreven (diasy), dat is omdat vaak ik te snel typ en dan maak ik zulke fouten. Dus toen ik dat had verbeterd, deed die afbeelding het wel. Bij de andere zat er nog aan beide kanten een grijze rand, die ik niet had gezien. Dus die moest ik bijsnijden en opnieuw in github oploaden. Toen ik dat had gedaan deed hij het wel.
