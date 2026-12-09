@@ -522,6 +522,15 @@ Het schrijven van de alt tekst voor de afbeelding vond ik wel echt lastig, want 
 <img width="60" height="52" alt="Scherm­afbeelding 2026-12-07 om 22 18 28" src="https://github.com/user-attachments/assets/31ecc87c-08ec-4578-bb23-d80cf8aa9ea9" />
 <img width="137" height="59" alt="Scherm­afbeelding 2026-12-07 om 22 12 43" src="https://github.com/user-attachments/assets/f380e08a-d9ec-4ff3-b570-e13f48058d41" />
 
+<h2> Dinsdag 8 December </h2>
+Verder gegaan met de grid uitwerken in Codepen, zodat ik het in 1 keer in mijn html kan zetten later. Ik heb alle liedjes en album covers toegevoegd, in de juiste volgorde. Met ook meteen de lyrics. Ik heb, omdat ik een oneven aantal album covers had er nog eentje bijgezocht, die heb ik bij de rode covers gedaan terwijl hij eigenlijk oranje is. Maar ik heb voor de oranje covers heb ik meer lichtoranje/covers met veel wit erin gekozen, dus hij past niet goed bij de oranje covers. Hij past beter bij rood, en je kan het ook een beetje zien als een transition shade (beetje die album gradient) naar de 'echte' oranje covers toe.
+
+Ik heb ook meteen de alt tekst voor de afbeeldingen gemaakt, echt de basis, als ik later nog tijd heb zal ik het nog uitgebreider maken. In ieder geval met informatie over welk album het is en welke artiest.
+
+
+
+<h2> Woensdag 9 December </h2>
+
 
 
 
