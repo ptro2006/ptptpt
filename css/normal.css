@@ -64,7 +64,8 @@ img {
   position: flex;
   padding: 0px;
   margin: 2em;
-  border: white 2px solid;
+  margin-left: auto;
+  border: white 5px solid;
 }
 
 body {
@@ -79,24 +80,42 @@ body {
   background-size: 30%;
 }
 
-/* article en section - voor de album covers */
+/****************
+MARK:  article en section - voor de album covers 
+*****************/
 
 article {
-  color: var(--color);
-  background-color: var(--mainbackground);
   display: flex;
   flex-direction: right;
   align-items: center;
+  color: var(--color);
+  background-color: var(--mainbackground);
   padding: 1em;
+  margin: 1em;
   width: auto;
   max-width: 40em;
   height: auto;
   border-radius: 10px;
+  gap: 1.5em;
 }
 
 section {
   display: flex;
   justify-content: left;
+  flex-direction: column;
+  min-width: 10em;
+}
+
+/********** 
+MARK: List 
+************/
+
+li {
+  display: flex;
+  flex-direction: right;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
 }
 
 /**************************
@@ -150,26 +169,27 @@ footer {
 **************************/
 
 main {
-  display: grid;
-  grid-template-columns: 35em 35em;
-  grid-template-rows: 15em 15em;
-  gap: 5em;
+  width: 100%;
+  max-width: 40em;
+  padding: 30px;
+  margin: auto;
+  display: flex;
+  align-items: left;
+  flex-direction: column;
+  background-color: var(--mainbackground);
   border-radius: 10px;
   padding-left: 5em;
   padding-right: 5em;
+  gap: 5em;
 }
 
 h2 {
   text-wrap: wrap;
-  grid-row-start: 1;
-  grid-row-end: 1;
 }
 
 p {
   text-wrap: wrap;
-  padding: 1em;
-  grid-row-start: -1;
-  grid-row-end: -1;
+  padding: 0.1em;
 }
 
 /**************************
