@@ -619,7 +619,7 @@ Toen ik klaar was met de opdracht, ben ik verder gegaan met de website. Terwijl 
 
 Ik heb ook nog proberen te werken met de screenreader en met spiekbriefje, maar ik dit moment is mijn lowest low denk ik want zelfs dat spiekbriefje snap ik niet meer. Ik weet hoe je hem kan aanzetten, ik weet hoe je door de website heen kan klikken, ik weet hoe je iets kan selecteren. Ik kom er gewoon niet uit eigenlijk.
 
-<img width="845" height="453" alt="Scherm­afbeelding 2026-12-10 om 20 49 40" src="https://github.com/user-attachments/assets/f256dd26-5e29-4207-b60e-59e719d3ad6d" />
+<img width="84" height="45" alt="Scherm­afbeelding 2026-12-10 om 20 49 40" src="https://github.com/user-attachments/assets/f256dd26-5e29-4207-b60e-59e719d3ad6d" />
 
 
 Ik heb veel ideeën voor de website, ik wil de kleuren nog veranderen (accessibility), de form (heb ik een idee voor maar ik maak me zorgen dat het niet goed is), en de grid laten werken. En nog iets met mijn vogeltje betrekken bij de website, maar dat ga ik in de vakantie doen. Zeker omdat de grid nog niet goed is, dat wil ik eerst fixen.
