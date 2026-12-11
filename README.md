@@ -609,6 +609,24 @@ Ik ga morgen verder want ik ben nu gewoon helemaal kwijt wat ik allemaal heb ged
 
 <h2> Donderdag 10 December</h2>
 
+Ik ben vandaag begonnen met de opdracht van het jaar 2 assessment en daar heb ik best veel tijd aan besteed, dus heb ik minder tijd gehad om aan de website te werken.
+Toen ik klaar was met de opdracht, ben ik verder gegaan met de website. Terwijl ik weer de grid probeerde te fixen kwam ik erachter dat ik helemaal geen sections meer had staan in de articles, wat niet handig is. Ik probeerde de hele tijd de plaats van de tekst te veranderen door section aan te spreken in de css, en nu snap ik waarom er steeds niks gebeurde. Daarom heb ik de section bij elk article toegevoegd, dat zijn er ongeveer 30. Toen ik hiermee klaar was probeerde ik verder te gaan met de code maar ik kwam absoluut niet verder en wist niet meer hoe ik überhaupt iets moest doen dus heb ik besloten om het zo te laten. Het heeft geen zin om naar mijn scherm te staren als er toch niks gebeurd (ik heb het alsnog 2 uur volgehouden voor ik dacht, het is genoeg geweest, maar in die 2 uur ben ik niet verder gekomen). Dus heb ik mijn read maar geupdate.
+
+<img width="142" height="74" alt="Scherm­afbeelding 2026-12-10 om 19 05 50" src="https://github.com/user-attachments/assets/333b93e6-b2ed-4a3e-88f5-7d4412d1bc17" />
+<img width="83" height="48" alt="Scherm­afbeelding 2026-12-10 om 19 51 54" src="https://github.com/user-attachments/assets/a3fa504f-69fb-4497-ab1f-8597272b52c3" />
+<img width="111" height="61" alt="Scherm­afbeelding 2026-12-10 om 20 47 44" src="https://github.com/user-attachments/assets/5dc7c132-73a6-44ab-948c-8087b42ec6ae" />
+<img width="144" height="69" alt="Scherm­afbeelding 2026-12-10 om 20 41 11" src="https://github.com/user-attachments/assets/96171a77-f70b-4f4c-86f9-4eacc0e3e476" />
+
+Ik heb ook nog proberen te werken met de screenreader en met spiekbriefje, maar ik dit moment is mijn lowest low denk ik want zelfs dat spiekbriefje snap ik niet meer. Ik weet hoe je hem kan aanzetten, ik weet hoe je door de website heen kan klikken, ik weet hoe je iets kan selecteren. Ik kom er gewoon niet uit eigenlijk.
+
+<img width="845" height="453" alt="Scherm­afbeelding 2026-12-10 om 20 49 40" src="https://github.com/user-attachments/assets/f256dd26-5e29-4207-b60e-59e719d3ad6d" />
+
+
+Ik heb veel ideeën voor de website, ik wil de kleuren nog veranderen (accessibility), de form (heb ik een idee voor maar ik maak me zorgen dat het niet goed is), en de grid laten werken. En nog iets met mijn vogeltje betrekken bij de website, maar dat ga ik in de vakantie doen. Zeker omdat de grid nog niet goed is, dat wil ik eerst fixen.
+
+<h2> Vrijdag 11 December </h2>
+
+
 
 
 
