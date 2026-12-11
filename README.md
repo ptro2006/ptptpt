@@ -460,7 +460,6 @@ Ik heb ook misschien een idee gekregen voor iets wat ik kan toevoegen maar ik we
 <img width="40" height="16" alt="Scherm­afbeelding 2026-12-07 om 01 12 54" src="https://github.com/user-attachments/assets/30c4fc92-04df-4ad7-8b5e-f02211846834" />
 <img width="596" height="244" alt="Scherm­afbeelding 2026-12-06 om 21 23 53" src="https://github.com/user-attachments/assets/d05b29b6-b66d-423c-8f37-3a8d6e4b5e00" />
 
-
 Ook heb ik de voorbereiding voor de weekly geek gedaan (het extra artikel ook gelezen en het filmpje zelfs 2 keer gekeken, vraag me niet waarom). Ik vond het opzich best wel interessant, die rechtzaak van meta wist ik al wel van, vind het wel terecht.
 
 <h2> Maandag 7 December</h2>
@@ -489,6 +488,77 @@ Ik heb de lijst met lyrics + albumcover vandaag afgemaakt (een overzicht van wel
 Ik heb terwijl ik bezig was ook meteen een lijst met bronnen gemaakt, van welke site ik de vertaalde lyrics heb. De meeste heb ik van genius, maar sommige liedjes waren denk ik niet populair genoeg voor een vertaling dus die heb ik ergens anders op moeten zoeken.
 
 <img width="701" height="288" alt="Scherm­afbeelding 2026-12-07 om 20 08 59" src="https://github.com/user-attachments/assets/6fdf29bd-0fca-426d-ab19-03b02ce7f65e" />
+
+Bronnen voor de (vertaalde) lyrics:
+N.flying - firefly: 
+https://www.youtube.com/watch?v=mCEQp8gHQzc&t=168s
+Gemini - AA (Alone Again):
+https://genius.com/Gemini-aa-alone-again-lyrics
+SHINee - Possibility:
+https://genius.com/Genius-english-translations-shinee-possibility-english-translation-lyrics
+Wonho - At the time:
+https://genius.com/Wonho-at-the-time-lyrics
+Corbyn - Breathe Again:
+https://genius.com/Corbyn-breathe-again-lyrics
+JustB - Snow Angel:
+https://genius.com/Justb-snow-angel-lyrics
+Junhee - Umbrella (10:00):
+https://genius.com/Junhee-umbrella-10-00-lyrics
+Nine - BeyOnd:
+https://genius.com/Genius-english-translations-nine-onlyoneof-beyond-english-translation-lyrics
+Junny - Passion, Pain and Pleasure:
+https://genius.com/Junny-passion-pain-and-pleasure-lyrics
+From20 - Weol:
+https://genius.com/Genius-english-translations-from20-weol-english-translation-lyrics
+Dawn - Heart:
+https://www.musixmatch.com/lyrics/DAWN-%EB%8D%98/Heart/translation/english
+XLOV - 1 of LOV:
+https://genius.com/Genius-english-translations-xlov-1-of-lov-english-translation-lyrics
+SHINee - Poet | Artist:
+https://genius.com/Genius-english-translations-shinee-poet-artist-english-translation-lyrics
+Rie - because:
+https://genius.com/Genius-english-translations-rie-onlyoneof-because-english-translation-lyrics
+QQQ - Rainbow Shade:
+https://genius.com/Genius-english-translations-qqq-rainbow-shade-english-translation-lyrics
+Pentagon - Daisy:
+https://genius.com/Genius-english-translations-pentagon-daisy-english-translation-lyrics
+Epik High, Hwasa - Catch:
+https://genius.com/Genius-english-translations-epik-high-catch-ft-hwa-sa-english-translation-lyrics
+Tomorrow x Together - Deja Vu:
+https://genius.com/Genius-english-translations-tomorrow-x-together-deja-vu-english-translation-lyrics
+ATEEZ - This world:
+https://genius.com/Genius-english-translations-ateez-this-world-english-translation-lyrics
+Bibi - Midnight Cruise:
+https://genius.com/Genius-english-translations-bibi-midnight-cruise-english-translation-lyrics
+Taemin - Move:
+https://genius.com/Genius-english-translations-taemin-move-english-translation-lyrics
+8turn - GLOW:
+https://genius.com/Genius-english-translations-8turn-glow-english-translation-lyrics
+Tabber - New Moon:
+https://genius.com/Tabber-new-moon-lyrics
+Taemin - Parasite:
+https://genius.com/Taemin-parasite-lyrics
+OnlyOneOf - sage:
+https://lyricstranslate.com/en/sage-%EA%B5%AC%EC%9B%90-sage.html
+Jisung - Only Thing:
+https://genius.com/Jisung-qqq-only-thing-lyrics
+ATEEZ - to be your light:
+https://genius.com/Genius-english-translations-jongho-of-ateez-to-be-your-light-english-translation-lyrics
+i-dle - Mono:
+https://genius.com/I-dle-mono-lyrics
+Wayv - Moonwalk:
+https://genius.com/Genius-english-translations-wayv-v-moonwalk-english-translation-lyrics
+Tabber, Yerin Baek - Being:
+https://www.musixmatch.com/lyrics/Tabber-Yerin-Baek/Being/translation/english
+Baekhyun - Bambi:
+https://genius.com/Genius-english-translations-baekhyun-bambi-english-translation-lyrics
+OnlyOneOf - fragile:
+https://www.musixmatch.com/lyrics/OnlyOneOf-1/fragile/translation/english
+Taemin - Press your number:
+https://genius.com/Genius-english-translations-taemin-press-your-number-english-translation-lyrics
+VERIVERY - Don’t Panic:
+https://genius.com/Genius-english-translations-verivery-dont-panic-english-translation-lyrics
+
 
 Ik heb vandaag ook meteen het practicum voor morgen gedaan. Dit zodat ik morgen de tijd heb om goed aan de slag met de website, om aan verder aan de grid te werken en deze toe te voegen aan de website. Over het practicum, ik vond het heel naar waarop er de hele tijd eigenlijk stond "je weet wel hoe dit moet" (niet letterlijk), terwijl ik het misschien een paar keer heb gedaan. Het kost mij gewoon veel onnodige tijd om alles weer op te zoeken en het voelt alsof ik een beetje word uitgelachen, en dat voelt absoluut helemaal niet fijn. Zeker omdat ik het al zo lastig vind. Ik ben er uiteindelijk wel uitgekomen.
 
@@ -628,6 +698,32 @@ Ik heb veel ideeën voor de website, ik wil de kleuren nog veranderen (accessibi
 Heb nog de kleuren van de tekst in dark en light mode veranderd/t. Ik wil ook nog de tekst (h2 en p) allebei iets groter maken omdat ik ze aan de kleine kant vind en het font ook ervoor zorgt dat het iets moeilijker te lezen is.
 <img width="143" height="73" alt="Scherm­afbeelding 2026-12-11 om 08 39 52" src="https://github.com/user-attachments/assets/17976107-11de-47ca-a2c7-54f10fc7a9cf" />
 <img width="144" height="73" alt="Scherm­afbeelding 2026-12-11 om 08 40 00" src="https://github.com/user-attachments/assets/f3e1d7b7-2ab8-4607-b602-abf001320b9a" />
+
+Ik heb de zelfevaluatie die we in de les hebben gekregen ingevuld.
+<img width="159" height="113" alt="WhatsApp Image 2026-12-11 at 10 09 38" src="https://github.com/user-attachments/assets/901901d9-57ff-4a49-84f4-a47bb7420b69" />
+
+Tijdens het gesprek met de docent werd wel duidelijk dat ik nog meer aan de accessibility van de website moet werken en beter moet leren met een screenreader te werken. En dat de grid nog niet af was, wat ik wist. Dus heeft 1 van de studentenassisten mij geholpen met de grid fixen en het meteen ook responsive gemaakt. Dus dat is nu beter dan eerst. Ik moet alleen zelf nog wel de header ook responsive maken, maar ik heb wel een idee van hoe dat misschien moet nu. Ik ben een beetje achter gaan lopen door het niet om hulp vragen.
+
+<img width="37" height="26" alt="Scherm­afbeelding 2026-12-11 om 20 34 58" src="https://github.com/user-attachments/assets/8d863b6f-1e8f-4711-93c7-6a28796716b9" />
+<img width="36" height="28" alt="Scherm­afbeelding 2026-12-11 om 20 32 38" src="https://github.com/user-attachments/assets/399fc851-b41f-4804-840e-9d151c7fb2fe" />
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-11 om 20 29 10" src="https://github.com/user-attachments/assets/b5539257-f0e6-49be-9480-bbc5bd4a4aea" />
+<img width="144" height="70" alt="Scherm­afbeelding 2026-12-11 om 20 29 02" src="https://github.com/user-attachments/assets/b6e65297-d4aa-4c7f-a441-cdb12ad3ac13" />
+
+
+
+
+Alleen opende ik de site op mijn telefoon en deed de achtergrond het niet en was de grid niet goed en deden sommige afbeeldingen het niet en ik begrijp niet waarom. Oke dus ik moest echt zelf op mijn telefoon klikken op light of dark mode, en alleen dan kon ik de achtergrond zien en de juiste kleuren. Toen ik naar de eerste screenshots keek, zag ik dat de achtergrond niet de juiste kleur paars was en heb ik dus zelf op de dark mode geklikt en toen kon ik de achtergrond wel zien (+ de juiste kleur).
+
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 21 19" src="https://github.com/user-attachments/assets/afdf9842-5180-4990-a07f-2d1c7d591309" />
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 21 19 (1)" src="https://github.com/user-attachments/assets/0cf43c0b-1567-444d-a8c4-dd76a874e8bf" />
+
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21" src="https://github.com/user-attachments/assets/f1c96c73-392c-4cc8-8781-aa2afedc9457" />
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21 (1)" src="https://github.com/user-attachments/assets/e09173e8-1ea4-4e76-a789-7bab554cde56" />
+
+
+Ik heb vandaag ook het grootste gedeelte van de retrospect gedaan, ik was aan het einde van de les bezig met het metafoor gedeelte, dat zal ik morgen of zondag afmaken. Voor nu is mijn plan: zondag dat practicum doen dat ik nog niet had gedaan en misschien de header responsive maken, aan de form werken en verder aan de accessibility.
+
+<h2> Zondag 13 December </h2>
 
 
 
