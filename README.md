@@ -460,7 +460,6 @@ Ik heb ook misschien een idee gekregen voor iets wat ik kan toevoegen maar ik we
 <img width="40" height="16" alt="Scherm­afbeelding 2026-12-07 om 01 12 54" src="https://github.com/user-attachments/assets/30c4fc92-04df-4ad7-8b5e-f02211846834" />
 <img width="596" height="244" alt="Scherm­afbeelding 2026-12-06 om 21 23 53" src="https://github.com/user-attachments/assets/d05b29b6-b66d-423c-8f37-3a8d6e4b5e00" />
 
-
 Ook heb ik de voorbereiding voor de weekly geek gedaan (het extra artikel ook gelezen en het filmpje zelfs 2 keer gekeken, vraag me niet waarom). Ik vond het opzich best wel interessant, die rechtzaak van meta wist ik al wel van, vind het wel terecht.
 
 <h2> Maandag 7 December</h2>
@@ -489,6 +488,77 @@ Ik heb de lijst met lyrics + albumcover vandaag afgemaakt (een overzicht van wel
 Ik heb terwijl ik bezig was ook meteen een lijst met bronnen gemaakt, van welke site ik de vertaalde lyrics heb. De meeste heb ik van genius, maar sommige liedjes waren denk ik niet populair genoeg voor een vertaling dus die heb ik ergens anders op moeten zoeken.
 
 <img width="701" height="288" alt="Scherm­afbeelding 2026-12-07 om 20 08 59" src="https://github.com/user-attachments/assets/6fdf29bd-0fca-426d-ab19-03b02ce7f65e" />
+
+Bronnen voor de (vertaalde) lyrics:
+N.flying - firefly: 
+https://www.youtube.com/watch?v=mCEQp8gHQzc&t=168s
+Gemini - AA (Alone Again):
+https://genius.com/Gemini-aa-alone-again-lyrics
+SHINee - Possibility:
+https://genius.com/Genius-english-translations-shinee-possibility-english-translation-lyrics
+Wonho - At the time:
+https://genius.com/Wonho-at-the-time-lyrics
+Corbyn - Breathe Again:
+https://genius.com/Corbyn-breathe-again-lyrics
+JustB - Snow Angel:
+https://genius.com/Justb-snow-angel-lyrics
+Junhee - Umbrella (10:00):
+https://genius.com/Junhee-umbrella-10-00-lyrics
+Nine - BeyOnd:
+https://genius.com/Genius-english-translations-nine-onlyoneof-beyond-english-translation-lyrics
+Junny - Passion, Pain and Pleasure:
+https://genius.com/Junny-passion-pain-and-pleasure-lyrics
+From20 - Weol:
+https://genius.com/Genius-english-translations-from20-weol-english-translation-lyrics
+Dawn - Heart:
+https://www.musixmatch.com/lyrics/DAWN-%EB%8D%98/Heart/translation/english
+XLOV - 1 of LOV:
+https://genius.com/Genius-english-translations-xlov-1-of-lov-english-translation-lyrics
+SHINee - Poet | Artist:
+https://genius.com/Genius-english-translations-shinee-poet-artist-english-translation-lyrics
+Rie - because:
+https://genius.com/Genius-english-translations-rie-onlyoneof-because-english-translation-lyrics
+QQQ - Rainbow Shade:
+https://genius.com/Genius-english-translations-qqq-rainbow-shade-english-translation-lyrics
+Pentagon - Daisy:
+https://genius.com/Genius-english-translations-pentagon-daisy-english-translation-lyrics
+Epik High, Hwasa - Catch:
+https://genius.com/Genius-english-translations-epik-high-catch-ft-hwa-sa-english-translation-lyrics
+Tomorrow x Together - Deja Vu:
+https://genius.com/Genius-english-translations-tomorrow-x-together-deja-vu-english-translation-lyrics
+ATEEZ - This world:
+https://genius.com/Genius-english-translations-ateez-this-world-english-translation-lyrics
+Bibi - Midnight Cruise:
+https://genius.com/Genius-english-translations-bibi-midnight-cruise-english-translation-lyrics
+Taemin - Move:
+https://genius.com/Genius-english-translations-taemin-move-english-translation-lyrics
+8turn - GLOW:
+https://genius.com/Genius-english-translations-8turn-glow-english-translation-lyrics
+Tabber - New Moon:
+https://genius.com/Tabber-new-moon-lyrics
+Taemin - Parasite:
+https://genius.com/Taemin-parasite-lyrics
+OnlyOneOf - sage:
+https://lyricstranslate.com/en/sage-%EA%B5%AC%EC%9B%90-sage.html
+Jisung - Only Thing:
+https://genius.com/Jisung-qqq-only-thing-lyrics
+ATEEZ - to be your light:
+https://genius.com/Genius-english-translations-jongho-of-ateez-to-be-your-light-english-translation-lyrics
+i-dle - Mono:
+https://genius.com/I-dle-mono-lyrics
+Wayv - Moonwalk:
+https://genius.com/Genius-english-translations-wayv-v-moonwalk-english-translation-lyrics
+Tabber, Yerin Baek - Being:
+https://www.musixmatch.com/lyrics/Tabber-Yerin-Baek/Being/translation/english
+Baekhyun - Bambi:
+https://genius.com/Genius-english-translations-baekhyun-bambi-english-translation-lyrics
+OnlyOneOf - fragile:
+https://www.musixmatch.com/lyrics/OnlyOneOf-1/fragile/translation/english
+Taemin - Press your number:
+https://genius.com/Genius-english-translations-taemin-press-your-number-english-translation-lyrics
+VERIVERY - Don’t Panic:
+https://genius.com/Genius-english-translations-verivery-dont-panic-english-translation-lyrics
+
 
 Ik heb vandaag ook meteen het practicum voor morgen gedaan. Dit zodat ik morgen de tijd heb om goed aan de slag met de website, om aan verder aan de grid te werken en deze toe te voegen aan de website. Over het practicum, ik vond het heel naar waarop er de hele tijd eigenlijk stond "je weet wel hoe dit moet" (niet letterlijk), terwijl ik het misschien een paar keer heb gedaan. Het kost mij gewoon veel onnodige tijd om alles weer op te zoeken en het voelt alsof ik een beetje word uitgelachen, en dat voelt absoluut helemaal niet fijn. Zeker omdat ik het al zo lastig vind. Ik ben er uiteindelijk wel uitgekomen.
 
