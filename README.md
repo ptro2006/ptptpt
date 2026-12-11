@@ -629,6 +629,10 @@ Heb nog de kleuren van de tekst in dark en light mode veranderd/t. Ik wil ook no
 <img width="143" height="73" alt="Scherm­afbeelding 2026-12-11 om 08 39 52" src="https://github.com/user-attachments/assets/17976107-11de-47ca-a2c7-54f10fc7a9cf" />
 <img width="144" height="73" alt="Scherm­afbeelding 2026-12-11 om 08 40 00" src="https://github.com/user-attachments/assets/f3e1d7b7-2ab8-4607-b602-abf001320b9a" />
 
+Ik heb de zelfevaluatie die we in de les hebben gekregen ingevuld.
+<img width="159" height="113" alt="WhatsApp Image 2026-12-11 at 10 09 38" src="https://github.com/user-attachments/assets/901901d9-57ff-4a49-84f4-a47bb7420b69" />
+
+
 
 
 
