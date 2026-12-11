@@ -36,7 +36,7 @@
 
 html {
   color-scheme: light dark;
-  --color: light-dark(#ea95fa, #752adf);
+  --color: light-dark(#ffffff, #c297ff);
   --mainbackground: light-dark(#e2c9ff, #27005a);
 }
 
