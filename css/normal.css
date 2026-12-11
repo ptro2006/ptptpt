@@ -61,11 +61,9 @@ html:has([value="dark"]:checked) {
 img {
   max-width: 12em;
   height: auto;
-  position: flex;
   padding: 0px;
-  margin: 2em;
-  margin-left: auto;
   border: white 5px solid;
+  justify-self: center;
 }
 
 body {
@@ -85,7 +83,7 @@ MARK:  article en section - voor de album covers
 *****************/
 
 article {
-  display: flex;
+  display: grid;
   flex-direction: right;
   align-items: center;
   color: var(--color);
@@ -170,17 +168,18 @@ footer {
 
 main {
   width: 100%;
-  max-width: 40em;
-  padding: 30px;
-  margin: auto;
-  display: flex;
-  align-items: left;
-  flex-direction: column;
-  background-color: var(--mainbackground);
-  border-radius: 10px;
-  padding-left: 5em;
-  padding-right: 5em;
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 1fr;
   gap: 5em;
+
+  @media (min-width: 650px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (min-width: 1000px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
 }
 
 h2 {
