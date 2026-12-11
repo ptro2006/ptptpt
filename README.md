@@ -625,6 +625,10 @@ Ik heb ook nog proberen te werken met de screenreader en met spiekbriefje, maar 
 Ik heb veel ideeën voor de website, ik wil de kleuren nog veranderen (accessibility), de form (heb ik een idee voor maar ik maak me zorgen dat het niet goed is), en de grid laten werken. En nog iets met mijn vogeltje betrekken bij de website, maar dat ga ik in de vakantie doen. Zeker omdat de grid nog niet goed is, dat wil ik eerst fixen.
 
 <h2> Vrijdag 11 December </h2>
+Heb nog de kleuren van de tekst in dark en light mode veranderd/t. Ik wil ook nog de tekst (h2 en p) allebei iets groter maken omdat ik ze aan de kleine kant vind en het font ook ervoor zorgt dat het iets moeilijker te lezen is.
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-11 om 08 39 52" src="https://github.com/user-attachments/assets/17976107-11de-47ca-a2c7-54f10fc7a9cf" />
+<img width="144" height="73" alt="Scherm­afbeelding 2026-12-11 om 08 40 00" src="https://github.com/user-attachments/assets/f3e1d7b7-2ab8-4607-b602-abf001320b9a" />
+
 
 
 
