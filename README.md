@@ -702,6 +702,28 @@ Heb nog de kleuren van de tekst in dark en light mode veranderd/t. Ik wil ook no
 Ik heb de zelfevaluatie die we in de les hebben gekregen ingevuld.
 <img width="159" height="113" alt="WhatsApp Image 2026-12-11 at 10 09 38" src="https://github.com/user-attachments/assets/901901d9-57ff-4a49-84f4-a47bb7420b69" />
 
+Tijdens het gesprek met de docent werd wel duidelijk dat ik nog meer aan de accessibility van de website moet werken en beter moet leren met een screenreader te werken. En dat de grid nog niet af was, wat ik wist. Dus heeft 1 van de studentenassisten mij geholpen met de grid fixen en het meteen ook responsive gemaakt. Dus dat is nu beter dan eerst. Ik moet alleen zelf nog wel de header ook responsive maken, maar ik heb wel een idee van hoe dat misschien moet nu. Ik ben een beetje achter gaan lopen door het niet om hulp vragen.
+
+<img width="37" height="26" alt="Scherm­afbeelding 2026-12-11 om 20 34 58" src="https://github.com/user-attachments/assets/8d863b6f-1e8f-4711-93c7-6a28796716b9" />
+<img width="36" height="28" alt="Scherm­afbeelding 2026-12-11 om 20 32 38" src="https://github.com/user-attachments/assets/399fc851-b41f-4804-840e-9d151c7fb2fe" />
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-11 om 20 29 10" src="https://github.com/user-attachments/assets/b5539257-f0e6-49be-9480-bbc5bd4a4aea" />
+<img width="144" height="70" alt="Scherm­afbeelding 2026-12-11 om 20 29 02" src="https://github.com/user-attachments/assets/b6e65297-d4aa-4c7f-a441-cdb12ad3ac13" />
+
+
+
+
+Alleen opende ik de site op mijn telefoon en deed de achtergrond het niet en was de grid niet goed en deden sommige afbeeldingen het niet en ik begrijp niet waarom. Oke dus ik moest echt zelf op mijn telefoon klikken op light of dark mode, en alleen dan kon ik de achtergrond zien en de juiste kleuren. Toen ik naar de eerste screenshots keek, zag ik dat de achtergrond niet de juiste kleur paars was en heb ik dus zelf op de dark mode geklikt en toen kon ik de achtergrond wel zien (+ de juiste kleur).
+
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 21 19" src="https://github.com/user-attachments/assets/afdf9842-5180-4990-a07f-2d1c7d591309" />
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 21 19 (1)" src="https://github.com/user-attachments/assets/0cf43c0b-1567-444d-a8c4-dd76a874e8bf" />
+
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21" src="https://github.com/user-attachments/assets/f1c96c73-392c-4cc8-8781-aa2afedc9457" />
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21 (1)" src="https://github.com/user-attachments/assets/e09173e8-1ea4-4e76-a789-7bab554cde56" />
+
+
+Ik heb vandaag ook het grootste gedeelte van de retrospect gedaan, ik was aan het einde van de les bezig met het metafoor gedeelte, dat zal ik morgen of zondag afmaken. Voor nu is mijn plan: zondag dat practicum doen dat ik nog niet had gedaan en misschien de header responsive maken, aan de form werken en verder aan de accessibility.
+
+<h2> Zondag 13 December </h2>
 
 
 
