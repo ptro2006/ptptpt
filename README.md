@@ -822,6 +822,22 @@ kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters i
 - Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 Ik zou de spacing gebruiken denk ik omdat je met spacing best veel kan doen op mijn website, ik heb ook mijn website ook lyrics en net tijdens de oefening heb ik gemerkt dat je heel veel kan met spacing (woord word uitgerekt? meer ruimte tussen de letters). Omdat ik ook liedjes heb dus als onderwerp (een beetje) kan je ook spelen met hoe je de spacing regelt bij de woorden daar. En ik vind dit een heel interessant iets om mee te spelen.
 
+Ik heb vandaag op de pixel afbeelding/logo waar ik zondag mee bezig was geweest (die ik niet had opgeslagen), opnieuw gemaakt. Het duurde even om de juiste vorm te maken, en om het in te kleuren. Ik heb Pietie gemaakt, en dit wil ik gebruiken op de website, als logo of gewoon ergens anders, ik weet het niet nog zeker. Onderaan bij de footer, naast de form kan ook. Ik heb nog proberen voetjes te maken, omdat ik heel erg van haar voetjes hou, ze zijn echt groot (vergeleken met de rest van haar lichaam) en daarom ziet ze er soms heel grappig uit. Maar ik wist geen mooie voetjes te maken. Dus heb ik zonder voeten gedaan, wat ook oke is want vogels kunnen hun veren zegmaar omhoog doen, dat ze poffen/fluffy worden en dan zie je meestal hun voetjes ook niet meer. Ik heb uiteindelijk 2 versies gemaakt, en er is maar een heel klein verschil tussen de twee. Bij de een is haal hele voorhoofd geel en bij de ander is een klein stukje van haar voorhoofd groen.
+
+<img width="60" height="53" alt="Scherm­afbeelding 2026-12-15 om 00 05 01" src="https://github.com/user-attachments/assets/b2298d93-d4a2-4a6a-ba67-8c0c659bd91f" />
+<img width="83" height="64" alt="Scherm­afbeelding 2026-12-15 om 00 04 22" src="https://github.com/user-attachments/assets/56b9bece-4828-4612-a9f2-39b6f9926b15" />
+<img width="64" height="60" alt="Scherm­afbeelding 2026-12-15 om 00 05 35" src="https://github.com/user-attachments/assets/ab7f65fa-27e0-4ba6-af21-0ba77c0552f0" />
+<img width="65" height="55" alt="Scherm­afbeelding 2026-12-15 om 00 12 20" src="https://github.com/user-attachments/assets/e820862c-3a3c-4a54-b52b-7684ec00c535" />
+<img width="66" height="56" alt="Scherm­afbeelding 2026-12-15 om 00 06 41" src="https://github.com/user-attachments/assets/034db9aa-6d12-42f0-9d78-19e73748bccc" />
+<img width="58" height="51" alt="Scherm­afbeelding 2026-12-15 om 00 17 12" src="https://github.com/user-attachments/assets/14e96617-31b8-47a9-8f0a-40731e12832c" />
+<img width="22" height="12" alt="Scherm­afbeelding 2026-12-15 om 00 21 23" src="https://github.com/user-attachments/assets/80426297-220a-4b1a-aeb2-850d9d9dde61" />
+
+
+
+
+
+
+
 
 
 
