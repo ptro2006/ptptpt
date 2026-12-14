@@ -720,10 +720,81 @@ Alleen opende ik de site op mijn telefoon en deed de achtergrond het niet en was
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21" src="https://github.com/user-attachments/assets/f1c96c73-392c-4cc8-8781-aa2afedc9457" />
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21 (1)" src="https://github.com/user-attachments/assets/e09173e8-1ea4-4e76-a789-7bab554cde56" />
 
+Ik heb de website naar een vriendin van mij doorgestuurd en toen zij hem op haar telefoon opende stond de grid wel goed. Het kan zijn dat haar scherm net iets groter is dan de mijne. Zij heeft een Iphone ... en ik heb een Samsung S22. Dit heb ik 2 screenshots van hoe de website eruit ziet op haar telefoon. Bij haar deed de achtergrond het ook niet, maar misschien is het net zoals bij mijn telefoon, dat je eerst op light of dark mode moet klikken. Wat niet heel handig is.
+
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 22 11 40" src="https://github.com/user-attachments/assets/aa9ae836-1425-4195-89aa-25c44f7e6ba6" />
+<img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 22 09 21" src="https://github.com/user-attachments/assets/d89a4fc9-bd1e-4134-b852-4e3642e2c2ee" />
+
+Ze gaf mij ook 'feedback' op de lyrics die ik had uitgekozen voor de website
+
 
 Ik heb vandaag ook het grootste gedeelte van de retrospect gedaan, ik was aan het einde van de les bezig met het metafoor gedeelte, dat zal ik morgen of zondag afmaken. Voor nu is mijn plan: zondag dat practicum doen dat ik nog niet had gedaan en misschien de header responsive maken, aan de form werken en verder aan de accessibility.
 
+Ik heb ook met de studentenassistent vandaag de contrastcheck gedaan op alleen nog de dark mode van mijn website en die zei dat het contrast oke was. Ik ben bang dat voor de lightmode het nog niet helemaal klopt en dat zal ik nog checken en als het moet, veranderen.
+
+
 <h2> Zondag 13 December </h2>
+Ik heb vandaag het practicum wat ik nog niet had gedaan ingehaald. Het ging opzich prima, soms liep ik vast maar dan ging ik of zelf naar de code kijken of naar de uitwerking kijken en dan die vergeleken met wat ik had in mijn code. Ik moest sommige dingen wel googlen, wat je ook letterlijk moest doen volgens het practicum. Maar daar leer je alleen maar van. Oefening 1 en 2 gingen prima
+<img width="144" height="69" alt="Scherm­afbeelding 2026-12-13 om 20 14 26" src="https://github.com/user-attachments/assets/c917de5a-c932-49d9-9cb5-f4c6629161a7" />
+<img width="65" height="22" alt="Scherm­afbeelding 2026-12-13 om 19 44 50" src="https://github.com/user-attachments/assets/3d8dc953-09f5-4bb2-a309-5513b067c2c7" />
+<img width="138" height="62" alt="Scherm­afbeelding 2026-12-13 om 19 29 46" src="https://github.com/user-attachments/assets/a84750ee-9e31-4b33-9f61-297b8beecc18" />
+<img width="138" height="64" alt="Scherm­afbeelding 2026-12-13 om 19 10 50" src="https://github.com/user-attachments/assets/85c9c6ba-a449-40b0-a51f-eb35e0b6fe47" />
+
+
+
+Ik had bijvoorbeeld bij de titel verticaal zetten hem eerst aan de verkeerde kant gezet van het scherm (recht ipv links).
+<img width="143" height="65" alt="Scherm­afbeelding 2026-12-13 om 19 54 13" src="https://github.com/user-attachments/assets/bd83395b-2e9c-4e92-a164-92f710e390b4" />
+<img width="144" height="72" alt="Scherm­afbeelding 2026-12-13 om 19 54 01" src="https://github.com/user-attachments/assets/c63a4ecd-98d4-450c-9db9-677252f35a7a" />
+<img width="142" height="72" alt="Scherm­afbeelding 2026-12-13 om 21 39 13" src="https://github.com/user-attachments/assets/24054278-9344-4e02-bfbd-244f23b1a3a6" />
+<img width="144" height="71" alt="Scherm­afbeelding 2026-12-14 om 19 52 14" src="https://github.com/user-attachments/assets/05dc5efd-0a79-409d-b7fd-a644a3a3c8cf" />
+
+
+De laatste oefening was wel wat moeilijker, hij ging het begin ook helemaal fout en heb ik dus de uitwerking erbij gepakt, Ik had voor de grid-areas h1, p, a en img neergezet en het zo ook bij de h1, p, a, img neergezet en toen ging het helemaal fout. Toen ik het had veranderd naar name, text, link en image bij alles klopte het wel opeens allemaal. Ik weet niet echt wat het verschil is maar oke, hij deed het uiteindelijk wel. 
+
+<img width="144" height="69" alt="Scherm­afbeelding 2026-12-13 om 20 14 26" src="https://github.com/user-attachments/assets/d57b1825-074a-467c-96c7-522abd6dff11" />
+<img width="144" height="70" alt="Scherm­afbeelding 2026-12-13 om 20 45 40" src="https://github.com/user-attachments/assets/022279d7-bb06-449b-aa2f-6be7d6661ffa" />
+<img width="144" height="70" alt="Scherm­afbeelding 2026-12-13 om 21 25 43" src="https://github.com/user-attachments/assets/fcf81acd-7632-4f49-acb2-c88c028e6743" />
+<img width="144" height="69" alt="Scherm­afbeelding 2026-12-13 om 21 19 45" src="https://github.com/user-attachments/assets/95e025b4-803c-48c3-8dd2-bcf567c76475" />
+<img width="143" height="57" alt="Scherm­afbeelding 2026-12-13 om 21 12 26" src="https://github.com/user-attachments/assets/07170f1d-717e-4cf3-b80e-e277bb67cab6" />
+<img width="143" height="65" alt="Scherm­afbeelding 2026-12-13 om 21 01 36" src="https://github.com/user-attachments/assets/370a7b56-7823-43e6-b4f7-774b1431b0e8" />
+<img width="144" height="62" alt="Scherm­afbeelding 2026-12-13 om 21 00 30" src="https://github.com/user-attachments/assets/a3545f30-85bd-4c37-a973-76ac63fd7885" />
+<img width="144" height="72" alt="Scherm­afbeelding 2026-12-13 om 21 39 00" src="https://github.com/user-attachments/assets/5982ba4b-5ab5-4b31-9e2f-92d011128c54" />
+<img width="144" height="64" alt="Scherm­afbeelding 2026-12-13 om 21 36 40" src="https://github.com/user-attachments/assets/7521dff8-d787-4b14-ac8d-305d88858cb9" />
+<img width="144" height="70" alt="Scherm­afbeelding 2026-12-13 om 21 31 29" src="https://github.com/user-attachments/assets/42505199-4a7e-4643-9059-25e3874a43c4" />
+<img width="143" height="69" alt="Scherm­afbeelding 2026-12-13 om 21 29 23" src="https://github.com/user-attachments/assets/5f0ff7ae-9adb-47cc-8eca-d64ece5d2512" />
+<img width="144" height="68" alt="Scherm­afbeelding 2026-12-13 om 21 27 34" src="https://github.com/user-attachments/assets/06015dff-9033-46b1-b108-38d36381d4f5" />
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-14 om 19 52 04" src="https://github.com/user-attachments/assets/ca0c3247-46ff-4974-a9b3-9ce236f8ba3c" />
+
+
+
+
+Ik had vrijdag in de avond nog iets gemaakt maar toen ik de site waarop ik het had gemaakt weer opende was het weg, dus dat was ook echt fijn. Iets voor op de website. Een pixel iets.
+
+
+En toen ik naar de website keek toen ik mij even niet meer kon concentreren op de website, zag ik dat bij een paar van de lyrics ik een spatie vergeten was of de komma op een verkeerde plek had gezet of ergens een punt was vergeten. Dus dat heb ik bij degene waar ik die foutjes had gezien gefixt. Kan zijn dat ik er later nog meer tegenkom.
+<img width="48" height="26" alt="Scherm­afbeelding 2026-12-13 om 20 48 11" src="https://github.com/user-attachments/assets/943a02fb-de07-4f74-9342-609ec73794dc" />
+
+
+<h2> Maandag 14 December </h2>
+
+
+Ik heb om hulp gevraagd aan een docent over dit probleem hieronder, dat er zo'n geel hokje om de hoge komma heenstaat (volgensmij herkent hij het teken dan niet maar ik weet het niet zeker). Ik wilde dit al een tijdje vragen en heb het vandaag eindelijk gevraagd. Ik heb nu alle hoge komma's verandert naar &apos; en er is niks verandert op de website, wat een goed teken is. Ik was bang dat er opeens &apos; op de website zou staan.
+<img width="83" height="30" alt="Scherm­afbeelding 2026-12-14 om 13 47 20" src="https://github.com/user-attachments/assets/f16248db-ba33-4642-a722-feb76413e5c5" />
+<img width="63" height="19" alt="Scherm­afbeelding 2026-12-14 om 20 01 55" src="https://github.com/user-attachments/assets/629e2ea6-d264-46eb-a4ae-23f3847402d1" />
+
+
+
+
+
+CHECK-OUT
+Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben):
+kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters in een woord. leading
+
+Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+,,,,,,,,
+Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+Ik zou de spacing gebruiken denk ik omdat je met spacing best veel kan doen op mijn website, ik heb ook mijn website ook lyrics en net tijdens de oefening heb ik gemerkt dat je heel veel kan met spacing (woord word uitgerekt? meer ruimte tussen de letters). Omdat ik ook liedjes heb dus als onderwerp (een beetje) kan je ook spelen met hoe je de spacing regelt bij de woorden daar. En ik vind dit een heel interessant iets om mee te spelen.
+
 
 
 
