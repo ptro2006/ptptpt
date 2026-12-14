@@ -746,6 +746,8 @@ Ik had bijvoorbeeld bij de titel verticaal zetten hem eerst aan de verkeerde kan
 <img width="143" height="65" alt="Scherm­afbeelding 2026-12-13 om 19 54 13" src="https://github.com/user-attachments/assets/bd83395b-2e9c-4e92-a164-92f710e390b4" />
 <img width="144" height="72" alt="Scherm­afbeelding 2026-12-13 om 19 54 01" src="https://github.com/user-attachments/assets/c63a4ecd-98d4-450c-9db9-677252f35a7a" />
 <img width="142" height="72" alt="Scherm­afbeelding 2026-12-13 om 21 39 13" src="https://github.com/user-attachments/assets/24054278-9344-4e02-bfbd-244f23b1a3a6" />
+<img width="144" height="71" alt="Scherm­afbeelding 2026-12-14 om 19 52 14" src="https://github.com/user-attachments/assets/05dc5efd-0a79-409d-b7fd-a644a3a3c8cf" />
+
 
 De laatste oefening was wel wat moeilijker, hij ging het begin ook helemaal fout en heb ik dus de uitwerking erbij gepakt, Ik had voor de grid-areas h1, p, a en img neergezet en het zo ook bij de h1, p, a, img neergezet en toen ging het helemaal fout. Toen ik het had veranderd naar name, text, link en image bij alles klopte het wel opeens allemaal. Ik weet niet echt wat het verschil is maar oke, hij deed het uiteindelijk wel. 
 
@@ -761,6 +763,7 @@ De laatste oefening was wel wat moeilijker, hij ging het begin ook helemaal fout
 <img width="144" height="70" alt="Scherm­afbeelding 2026-12-13 om 21 31 29" src="https://github.com/user-attachments/assets/42505199-4a7e-4643-9059-25e3874a43c4" />
 <img width="143" height="69" alt="Scherm­afbeelding 2026-12-13 om 21 29 23" src="https://github.com/user-attachments/assets/5f0ff7ae-9adb-47cc-8eca-d64ece5d2512" />
 <img width="144" height="68" alt="Scherm­afbeelding 2026-12-13 om 21 27 34" src="https://github.com/user-attachments/assets/06015dff-9033-46b1-b108-38d36381d4f5" />
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-14 om 19 52 04" src="https://github.com/user-attachments/assets/ca0c3247-46ff-4974-a9b3-9ce236f8ba3c" />
 
 
 
