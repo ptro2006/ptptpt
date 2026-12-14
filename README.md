@@ -772,6 +772,15 @@ En toen ik naar de website keek toen ik mij even niet meer kon concentreren op d
 <img width="48" height="26" alt="Scherm­afbeelding 2026-12-13 om 20 48 11" src="https://github.com/user-attachments/assets/943a02fb-de07-4f74-9342-609ec73794dc" />
 
 
+<h2> Maandag 14 December </h2>
+Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben):
+kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters in een woord. leading
+
+Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+,,,,,,,,
+Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+Ik zou de spacing gebruiken denk ik omdat je met spacing best veel kan doen op mijn website, ik heb ook mijn website ook lyrics en net tijdens de oefening heb ik gemerkt dat je heel veel kan met spacing (woord word uitgerekt? meer ruimte tussen de letters). Omdat ik ook liedjes heb dus als onderwerp (een beetje) kan je ook spelen met hoe je de spacing regelt bij de woorden daar. En ik vind dit een heel interessant iets om mee te spelen.
+
 
 
 
