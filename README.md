@@ -725,6 +725,9 @@ Ik heb de website naar een vriendin van mij doorgestuurd en toen zij hem op haar
 
 
 Ik heb vandaag ook het grootste gedeelte van de retrospect gedaan, ik was aan het einde van de les bezig met het metafoor gedeelte, dat zal ik morgen of zondag afmaken. Voor nu is mijn plan: zondag dat practicum doen dat ik nog niet had gedaan en misschien de header responsive maken, aan de form werken en verder aan de accessibility.
+<img width="159" height="115" alt="WhatsApp Image 2026-12-14 at 23 44 34 (2)" src="https://github.com/user-attachments/assets/f148e7ac-4812-4f58-921b-b6d115b40d0c" />
+<img width="160" height="117" alt="WhatsApp Image 2026-12-14 at 23 44 34 (3)" src="https://github.com/user-attachments/assets/400ed181-009e-42b6-81d4-39c1b206740f" />
+
 
 Ik heb ook met de studentenassistent vandaag de contrastcheck gedaan op alleen nog de dark mode van mijn website en die zei dat het contrast oke was. Ik ben bang dat voor de lightmode het nog niet helemaal klopt en dat zal ik nog checken en als het moet, veranderen.
 
@@ -774,7 +777,8 @@ Ik heb ook de metafoortekening ongeveer afgemaakt, ik heb wat ik eerst had niet 
 
 <img width="89" height="159" alt="WhatsApp Image 2026-12-14 at 22 29 55 (1)" src="https://github.com/user-attachments/assets/97991447-d0b6-4e02-985d-85ae76fd1af4" />
 <img width="120" height="160" alt="WhatsApp Image 2026-12-14 at 22 29 55" src="https://github.com/user-attachments/assets/ba75becb-5dbf-4c7d-b9e1-80436be4913f" />
-
+<img width="105" height="146" alt="WhatsApp Image 2026-12-14 at 23 44 34" src="https://github.com/user-attachments/assets/30831bb8-4fe2-4e30-9b6c-923347045e7e" />
+<img width="112" height="160" alt="WhatsApp Image 2026-12-14 at 23 44 34 (4)" src="https://github.com/user-attachments/assets/1be2faef-21bd-462f-b9a5-68f22a8b9ccc" />
 
 
 <h2> Maandag 14 December </h2>
