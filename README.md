@@ -776,6 +776,17 @@ En toen ik naar de website keek toen ik mij even niet meer kon concentreren op d
 
 
 <h2> Maandag 14 December </h2>
+
+
+Ik heb om hulp gevraagd aan een docent over dit probleem hieronder, dat er zo'n geel hokje om de hoge komma heenstaat (volgensmij herkent hij het teken dan niet maar ik weet het niet zeker). Ik wilde dit al een tijdje vragen en heb het vandaag eindelijk gevraagd. Ik heb nu alle hoge komma's verandert naar &apos; en er is niks verandert op de website, wat een goed teken is. Ik was bang dat er opeens &apos; op de website zou staan.
+<img width="83" height="30" alt="Scherm­afbeelding 2026-12-14 om 13 47 20" src="https://github.com/user-attachments/assets/f16248db-ba33-4642-a722-feb76413e5c5" />
+<img width="63" height="19" alt="Scherm­afbeelding 2026-12-14 om 20 01 55" src="https://github.com/user-attachments/assets/629e2ea6-d264-46eb-a4ae-23f3847402d1" />
+
+
+
+
+
+CHECK-OUT
 Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben):
 kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters in een woord. leading
 
