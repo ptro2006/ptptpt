@@ -710,8 +710,6 @@ Tijdens het gesprek met de docent werd wel duidelijk dat ik nog meer aan de acce
 <img width="144" height="70" alt="Scherm­afbeelding 2026-12-11 om 20 29 02" src="https://github.com/user-attachments/assets/b6e65297-d4aa-4c7f-a441-cdb12ad3ac13" />
 
 
-
-
 Alleen opende ik de site op mijn telefoon en deed de achtergrond het niet en was de grid niet goed en deden sommige afbeeldingen het niet en ik begrijp niet waarom. Oke dus ik moest echt zelf op mijn telefoon klikken op light of dark mode, en alleen dan kon ik de achtergrond zien en de juiste kleuren. Toen ik naar de eerste screenshots keek, zag ik dat de achtergrond niet de juiste kleur paars was en heb ik dus zelf op de dark mode geklikt en toen kon ik de achtergrond wel zien (+ de juiste kleur).
 
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 21 19" src="https://github.com/user-attachments/assets/afdf9842-5180-4990-a07f-2d1c7d591309" />
@@ -724,8 +722,6 @@ Ik heb de website naar een vriendin van mij doorgestuurd en toen zij hem op haar
 
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 22 11 40" src="https://github.com/user-attachments/assets/aa9ae836-1425-4195-89aa-25c44f7e6ba6" />
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 22 09 21" src="https://github.com/user-attachments/assets/d89a4fc9-bd1e-4134-b852-4e3642e2c2ee" />
-
-Ze gaf mij ook 'feedback' op de lyrics die ik had uitgekozen voor de website
 
 
 Ik heb vandaag ook het grootste gedeelte van de retrospect gedaan, ik was aan het einde van de les bezig met het metafoor gedeelte, dat zal ik morgen of zondag afmaken. Voor nu is mijn plan: zondag dat practicum doen dat ik nog niet had gedaan en misschien de header responsive maken, aan de form werken en verder aan de accessibility.
@@ -767,15 +763,41 @@ De laatste oefening was wel wat moeilijker, hij ging het begin ook helemaal fout
 
 
 
-
-Ik had vrijdag in de avond nog iets gemaakt maar toen ik de site waarop ik het had gemaakt weer opende was het weg, dus dat was ook echt fijn. Iets voor op de website. Een pixel iets.
+Ik had vrijdag in de avond nog iets gemaakt maar toen ik de site waarop ik het had gemaakt weer opende was het weg, dus dat was ook echt fijn. Iets voor op de website, een logo. Een pixel iets.
 
 
 En toen ik naar de website keek toen ik mij even niet meer kon concentreren op de website, zag ik dat bij een paar van de lyrics ik een spatie vergeten was of de komma op een verkeerde plek had gezet of ergens een punt was vergeten. Dus dat heb ik bij degene waar ik die foutjes had gezien gefixt. Kan zijn dat ik er later nog meer tegenkom.
 <img width="48" height="26" alt="Scherm­afbeelding 2026-12-13 om 20 48 11" src="https://github.com/user-attachments/assets/943a02fb-de07-4f74-9342-609ec73794dc" />
 
 
+Ik heb ook de metafoortekening ongeveer afgemaakt, ik heb wat ik eerst had niet afgemaakt. Ik heb voor iets anders gekozen. Mijn eerste idee was een soort van grid-tetris waar ik verschrikkelijk faal. Maar die grid-elementen zijn bij mij allemaal dezelfde vorm en dat zou een heel makkelijk potje tetris worden denk ik. En dan lijkt het ook niet meer op tetris.  Dus ben ik opnieuw gaan schetsen, deze keer tetris met geen enkele voltooide lijn, waardoor alles vastloopt. Het lijkt alsof het goed gaat maar dat is niet zo. Hieronder de schetsen, eerst mijn oude idee en daarna het nieuwe idee. Ik heb het later nog ingekleurd en nu moet ik alleen nog een titel verzinnen en nog de opmerkingen erbij zetten om het te verbinden aan de daltekening.
+
+<img width="89" height="159" alt="WhatsApp Image 2026-12-14 at 22 29 55 (1)" src="https://github.com/user-attachments/assets/97991447-d0b6-4e02-985d-85ae76fd1af4" />
+<img width="120" height="160" alt="WhatsApp Image 2026-12-14 at 22 29 55" src="https://github.com/user-attachments/assets/ba75becb-5dbf-4c7d-b9e1-80436be4913f" />
+
+
+
 <h2> Maandag 14 December </h2>
+
+In de les moesten we in groepjes een tekst lezen en die in een paar zinnen samenvatten. Dit heb ik gedaan, ik heb in de tekst de stukjes waarvan ik dacht dat ze belangrijk waren onderstreept. De samenvatting heb ik mondeling gemaakt met mijn groepje, we hebben de tekst besproken en de kern eruit proberen te halen.
+<img width="120" height="160" alt="WhatsApp Image 2026-12-14 at 20 59 02" src="https://github.com/user-attachments/assets/1c823d06-1098-473d-9719-26fc196690bd" />
+<img width="120" height="160" alt="WhatsApp Image 2026-12-14 at 20 59 02 (2)" src="https://github.com/user-attachments/assets/8dea4a10-945f-4404-9ee6-ad204f81858d" />
+<img width="120" height="160" alt="WhatsApp Image 2026-12-14 at 20 59 02 (1)" src="https://github.com/user-attachments/assets/3cce0447-4018-4192-b970-834947fdb967" />
+
+
+In de les kregen we de opdracht voor deze sprint. We moesten een liedje kiezen dat een beetje paste bij onze website en ik heb gekozen voor Let it happen van Tame Impala. Omdat mijn website al over muziek gaat vond ik het moeilijk om een liedje uit te kiezen dat een beetje matchte met mijn website. Dus heb ik hulp gevraagd aan mijn vrienden en hun gevraagd welk liedje ze dachten dat bij mijn website paste. Ik heb ze laten zien wat mijn sfeerwoorden waren en toen zeiden zij ook dat ik voor Let it happen moest kiezen. En zo ben ik op Let it happen gekomen. Ik dacht eerst zelf inderdaad aan let it happen of tijdsgeest, maar tijdsgeest is volgensmij politiek wat mijn website niet is.
+
+<img width="160" height="120" alt="WhatsApp Image 2026-12-14 at 22 18 24 (1)" src="https://github.com/user-attachments/assets/5dfcfe04-3a62-4c1d-8179-323326653bbf" />
+
+Ik heb eerst een paar keer goed naar het liedje geluisterd, en daarna een stukje lyrics uitgekozen (het begin voor mij, want Emily heeft voor hetzelfde liedje gekozen en ik wilde niet hetzelfde stuk als haar (ik wilde eerst het stuk wat zij heeft doen)). Daarna ben ik begonnen met de schetsen. Ik heb in de les 4 gemaakt (zwarte pen). Thuis ben ik verder gegaan, of eigenlijk, opnieuw begonnen omdat ik niet blij was met wat ik eerst had. Ik heb uiteindelijk 11 schetsen gemaakt. Ik vond het heel moeilijk en heb geprobeerd de schets zo anders mogelijk te maken, en niet meerdere variaties van dezelfde schets.
+
+
+<img width="91" height="128" alt="WhatsApp Image 2026-12-14 at 23 08 48" src="https://github.com/user-attachments/assets/9d18da67-0ae3-4f1a-bffe-d0a58b38b2af" />
+<img width="91" height="128" alt="WhatsApp Image 2026-12-14 at 23 08 10" src="https://github.com/user-attachments/assets/097e6b17-b605-4aba-8737-071067c310d6" />
+<img width="92" height="128" alt="WhatsApp Image 2026-12-14 at 23 07 40" src="https://github.com/user-attachments/assets/750460e5-71c3-44f7-9ebf-ebf086a23472" />
+<img width="160" height="120" alt="WhatsApp Image 2026-12-14 at 22 18 24" src="https://github.com/user-attachments/assets/f6e2ea6c-a310-4429-a8d4-3a533763d959" />
+
+
 
 
 Ik heb om hulp gevraagd aan een docent over dit probleem hieronder, dat er zo'n geel hokje om de hoge komma heenstaat (volgensmij herkent hij het teken dan niet maar ik weet het niet zeker). Ik wilde dit al een tijdje vragen en heb het vandaag eindelijk gevraagd. Ik heb nu alle hoge komma's verandert naar &apos; en er is niks verandert op de website, wat een goed teken is. Ik was bang dat er opeens &apos; op de website zou staan.
