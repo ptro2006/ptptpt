@@ -787,12 +787,13 @@ Ik heb om hulp gevraagd aan een docent over dit probleem hieronder, dat er zo'n 
 
 
 CHECK-OUT
-Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben):
-kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters in een woord. leading
+- Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben):
+kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters in een woord, leading - ruimte boven en onder een woord, dat voor ruimte tussen zinnen zorgt, flush-left - zinnen beginnen allemaal aan de linkerkant, staan tegen de linkerkant aan, flush-right - zinnen staan allemaal tegen de rechterkant aan van het scherm, centered - tekst staat in het midden van het scherm?, justified - ? iets met de tekst verdelen over alle ruimte die beschikbaar is, indent - verschuift tekst naar links, outdent - verschuift tekst naar recht (ruimte tussen kantlijn?), modular scale - tekst wordt steeds een klein beetje kleiner als je van h1 naar h2, h3, h4 etc gaat?, movable type - printsysteem met losse letters wat ze vroeger gebruikten, focus punt - specifiek punt waar je aandacht op is gericht, vijf soorten contrast - licht-donker, warm-koud, kleur-tegen-kleur, complementair, kwaliteitscontrast, spatial tension - de spanning die onstaat door de manier waarop elementen of beeld ten opzichte van elkaar zijn geplaatst.
 
-Wat is jouw ideale regellengte (measure)? Leg uit waarom.
-,,,,,,,,
-Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+- Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+,,,,,,,,ik weet niet hoe je dit meet en of het voor mijn website moet of niet.
+
+- Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 Ik zou de spacing gebruiken denk ik omdat je met spacing best veel kan doen op mijn website, ik heb ook mijn website ook lyrics en net tijdens de oefening heb ik gemerkt dat je heel veel kan met spacing (woord word uitgerekt? meer ruimte tussen de letters). Omdat ik ook liedjes heb dus als onderwerp (een beetje) kan je ook spelen met hoe je de spacing regelt bij de woorden daar. En ik vind dit een heel interessant iets om mee te spelen.
 
 
