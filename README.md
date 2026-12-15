@@ -844,6 +844,7 @@ Ik ben hierna naar de form gaan kijken, die wil ik al een tijdje aanpassen maar 
 
 
 Ik heb de html constrast checker gebruikt om te kijken of het contrast groot genoeg was tussen de tekst op mijn website en de achtergrondkleur. Bij de dark mode was het contrast prima, bij de light mode nog niet. Dus heb ik gekeken of een zwarte tekst er goed uitziet op de lichte achtergrond, en niet opeens heel raar lijkt. Het is wel prima, ik hou het voor nu denk ik zo. 
+ik heb deze site gebruikt: https://coolors.co/contrast-checker/040404-e2c9ff
 
 <img width="128" height="51" alt="Scherm­afbeelding 2026-12-15 om 14 34 25" src="https://github.com/user-attachments/assets/f42f2083-36bc-4835-b9e3-36d2863d4acf" />
 <img width="131" height="50" alt="Scherm­afbeelding 2026-12-15 om 14 33 29" src="https://github.com/user-attachments/assets/c0d25c67-b060-410c-a7ad-fde0259b3be7" />
