@@ -822,7 +822,7 @@ kerning - letters dichter op elkaar zetten? , tracking - ruimte tussen letters i
 - Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 Ik zou de spacing gebruiken denk ik omdat je met spacing best veel kan doen op mijn website, ik heb ook mijn website ook lyrics en net tijdens de oefening heb ik gemerkt dat je heel veel kan met spacing (woord word uitgerekt? meer ruimte tussen de letters). Omdat ik ook liedjes heb dus als onderwerp (een beetje) kan je ook spelen met hoe je de spacing regelt bij de woorden daar. En ik vind dit een heel interessant iets om mee te spelen.
 
-Ik heb vandaag op de pixel afbeelding/logo waar ik zondag mee bezig was geweest (die ik niet had opgeslagen), opnieuw gemaakt. Het duurde even om de juiste vorm te maken, en om het in te kleuren. Ik heb Pietie gemaakt, en dit wil ik gebruiken op de website, als logo of gewoon ergens anders, ik weet het niet nog zeker. Onderaan bij de footer, naast de form kan ook. Ik heb nog proberen voetjes te maken, omdat ik heel erg van haar voetjes hou, ze zijn echt groot (vergeleken met de rest van haar lichaam) en daarom ziet ze er soms heel grappig uit. Maar ik wist geen mooie voetjes te maken. Dus heb ik zonder voeten gedaan, wat ook oke is want vogels kunnen hun veren zegmaar omhoog doen, dat ze poffen/fluffy worden en dan zie je meestal hun voetjes ook niet meer. Ik heb uiteindelijk 2 versies gemaakt, en er is maar een heel klein verschil tussen de twee. Bij de een is haal hele voorhoofd geel en bij de ander is een klein stukje van haar voorhoofd groen.
+Ik heb vandaag op de pixel afbeelding/logo waar ik zondag mee bezig was geweest (die ik niet had opgeslagen), opnieuw gemaakt. Het duurde even om de juiste vorm te maken, en om het in te kleuren. Ik heb Pietie gemaakt, en dit wil ik gebruiken op de website, als logo of gewoon ergens anders, ik weet het niet nog zeker. Onderaan bij de footer, naast de form kan ook. Ik heb nog proberen voetjes te maken, omdat ik heel erg van haar voetjes hou, ze zijn echt groot (vergeleken met de rest van haar lichaam) en daarom ziet ze er soms heel grappig uit. Maar ik wist geen mooie voetjes te maken. Dus heb ik zonder voeten gedaan, wat ook oke is want vogels kunnen hun veren zegmaar omhoog doen, dat ze poffen/fluffy worden en dan zie je meestal hun voetjes ook niet meer. Ik heb uiteindelijk 2 versies gemaakt, en er is maar een heel klein verschil tussen de twee. Bij de een is haal hele voorhoofd geel en bij de ander is een klein stukje van haar voorhoofd groen. Ik weet niet zeker of ik het goed heb opgeslagen, dat zal ik aan Liz vragen want zij heeft dit eerder gedaan en zij heeft ook de website aan mij aanbevolen. Als ik het dan goed heb opgeslagen, zal ik het aan de website toevoegen.
 
 <img width="60" height="53" alt="Scherm­afbeelding 2026-12-15 om 00 05 01" src="https://github.com/user-attachments/assets/b2298d93-d4a2-4a6a-ba67-8c0c659bd91f" />
 <img width="83" height="64" alt="Scherm­afbeelding 2026-12-15 om 00 04 22" src="https://github.com/user-attachments/assets/56b9bece-4828-4612-a9f2-39b6f9926b15" />
@@ -831,6 +831,30 @@ Ik heb vandaag op de pixel afbeelding/logo waar ik zondag mee bezig was geweest 
 <img width="66" height="56" alt="Scherm­afbeelding 2026-12-15 om 00 06 41" src="https://github.com/user-attachments/assets/034db9aa-6d12-42f0-9d78-19e73748bccc" />
 <img width="58" height="51" alt="Scherm­afbeelding 2026-12-15 om 00 17 12" src="https://github.com/user-attachments/assets/14e96617-31b8-47a9-8f0a-40731e12832c" />
 <img width="22" height="12" alt="Scherm­afbeelding 2026-12-15 om 00 21 23" src="https://github.com/user-attachments/assets/80426297-220a-4b1a-aeb2-850d9d9dde61" />
+
+<h2> Dinsdag 15 December </h2>
+
+
+Ik ben vandaag begonnen met kijken of ik de witruimte in de pixel afbeelding kon verminderen, want Liz zei dat dat verstandig was. Ik kwam er alleen niet helemaal uit hoe ik dit moest doen. Liz zei dat ze vanavond een filmpje zou sturen, dus voor nu stel ik het nog even uit. 
+
+Ik ben hierna naar de form gaan kijken, die wil ik al een tijdje aanpassen maar ik wist alleen niet of wat ik in gedachten had de bedoeling was. Ik heb het 1 keer gevraagd maar ik snapte daarna nog steeds niet of het wel of niet mocht, dus heb ik het voor nu maar gewoon wel gedaan en zal ik later, als het niet goed is, het weer terug aanpassen. Ik heb dit nu gedaan omdat ik dan ook meteen de disclaimer kon schrijven. Die vakjes die je aan moet vinken om het formulier te verzenden.
+
+<img width="74" height="53" alt="Scherm­afbeelding 2026-12-15 om 15 09 56" src="https://github.com/user-attachments/assets/cdb2e68b-6802-4d4f-9a3b-c51d840bf6e2" />
+<img width="122" height="34" alt="Scherm­afbeelding 2026-12-15 om 14 28 31" src="https://github.com/user-attachments/assets/d7621cb5-cf28-4f94-855f-2fb09ab9c0fa" />
+
+
+Ik heb de html constrast checker gebruikt om te kijken of het contrast groot genoeg was tussen de tekst op mijn website en de achtergrondkleur. Bij de dark mode was het contrast prima, bij de light mode nog niet. Dus heb ik gekeken of een zwarte tekst er goed uitziet op de lichte achtergrond, en niet opeens heel raar lijkt. Het is wel prima, ik hou het voor nu denk ik zo. 
+
+<img width="128" height="51" alt="Scherm­afbeelding 2026-12-15 om 14 34 25" src="https://github.com/user-attachments/assets/f42f2083-36bc-4835-b9e3-36d2863d4acf" />
+<img width="131" height="50" alt="Scherm­afbeelding 2026-12-15 om 14 33 29" src="https://github.com/user-attachments/assets/c0d25c67-b060-410c-a7ad-fde0259b3be7" />
+
+
+Ik heb ook de kleur van de border verandert, of in ieder geval ervoor gezorgd dat hij van kleur verandert als je van light naar darkmode switcht. Hij was eerst bij allebei de modes wit, maar je zag de border niet echt op de light mode. Dus heb ik bij lightmode de border zwart gemaakt. Voor nu vind ik het prima.
+
+<img width="68" height="62" alt="Scherm­afbeelding 2026-12-15 om 14 53 04" src="https://github.com/user-attachments/assets/ddcaa62d-0da1-42b8-96e8-c79216abcb6d" />
+<img width="143" height="72" alt="Scherm­afbeelding 2026-12-15 om 14 52 54" src="https://github.com/user-attachments/assets/8cf7ba21-e71f-4e50-8d98-dfb8673ac123" />
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-15 om 14 39 15" src="https://github.com/user-attachments/assets/f4e4c502-5380-43f9-a954-ad09733174a2" />
+
 
 
 
