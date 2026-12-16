@@ -131,16 +131,16 @@ nav {
   justify-content: space-between; /* zorgt ervoor dat de dingen zo staan: links midden rechts maar dan met juiste hoeveelheid afstand */
   align-items: center; /* op de verticale as staat de tekst in het midden */
   background-color: var(--mainbackground);
-  padding: auto; /*eerste getal is de ruimte binnen de box van boven en benden en het andere getal doet hetzelfde maar dan van de zijkant */
-  margin-bottom: auto; /*ruimte onder de box maar dan van buiten en exclusief beneden */
+  padding: 10px 20px; /*eerste getal is de ruimte binnen de box van boven en benden en het andere getal doet hetzelfde maar dan van de zijkant */
+  margin-bottom: 20px; /*ruimte onder de box maar dan van buiten en exclusief beneden */
 }
 
 nav ul {
   list-style: none; /* haalt de bolletjes weg van de lijst */
   display: flex;
   gap: 2em; /* ruimte tussen de 2 linkjes */
-  margin: auto; /*ruimte binnenin de box */
-  padding: auto; /*ruimte buiten de box maar dan alles */
+  margin: 0; /*ruimte binnenin de box */
+  padding: 0; /*ruimte buiten de box maar dan alles */
 }
 
 nav ul a {
