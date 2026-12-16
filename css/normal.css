@@ -97,6 +97,7 @@ article {
   height: auto;
   border-radius: 10px;
   gap: 1.5em;
+  text-shadow: 0 0 0.8em white;
 }
 
 section {
@@ -130,6 +131,12 @@ nav {
   background-color: var(--mainbackground);
   padding: 10px 20px; /*eerste getal is de ruimte binnen de box van boven en benden en het andere getal doet hetzelfde maar dan van de zijkant */
   margin-bottom: 50px; /*ruimte onder de box maar dan van buiten en exclusief beneden */
+  text-shadow: 0 0 0.5em white;
+
+  @media (min-width: 650px) {
+    width: 100%;
+    font-size:;
+  }
 }
 
 nav ul {
@@ -138,6 +145,9 @@ nav ul {
   gap: 2em; /* ruimte tussen de 2 linkjes */
   margin: 0; /*ruimte binnenin de box */
   padding: 0; /*ruimte buiten de box maar dan alles */
+
+  @media (min-width: 650px) {
+  }
 }
 
 nav ul a {
@@ -175,13 +185,17 @@ main {
   grid-template-columns: 1fr;
   gap: 5em;
 
-  @media (min-width: 650px) {
+  @media (min-width: 450px) {
     grid-template-columns: 1fr 1fr;
   }
 
   @media (min-width: 1000px) {
     grid-template-columns: 1fr 1fr 1fr;
   }
+}
+
+h1 {
+  font-size: 4em;
 }
 
 h2 {
