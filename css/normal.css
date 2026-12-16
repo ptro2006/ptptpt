@@ -97,7 +97,9 @@ article {
   height: auto;
   border-radius: 10px;
   gap: 1.5em;
-  text-shadow: 0 0 0.8em white;
+  text-shadow:
+    0 0 0.2em black,
+    0 0 0.6em white;
 }
 
 section {
@@ -123,6 +125,26 @@ li {
 * MARK: Header
 **************************/
 
+header {
+  width: 100;
+  height: auto;
+
+  @media (min-width: 450px) {
+    width: 100%;
+    height: auto;
+  }
+
+  @media (min-width: 900px) {
+    width: 100%;
+    height: auto;
+  }
+
+  @media (min-width: 1350px) {
+    width: 100%;
+    height: auto;
+  }
+}
+
 nav {
   width: 100%; /*zorgt ervoor dat het de hele breedte pakt*/
   display: flex; /* zorgt ervoor dat de items naast elkaar staan ipv onder elkaar */
@@ -130,13 +152,7 @@ nav {
   align-items: center; /* op de verticale as staat de tekst in het midden */
   background-color: var(--mainbackground);
   padding: 10px 20px; /*eerste getal is de ruimte binnen de box van boven en benden en het andere getal doet hetzelfde maar dan van de zijkant */
-  margin-bottom: 50px; /*ruimte onder de box maar dan van buiten en exclusief beneden */
-  text-shadow: 0 0 0.5em white;
-
-  @media (min-width: 650px) {
-    width: 100%;
-    font-size:;
-  }
+  margin-bottom: 20px; /*ruimte onder de box maar dan van buiten en exclusief beneden */
 }
 
 nav ul {
@@ -157,6 +173,8 @@ nav ul a {
   color: var(--color);
   text-decoration: none; /* haalt de streepjes onder de linkjes weg */
   border-radius: 8px; /* maakt de hoekjes van de boxen rond */
+
+  /*media (min-width: 1080px) {}*/
 }
 
 nav ul a:hover {
@@ -195,7 +213,7 @@ main {
 }
 
 h1 {
-  font-size: 4em;
+  font-size: 2em;
 }
 
 h2 {
