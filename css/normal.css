@@ -138,6 +138,7 @@ nav {
 nav ul {
   list-style: none; /* haalt de bolletjes weg van de lijst */
   display: flex;
+  flex-wrap: wrap;
   gap: 2em; /* ruimte tussen de 2 linkjes */
   margin: 0; /*ruimte binnenin de box */
   padding: 0; /*ruimte buiten de box maar dan alles */
@@ -145,6 +146,7 @@ nav ul {
 
 nav ul a {
   display: inline-block; /* zorgt ervoor dat de linkjes een box worden ipv alleen de tekst en alles op 1 regel blijft */
+  flex-wrap: wrap;
   padding: 10px 16px;
   background-color: var(--mainbackground);
   color: var(--color);
