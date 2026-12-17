@@ -895,7 +895,7 @@ Ik heb ook wel meteen iets wat ik gisteren heb geleerd terwijl ik bezig was met 
 
 <img width="64" height="80" alt="Scherm­afbeelding 2026-12-16 om 11 54 27" src="https://github.com/user-attachments/assets/77bb6f2f-9dac-4314-8bc1-a0d0857ca20c" />
 
-
+Ik heb vandaag ook nog heel even in de les verder gekeken naar de lyrics opdracht en toen zei de docent dat we nog geen kleur mochten gebruiken dus uhm, heb ik de kleur weggehaald. De kleur die ik had uitgekozen paste toch niet bij de vibes van het liedje.
 
 
 
@@ -928,14 +928,51 @@ Uiteindelijk lukte het mij wel om de font aan te passen en te laten werken en to
 <img width="54" height="17" alt="Scherm­afbeelding 2026-12-17 om 19 11 04" src="https://github.com/user-attachments/assets/1e6eb65f-a2b6-4859-bd31-06b87c5f8dd4" />
 <img width="130" height="55" alt="Scherm­afbeelding 2026-12-17 om 19 02 36" src="https://github.com/user-attachments/assets/1a692055-12b6-4ab6-9d27-8fa811b613a5" />
 <img width="133" height="58" alt="Scherm­afbeelding 2026-12-17 om 19 01 16" src="https://github.com/user-attachments/assets/cc88b211-3f3c-4a05-8ac4-21eede20b3a3" />
+<img width="1269" height="597" alt="Scherm­afbeelding 2026-12-17 om 19 22 06" src="https://github.com/user-attachments/assets/7ea1b8ab-d6d1-4091-98e1-44d470d6b9e8" />
+<img width="1311" height="443" alt="Scherm­afbeelding 2026-12-17 om 19 19 52" src="https://github.com/user-attachments/assets/553a4eda-92be-4538-8094-5fc6793a538b" />
+<img width="490" height="435" alt="Scherm­afbeelding 2026-12-17 om 19 17 26" src="https://github.com/user-attachments/assets/452de7a3-9a74-48a3-94b6-32fad30b1322" />
+<img width="436" height="187" alt="Scherm­afbeelding 2026-12-17 om 19 13 53" src="https://github.com/user-attachments/assets/67bd36d7-c1c1-4c94-be77-76d133f8ad25" />
+<img width="350" height="156" alt="Scherm­afbeelding 2026-12-17 om 19 13 46" src="https://github.com/user-attachments/assets/00427355-39de-4ab3-95c1-3eb52128903d" />
 
 
 
+Oefening 2: Met transitions! heel eng
+Hier vanaf het begin moeite met de font te laten werken omdat ik bij de fontface iets fout had neergezet. Maar toen ik dat had gefixt had lukte het wel gewoon, gelukkig. Het transition gebeuren was niet moeilijk om te begrijpen. Voordat ik aan de slag ging met elke font, keek ik op die what can my font do website. Wat echt een hele handige, fijne website. Tweede font ging eigenlijk heel makkelijk en ik heb er niet echt moeite mee gehad om iets te doen met dit font. Wat ik wel had met deze opdracht was dat ik nergens de voorbeelden kon vinden die je na moest maken, dus heb ik naar de uitwerkingen gekeken en dat proberen na te maken (zonder naar de code van de uitwerkingen te kijken). Ik heb voor elke transitie een screenshot van before en after gemaakt, dus als het lijkt alsof ik veel screenshots heb voor 1 opdracht is dat de reden. Derde font werkte eerst niet omdat ik ipv woff2, ttf had staan, maar omdat ik dat eerst niet wist, had ik de tekst bij de transitie een kleur gegeven om te checken of het probleem niet daar zat (dat ik perongeluk iets had gesloopt bijvoorbeeld). Font 4, met de kaas, ging heel makkelijk en best wel snel. Ik snapte het hier bijna helemaal.
+
+<img width="137" height="67" alt="Scherm­afbeelding 2026-12-17 om 19 31 37" src="https://github.com/user-attachments/assets/6e010d25-c061-45c7-9989-56d7beb8ab2b" />
+<img width="144" height="71" alt="Scherm­afbeelding 2026-12-17 om 19 33 25" src="https://github.com/user-attachments/assets/ef91c0fb-2b6c-4764-98f0-a03f634c1d03" />
+<img width="131" height="37" alt="Scherm­afbeelding 2026-12-17 om 19 47 19" src="https://github.com/user-attachments/assets/3715deb1-9125-4e34-a583-1d0f6533a22c" />
+<img width="133" height="57" alt="Scherm­afbeelding 2026-12-17 om 19 46 47" src="https://github.com/user-attachments/assets/ee4432cc-d3ad-4821-a3ed-7b2a72a2509c" />
+<img width="128" height="51" alt="Scherm­afbeelding 2026-12-17 om 19 46 27" src="https://github.com/user-attachments/assets/13d92bda-3a3b-4e37-8277-8dd58f7a0f84" />
+
+<img width="135" height="59" alt="Scherm­afbeelding 2026-12-17 om 19 58 47" src="https://github.com/user-attachments/assets/1a9dd970-09d8-4ab6-9e28-89af2e8fac75" />
+<img width="101" height="39" alt="Scherm­afbeelding 2026-12-17 om 19 58 27" src="https://github.com/user-attachments/assets/3a63adcf-b4c4-4bc5-bc59-787ee392d6bd" />
+<img width="140" height="65" alt="Scherm­afbeelding 2026-12-17 om 19 51 47" src="https://github.com/user-attachments/assets/7d6fc725-bab2-492e-a7b4-0932b14ef60b" />
+<img width="127" height="42" alt="Scherm­afbeelding 2026-12-17 om 19 50 49" src="https://github.com/user-attachments/assets/72f0d3a7-e77d-41d0-8f40-875c622ec6c2" />
+<img width="143" height="76" alt="Scherm­afbeelding 2026-12-17 om 19 50 14" src="https://github.com/user-attachments/assets/273fa4d4-c96e-45b0-9d9f-0d5a71e74100" />
+<img width="119" height="31" alt="Scherm­afbeelding 2026-12-17 om 20 03 33" src="https://github.com/user-attachments/assets/fe8d8603-b7b1-4f66-abf9-9c77723fb61b" />
+<img width="128" height="54" alt="Scherm­afbeelding 2026-12-17 om 20 02 28" src="https://github.com/user-attachments/assets/915948e7-5057-4d71-bd09-0c42b2576d87" />
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-17 om 19 59 53" src="https://github.com/user-attachments/assets/4e051b6c-02f5-45d4-bad4-75a1275afb59" />
 
 
 
+Oefening 3: lastiger.
+Ik moest hier echt heel lang kijken en nadenken over hoe het moest. Bij het tweede font moest ik iets aanpassen in de code die je bij de eerste 'cadeau kreeg' en ik wist niet wat ik er neer moest zetten, toen ik dat eenmaal wist ging het makkelijker. Ik had wel meteen bij de eerste opdracht dat ik niet kon zien waar het in mijn code fout ging en toen ik naar de uitwerking keek was de code volgensmij helemaal hetzelfde. Dus ik snapte niet waar het fout ging. Maar later kwam ik erachter wat er fout ging alleen dat weet ik nu al niet meer (is een uur geleden), sorry. Misschien wordt het duidelijk uit de screenshots. Bij het laatste font wist ik echt niet hoe ik het zo moest krijgen als in het voorbeeld (voor mij dus de uitwerking). Hij werkte wel maar de hoedjes gingen niet 1 voor 1 van laag naar hoog naar boven. Dat je een soort trappetje kreeg. Dus daar heb ik uiteindelijk wel de code van de uitwerking gepakt en naar gekeken maar dat snap ik niet.
 
+<img width="133" height="62" alt="Scherm­afbeelding 2026-12-17 om 20 15 54" src="https://github.com/user-attachments/assets/5d4da22a-a956-4a25-9783-2b6af3e9799b" />
+<img width="140" height="50" alt="Scherm­afbeelding 2026-12-17 om 20 13 23" src="https://github.com/user-attachments/assets/12d1ab9a-54b8-4d2f-bd24-42629c3f7606" />
+<img width="137" height="70" alt="Scherm­afbeelding 2026-12-17 om 20 09 50" src="https://github.com/user-attachments/assets/e7a3dbdc-8f7c-4bb0-8e3c-f9a4d7586b3e" />
+<img width="126" height="52" alt="Scherm­afbeelding 2026-12-17 om 20 17 43" src="https://github.com/user-attachments/assets/94000e2b-bb4f-4161-ab8e-09b5c0273727" />
+<img width="133" height="62" alt="Scherm­afbeelding 2026-12-17 om 20 15 54" src="https://github.com/user-attachments/assets/9adfdc11-5b67-42e0-b57b-1fc6ea29cfab" />
+<img width="129" height="59" alt="Scherm­afbeelding 2026-12-17 om 20 38 50" src="https://github.com/user-attachments/assets/72290f8f-98de-43ca-83bf-26b5bf790b6f" />
+<img width="128" height="47" alt="Scherm­afbeelding 2026-12-17 om 20 24 55" src="https://github.com/user-attachments/assets/869ba73d-15ce-4f82-b7cc-01e6cd77141d" />
+<img width="120" height="34" alt="Scherm­afbeelding 2026-12-17 om 20 22 39" src="https://github.com/user-attachments/assets/702cad57-08d8-495c-87b7-315290bc26ad" />
+<img width="134" height="52" alt="Scherm­afbeelding 2026-12-17 om 20 40 48" src="https://github.com/user-attachments/assets/0884ad88-d2cb-4a86-8b2b-1fd60e894214" />
+<img width="122" height="52" alt="Scherm­afbeelding 2026-12-17 om 20 40 42" src="https://github.com/user-attachments/assets/d9923e05-ab9a-4f53-af02-237bf5d4ed99" />
+<img width="135" height="56" alt="Scherm­afbeelding 2026-12-17 om 20 39 42" src="https://github.com/user-attachments/assets/958335d8-fec3-42c6-9c4f-05e4fb3554ce" />
+<img width="115" height="46" alt="Scherm­afbeelding 2026-12-17 om 20 38 57" src="https://github.com/user-attachments/assets/18db822d-c31d-4de0-a41b-fb44688d8f5b" />
 
+Het ging niet slecht.
 
 Ik heb ook tussendoor, toen ik mij niet meer kon concentreren op het practicum, naar mijn website gekeken en een paar kleine dingen verbeterd. Ik had eerst de afbeeldingen in een volgorde gezet zodat de kleuren van de covers goed bij elkaar zouden passen en de overgang van kleur naar kleur goed zou gaan (niet een groot verschil in felheid van de kleur of de tint). Maar ik had in mijn hoofd dat er 2 elementen naar elkaar zouden staan op desktop, dus had ik van elke kleur een even aantal gekozen. Maar van sommige kleuren had ik maar twee (geel en paars) dus nu staan ze samen met een andere kleur. En bij paars clashte de donkerpaarse cover heel erg met de lichtroze die ernaast stond. Dus heb ik de donkerpaarse met de lichtpaarse verwisseld. En bij rood had ik 1 rode cover die meer oranjerood was en 1 die echt meer rood was en die oranjerode stond voor de echte rode, dus heb ik die verwisseld omdat oranje na rood komt en je dan beter de oranjerode cover neer kan zetten tussen de echte rode en oranje covers, voor een goede overgang.
 <img width="142" height="59" alt="Scherm­afbeelding 2026-12-17 om 20 20 21" src="https://github.com/user-attachments/assets/c0e5848b-1747-4cae-82e1-d5cc3623e6ef" />
