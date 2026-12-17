@@ -856,6 +856,46 @@ Ik heb ook de kleur van de border verandert, of in ieder geval ervoor gezorgd da
 <img width="143" height="72" alt="Scherm­afbeelding 2026-12-15 om 14 52 54" src="https://github.com/user-attachments/assets/8cf7ba21-e71f-4e50-8d98-dfb8673ac123" />
 <img width="144" height="74" alt="Scherm­afbeelding 2026-12-15 om 14 39 15" src="https://github.com/user-attachments/assets/f4e4c502-5380-43f9-a954-ad09733174a2" />
 
+Ik heb toch nog een beetje meer kleuren geprobeerd voor de border in light mode. Maar geen van de kleuren paste echt. Als ik ervoor kies om een andere kleur te kiezen voor de border, moet ik die kleur ook ergens anders in de site terug laten komen, anders is het gewoon een random kleur die ik kies. 
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-15 om 15 15 00" src="https://github.com/user-attachments/assets/8f08774c-8780-4d0e-911f-c5246a7f50f4" />
+<img width="143" height="68" alt="Scherm­afbeelding 2026-12-15 om 15 15 28" src="https://github.com/user-attachments/assets/a6e00fce-adef-4ad0-8142-8e7423acfa94" />
+
+Ook ben ik begonnen met de opdracht van de lyrics van het liedje in code bewerken. Ik heb een paar van mijn schetsen met elkaar gecombineerd en eigenlijk terwijl ik bezig was heb ik ook nog dingen verzonnen die ik kon doen met de tekst of met bepaalde woorden. Omdat terwijl ik bezig was, ik een beter beeld kreeg van wat ik wel en niet kon doen en hoe ik die dingen kon doen. Ik heb de website
+
+<img width="135" height="66" alt="Scherm­afbeelding 2026-12-15 om 21 08 43" src="https://github.com/user-attachments/assets/4b60c237-8fc7-4571-8997-815584f57f69" />
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-15 om 21 04 02" src="https://github.com/user-attachments/assets/b79e304d-2592-4738-8284-d0312da2cb21" />
+<img width="131" height="38" alt="Scherm­afbeelding 2026-12-15 om 20 43 58" src="https://github.com/user-attachments/assets/a6ab985a-bce9-40d1-9e0e-44e8d26a6146" />
+
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-15 om 17 28 34" src="https://github.com/user-attachments/assets/df7cd379-7669-43b4-839b-7b8f38c98b66" />
+<img width="68" height="58" alt="Scherm­afbeelding 2026-12-15 om 19 03 44" src="https://github.com/user-attachments/assets/ad2573b9-e9d2-4920-b785-03c305c58c2e" />
+<img width="143" height="72" alt="Scherm­afbeelding 2026-12-15 om 19 01 59" src="https://github.com/user-attachments/assets/8c45f4eb-057c-4c86-9116-f9f64380da0c" />
+<img width="142" height="743" alt="Scherm­afbeelding 2026-12-15 om 19 01 24" src="https://github.com/user-attachments/assets/aa588158-99fc-436b-8848-7507dff000c9" />
+
+
+
+
+
+
+
+<h2> Woensdag 16 December </h2>
+Vandaag ben ik verder gegaan met het proberen responsive (?) te maken van de header. Dit was een stuk moeilijker dan de grid (daar heeft een studentenassistent mij mee geholpen). Ik dacht dat ik het snapte, maar ik zat heel erg te zoeken naar waar ik nu een media query moest neerzetten om het responsive te maken. Ik heb eerst echt alles 5x gesloopt, en omdat er echt niet uitkwam heb ik weer hulp gevraagd aan die vriendin van mij. Die heeft mij geholpen en nu is de header wel responsive, alleen past niet alle tekst erop. Dus wil ik nog een goede manier vinden om dit probleem op te lossen.
+
+
+
+
+Check-out
+Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
+Grid met media queries zorgt ervoor dat je site het op elke device goed doet wat fijn is voor de bezoeker en het zorgt voor overzicht? fijne indeling? 
+Noem drie manieren om chaos in je ontwerp te voorkomen. Grid, witruimte, hierarchie
+Hoeveel gekkigheid moet er in je werk zitten?
+Genoeg dat het leuk is, maar niet te druk of onoverzichtelijk.
+
+<h2> Donderdag 17 December</h2>
+
+Ik heb vandaag het practicum variabele fonts gedaan.
+
+
+
 
 
 
