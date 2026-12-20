@@ -718,7 +718,7 @@ Alleen opende ik de site op mijn telefoon en deed de achtergrond het niet en was
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21" src="https://github.com/user-attachments/assets/f1c96c73-392c-4cc8-8781-aa2afedc9457" />
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 21 22 21 (1)" src="https://github.com/user-attachments/assets/e09173e8-1ea4-4e76-a789-7bab554cde56" />
 
-Ik heb de website naar een vriendin van mij doorgestuurd en toen zij hem op haar telefoon opende stond de grid wel goed. Het kan zijn dat haar scherm net iets groter is dan de mijne. Zij heeft een Iphone ... en ik heb een Samsung S22. Dit heb ik 2 screenshots van hoe de website eruit ziet op haar telefoon. Bij haar deed de achtergrond het ook niet, maar misschien is het net zoals bij mijn telefoon, dat je eerst op light of dark mode moet klikken. Wat niet heel handig is.
+Ik heb de website naar een vriendin van mij doorgestuurd en toen zij hem op haar telefoon opende stond de grid wel goed. Het kan zijn dat haar scherm net iets groter is dan de mijne. Zij heeft een Iphone 16e en ik heb een Samsung S22. Dit heb ik 2 screenshots van hoe de website eruit ziet op haar telefoon. Bij haar deed de achtergrond het ook niet, maar misschien is het net zoals bij mijn telefoon, dat je eerst op light of dark mode moet klikken. Wat niet heel handig is. (update: bij haar doet de achtergrond het alsnog niet, ook al je op dark of light mode klikt. Ik weet niet waarom).
 
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 22 11 40" src="https://github.com/user-attachments/assets/aa9ae836-1425-4195-89aa-25c44f7e6ba6" />
 <img width="73" height="160" alt="WhatsApp Image 2026-12-11 at 22 09 21" src="https://github.com/user-attachments/assets/d89a4fc9-bd1e-4134-b852-4e3642e2c2ee" />
@@ -855,6 +855,131 @@ Ik heb ook de kleur van de border verandert, of in ieder geval ervoor gezorgd da
 <img width="68" height="62" alt="Scherm­afbeelding 2026-12-15 om 14 53 04" src="https://github.com/user-attachments/assets/ddcaa62d-0da1-42b8-96e8-c79216abcb6d" />
 <img width="143" height="72" alt="Scherm­afbeelding 2026-12-15 om 14 52 54" src="https://github.com/user-attachments/assets/8cf7ba21-e71f-4e50-8d98-dfb8673ac123" />
 <img width="144" height="74" alt="Scherm­afbeelding 2026-12-15 om 14 39 15" src="https://github.com/user-attachments/assets/f4e4c502-5380-43f9-a954-ad09733174a2" />
+
+Ik heb toch nog een beetje meer kleuren geprobeerd voor de border in light mode. Maar geen van de kleuren paste echt. Als ik ervoor kies om een andere kleur te kiezen voor de border, moet ik die kleur ook ergens anders in de site terug laten komen, anders is het gewoon een random kleur die ik kies. 
+<img width="143" height="71" alt="Scherm­afbeelding 2026-12-15 om 15 15 00" src="https://github.com/user-attachments/assets/8f08774c-8780-4d0e-911f-c5246a7f50f4" />
+<img width="143" height="68" alt="Scherm­afbeelding 2026-12-15 om 15 15 28" src="https://github.com/user-attachments/assets/a6e00fce-adef-4ad0-8142-8e7423acfa94" />
+
+Ook ben ik begonnen met de opdracht van de lyrics van het liedje in code bewerken. Ik heb een paar van mijn schetsen met elkaar gecombineerd en eigenlijk terwijl ik bezig was heb ik ook nog dingen verzonnen die ik kon doen met de tekst of met bepaalde woorden. Omdat terwijl ik bezig was, ik een beter beeld kreeg van wat ik wel en niet kon doen en hoe ik die dingen kon doen. Ik heb deze website https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-underline-offset, voor alles gebruikt. En ik heb vooral gebruik van h1, h2, h3, h4, h5 gemaakt en p, en uiteindelijk ook div om verschillende woorden aan te spreken in de css. Maar ik moet nu denk ik iets van div class gaan gebruiken (wat ik eerder al heb geprobeerd vandaag, wat niet gelukt is), omdat er niet oneinding veel h. zijn. Of misschien dat first of child, nth of type (als ik het zo goed zeg) gebruiken maar ik weet nu nog niet hoe dat werkt.
+
+<img width="135" height="66" alt="Scherm­afbeelding 2026-12-15 om 21 08 43" src="https://github.com/user-attachments/assets/4b60c237-8fc7-4571-8997-815584f57f69" />
+<img width="143" height="70" alt="Scherm­afbeelding 2026-12-15 om 21 04 02" src="https://github.com/user-attachments/assets/b79e304d-2592-4738-8284-d0312da2cb21" />
+<img width="131" height="38" alt="Scherm­afbeelding 2026-12-15 om 20 43 58" src="https://github.com/user-attachments/assets/a6ab985a-bce9-40d1-9e0e-44e8d26a6146" />
+
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-15 om 17 28 34" src="https://github.com/user-attachments/assets/df7cd379-7669-43b4-839b-7b8f38c98b66" />
+<img width="68" height="58" alt="Scherm­afbeelding 2026-12-15 om 19 03 44" src="https://github.com/user-attachments/assets/ad2573b9-e9d2-4920-b785-03c305c58c2e" />
+<img width="143" height="72" alt="Scherm­afbeelding 2026-12-15 om 19 01 59" src="https://github.com/user-attachments/assets/8c45f4eb-057c-4c86-9116-f9f64380da0c" />
+<img width="142" height="743" alt="Scherm­afbeelding 2026-12-15 om 19 01 24" src="https://github.com/user-attachments/assets/aa588158-99fc-436b-8848-7507dff000c9" />
+<img width="325" height="414" alt="Scherm­afbeelding 2026-12-16 om 10 04 06" src="https://github.com/user-attachments/assets/13cfa10c-91a8-424b-93f6-e87762aa7a14" />
+<img width="131" height="60" alt="Scherm­afbeelding 2026-12-15 om 21 42 22" src="https://github.com/user-attachments/assets/66b0dc21-b663-4a52-8c71-f0729738dc86" />
+<img width="128" height="36" alt="Scherm­afbeelding 2026-12-15 om 21 40 48" src="https://github.com/user-attachments/assets/660dd97b-2e40-493b-91c3-58831c34de56" />
+<img width="126" height="44" alt="Scherm­afbeelding 2026-12-15 om 21 39 38" src="https://github.com/user-attachments/assets/e45ee2c2-c6aa-4d2b-8618-8c841073082d" />
+<img width="138" height="69" alt="Scherm­afbeelding 2026-12-15 om 21 38 11" src="https://github.com/user-attachments/assets/3809a898-5eaf-4191-b084-4c0b461f4281" />
+
+
+
+
+<h2> Woensdag 16 December </h2>
+Vandaag ben ik verder gegaan met het proberen responsive (?) te maken van de header. Dit was een stuk moeilijker dan de grid (daar heeft een studentenassistent mij mee geholpen). Ik dacht dat ik het snapte, maar ik zat heel erg te zoeken naar waar ik nu een media query moest neerzetten om het responsive te maken. Ik heb eerst echt alles 5x gesloopt, en omdat er echt niet uitkwam heb ik weer hulp gevraagd aan die vriendin van mij. Die heeft mij geholpen en nu is de header wel responsive, alleen past niet alle tekst erop. Dus wil ik nog een goede manier vinden om dit probleem op te lossen. Terwijl ik bezig was keek ik steeds na het committen op mijn telefoon en op mijn laptop of er iets gebeurde, of ik de code bij het juiste stukje css/element had neergezet maar er gebeurde het tegenovergestelde van wat ik wilde bereiken. De h1 werd opeens heel groot terwijl ik bezig was en ik kreeg hem maar niet kleiner, en ik was echt bang dat ik de code goed gesloopt had en ik durfde ook niet om hulp te vragen omdat, straks heb ik iets heel doms in die code gezet.
+
+<img width="144" height="74" alt="Scherm­afbeelding 2026-12-16 om 12 22 28" src="https://github.com/user-attachments/assets/00ac916a-5583-4eee-ab87-3c58ccae1737" />
+<img width="41" height="47" alt="Scherm­afbeelding 2026-12-16 om 12 00 41" src="https://github.com/user-attachments/assets/21ce7c97-0c4b-4294-8112-047b2c8072b3" />
+
+<img width="143" height="73" alt="Scherm­afbeelding 2026-12-16 om 12 05 51" src="https://github.com/user-attachments/assets/a65250b6-7a14-466e-9304-0b0d8a3d6c08" />
+
+<img width="73" height="159" alt="WhatsApp Image 2026-12-17 at 21 40 44" src="https://github.com/user-attachments/assets/18c548c2-c373-4d42-85a0-008ebfed711b" />
+<img width="73" height="159" alt="WhatsApp Image 2026-12-17 at 21 40 44 (1)" src="https://github.com/user-attachments/assets/e4adc0ba-dd25-4192-8f03-c2e50a397e98" />
+
+
+Ik heb ook wel meteen iets wat ik gisteren heb geleerd terwijl ik bezig was met aan die tekst werken in mijn website proberen te verwerken, ookal weet ik niet echt hoe ik het er mooi uit kan laten zien. De text-shadow toevoegen. Ik vind dat het wel een mooie manier is om de tekst nog beter leesbaar te maken, voor mij dan in ieder geval, het is een soort van border toevoegen aan de tekst maar dan ipv een strakke border is het een shadow, of meer een soort gloei. Ik heb gemerkt als ik door mijn wimpers kijk, ik de tekst beter kan lezen dan eerst. Alleen het ziet er nu heel rommelig uit nog en ik denk dat ik het aan nog meer elementen in de website toevoeg, het er beter uit zal zien. Met dit ook, niet te veel doen, anders wordt het too much en rommelig. Ik denk dat ik d.m.v. deze shadow ook de website meer kan laten lijken op dat soort van moodboard wat we moesten maken in, week 2?
+
+<img width="64" height="80" alt="Scherm­afbeelding 2026-12-16 om 11 54 27" src="https://github.com/user-attachments/assets/77bb6f2f-9dac-4314-8bc1-a0d0857ca20c" />
+
+Ik heb vandaag ook nog heel even in de les verder gekeken naar de lyrics opdracht en toen zei de docent dat we nog geen kleur mochten gebruiken dus uhm, heb ik de kleur weggehaald. De kleur die ik had uitgekozen paste toch niet bij de vibes van het liedje.
+
+
+
+Check-out
+Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
+Grid met media queries zorgt ervoor dat je site het op elke device goed doet wat fijn is voor de bezoeker en het zorgt voor overzicht? fijne indeling? 
+Noem drie manieren om chaos in je ontwerp te voorkomen. Grid, witruimte, hierarchie
+Hoeveel gekkigheid moet er in je werk zitten?
+Genoeg dat het leuk is, maar niet te druk of onoverzichtelijk.
+
+<h2> Donderdag 17 December</h2>
+
+Ik heb vandaag het practicum variabele fonts gedaan. Ik vind dat @fontface neerzetten nog best wel lastig dus had ik die uit de code van mijn website gepakt en daarna steeds aangepast, maar omdat ik dat deed ging het ook heel vaak fout omdat ik dan of iets was vergeten neer te zetten of weg te halen. Gelukkig ben ik er uiteindelijk wel uitgekomen. Dit zorgde alleen dat ik er echt 10x langer over heb gedaan dan ik normaal al zou doen en ik ben al langzamer dan gemiddeld omdat dit moeilijk is. Moet ik zeggen dat ik dit wel echt heel interessant en bijna....leuk? vind. 
+
+disclaimer: mijn concentratie bestond niet vandaag.
+
+fontface, als je goed kijkt zie je meteen al dat ik iets fout heb gedaan hier (ik heb regular erin staan en dan doet die hele variabele font het niet....en er staat bij alles een font-weight...). Ik heb het nog geprobeerd te fixen maar toen dacht ik dat het misschien verstandiger was om te laten staan uiteindelijk (foto 2)
+<img width="44" height="39" alt="Scherm­afbeelding 2026-12-17 om 18 38 42" src="https://github.com/user-attachments/assets/97bb450b-e323-4209-92ee-673b22ef701f" />
+<img width="38" height="18" alt="Scherm­afbeelding 2026-12-17 om 18 49 14" src="https://github.com/user-attachments/assets/623d8973-cc7a-41dc-9518-47fa74a6028f" />
+
+
+
+Oefening 1
+Uiteindelijk lukte het mij wel om de font aan te passen en te laten werken en toen ben ik begonnen aan de opdracht. Tweede font was meteen al lastiger. Ik wist niet dat font-variation-settings een ding was en probeerde alles te doen met font-weight en mijn hopes en dreams. En uiteindelijk had ik dus de font-variation-settings opgezocht en vroeg ik me af waar ik kon vinden welke "..." ik moest gebruiken en waarom ik die niet kon vinden op die website (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-emphasis). Terwijl op DLO stond bij de uitleg waar je het kon vinden. Daarom duurde dit iets langer en moest ik naar de uitwerking kijken omdat ik er gewoon niet uitkwam. Maar nu weet ik wel waar ik alles kan vinden en hoe het werkt. Toen kwam later ook nog het laatste font, met de palettes, waar ik ook echt niet uitkwam. Ik heb naar de uitwerking gekeken en toen proberen uit te vogelen wat er mis was met mijn code om zo alsnog te leren hoe ik met dit font kon werken. 
+
+<img width="137" height="68" alt="Scherm­afbeelding 2026-12-17 om 18 50 59" src="https://github.com/user-attachments/assets/3c154775-32a6-4124-9f56-95cbd64fef58" />
+<img width="135" height="57" alt="Scherm­afbeelding 2026-12-17 om 18 56 34" src="https://github.com/user-attachments/assets/fe2fbd34-c79f-4529-863d-34d92d9b84ed" />
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-17 om 18 53 33" src="https://github.com/user-attachments/assets/0ca93332-8000-424e-9d6c-2a5d2f5b8ab8" />
+<img width="107" height="21" alt="Scherm­afbeelding 2026-12-17 om 19 12 06" src="https://github.com/user-attachments/assets/fe86f5ca-12e0-4777-b1a2-8ca8c8aa4132" />
+<img width="54" height="17" alt="Scherm­afbeelding 2026-12-17 om 19 11 04" src="https://github.com/user-attachments/assets/1e6eb65f-a2b6-4859-bd31-06b87c5f8dd4" />
+<img width="130" height="55" alt="Scherm­afbeelding 2026-12-17 om 19 02 36" src="https://github.com/user-attachments/assets/1a692055-12b6-4ab6-9d27-8fa811b613a5" />
+<img width="133" height="58" alt="Scherm­afbeelding 2026-12-17 om 19 01 16" src="https://github.com/user-attachments/assets/cc88b211-3f3c-4a05-8ac4-21eede20b3a3" />
+<img width="1269" height="597" alt="Scherm­afbeelding 2026-12-17 om 19 22 06" src="https://github.com/user-attachments/assets/7ea1b8ab-d6d1-4091-98e1-44d470d6b9e8" />
+<img width="1311" height="443" alt="Scherm­afbeelding 2026-12-17 om 19 19 52" src="https://github.com/user-attachments/assets/553a4eda-92be-4538-8094-5fc6793a538b" />
+<img width="490" height="435" alt="Scherm­afbeelding 2026-12-17 om 19 17 26" src="https://github.com/user-attachments/assets/452de7a3-9a74-48a3-94b6-32fad30b1322" />
+<img width="436" height="187" alt="Scherm­afbeelding 2026-12-17 om 19 13 53" src="https://github.com/user-attachments/assets/67bd36d7-c1c1-4c94-be77-76d133f8ad25" />
+<img width="350" height="156" alt="Scherm­afbeelding 2026-12-17 om 19 13 46" src="https://github.com/user-attachments/assets/00427355-39de-4ab3-95c1-3eb52128903d" />
+
+
+
+Oefening 2: Met transitions! heel eng
+Hier vanaf het begin moeite met de font te laten werken omdat ik bij de fontface iets fout had neergezet. Maar toen ik dat had gefixt had lukte het wel gewoon, gelukkig. Het transition gebeuren was niet moeilijk om te begrijpen. Voordat ik aan de slag ging met elke font, keek ik op die what can my font do website. Wat echt een hele handige, fijne website. Tweede font ging eigenlijk heel makkelijk en ik heb er niet echt moeite mee gehad om iets te doen met dit font. Wat ik wel had met deze opdracht was dat ik nergens de voorbeelden kon vinden die je na moest maken, dus heb ik naar de uitwerkingen gekeken en dat proberen na te maken (zonder naar de code van de uitwerkingen te kijken). Ik heb voor elke transitie een screenshot van before en after gemaakt, dus als het lijkt alsof ik veel screenshots heb voor 1 opdracht is dat de reden. Derde font werkte eerst niet omdat ik ipv woff2, ttf had staan, maar omdat ik dat eerst niet wist, had ik de tekst bij de transitie een kleur gegeven om te checken of het probleem niet daar zat (dat ik perongeluk iets had gesloopt bijvoorbeeld). Font 4, met de kaas, ging heel makkelijk en best wel snel. Ik snapte het hier bijna helemaal.
+
+<img width="137" height="67" alt="Scherm­afbeelding 2026-12-17 om 19 31 37" src="https://github.com/user-attachments/assets/6e010d25-c061-45c7-9989-56d7beb8ab2b" />
+<img width="144" height="71" alt="Scherm­afbeelding 2026-12-17 om 19 33 25" src="https://github.com/user-attachments/assets/ef91c0fb-2b6c-4764-98f0-a03f634c1d03" />
+<img width="131" height="37" alt="Scherm­afbeelding 2026-12-17 om 19 47 19" src="https://github.com/user-attachments/assets/3715deb1-9125-4e34-a583-1d0f6533a22c" />
+<img width="133" height="57" alt="Scherm­afbeelding 2026-12-17 om 19 46 47" src="https://github.com/user-attachments/assets/ee4432cc-d3ad-4821-a3ed-7b2a72a2509c" />
+<img width="128" height="51" alt="Scherm­afbeelding 2026-12-17 om 19 46 27" src="https://github.com/user-attachments/assets/13d92bda-3a3b-4e37-8277-8dd58f7a0f84" />
+
+<img width="135" height="59" alt="Scherm­afbeelding 2026-12-17 om 19 58 47" src="https://github.com/user-attachments/assets/1a9dd970-09d8-4ab6-9e28-89af2e8fac75" />
+<img width="101" height="39" alt="Scherm­afbeelding 2026-12-17 om 19 58 27" src="https://github.com/user-attachments/assets/3a63adcf-b4c4-4bc5-bc59-787ee392d6bd" />
+<img width="140" height="65" alt="Scherm­afbeelding 2026-12-17 om 19 51 47" src="https://github.com/user-attachments/assets/7d6fc725-bab2-492e-a7b4-0932b14ef60b" />
+<img width="127" height="42" alt="Scherm­afbeelding 2026-12-17 om 19 50 49" src="https://github.com/user-attachments/assets/72f0d3a7-e77d-41d0-8f40-875c622ec6c2" />
+<img width="143" height="76" alt="Scherm­afbeelding 2026-12-17 om 19 50 14" src="https://github.com/user-attachments/assets/273fa4d4-c96e-45b0-9d9f-0d5a71e74100" />
+<img width="119" height="31" alt="Scherm­afbeelding 2026-12-17 om 20 03 33" src="https://github.com/user-attachments/assets/fe8d8603-b7b1-4f66-abf9-9c77723fb61b" />
+<img width="128" height="54" alt="Scherm­afbeelding 2026-12-17 om 20 02 28" src="https://github.com/user-attachments/assets/915948e7-5057-4d71-bd09-0c42b2576d87" />
+<img width="143" height="75" alt="Scherm­afbeelding 2026-12-17 om 19 59 53" src="https://github.com/user-attachments/assets/4e051b6c-02f5-45d4-bad4-75a1275afb59" />
+
+
+
+Oefening 3: lastiger.
+Ik moest hier echt heel lang kijken en nadenken over hoe het moest. Bij het tweede font moest ik iets aanpassen in de code die je bij de eerste 'cadeau kreeg' en ik wist niet wat ik er neer moest zetten, toen ik dat eenmaal wist ging het makkelijker. Ik had wel meteen bij de eerste opdracht dat ik niet kon zien waar het in mijn code fout ging en toen ik naar de uitwerking keek was de code volgensmij helemaal hetzelfde. Dus ik snapte niet waar het fout ging. Maar later kwam ik erachter wat er fout ging alleen dat weet ik nu al niet meer (is een uur geleden), sorry. Misschien wordt het duidelijk uit de screenshots. Bij het laatste font wist ik echt niet hoe ik het zo moest krijgen als in het voorbeeld (voor mij dus de uitwerking). Hij werkte wel maar de hoedjes gingen niet 1 voor 1 van laag naar hoog naar boven. Dat je een soort trappetje kreeg. Dus daar heb ik uiteindelijk wel de code van de uitwerking gepakt en naar gekeken maar dat snap ik niet.
+
+<img width="133" height="62" alt="Scherm­afbeelding 2026-12-17 om 20 15 54" src="https://github.com/user-attachments/assets/5d4da22a-a956-4a25-9783-2b6af3e9799b" />
+<img width="140" height="50" alt="Scherm­afbeelding 2026-12-17 om 20 13 23" src="https://github.com/user-attachments/assets/12d1ab9a-54b8-4d2f-bd24-42629c3f7606" />
+<img width="137" height="70" alt="Scherm­afbeelding 2026-12-17 om 20 09 50" src="https://github.com/user-attachments/assets/e7a3dbdc-8f7c-4bb0-8e3c-f9a4d7586b3e" />
+<img width="126" height="52" alt="Scherm­afbeelding 2026-12-17 om 20 17 43" src="https://github.com/user-attachments/assets/94000e2b-bb4f-4161-ab8e-09b5c0273727" />
+<img width="133" height="62" alt="Scherm­afbeelding 2026-12-17 om 20 15 54" src="https://github.com/user-attachments/assets/9adfdc11-5b67-42e0-b57b-1fc6ea29cfab" />
+<img width="129" height="59" alt="Scherm­afbeelding 2026-12-17 om 20 38 50" src="https://github.com/user-attachments/assets/72290f8f-98de-43ca-83bf-26b5bf790b6f" />
+<img width="128" height="47" alt="Scherm­afbeelding 2026-12-17 om 20 24 55" src="https://github.com/user-attachments/assets/869ba73d-15ce-4f82-b7cc-01e6cd77141d" />
+<img width="120" height="34" alt="Scherm­afbeelding 2026-12-17 om 20 22 39" src="https://github.com/user-attachments/assets/702cad57-08d8-495c-87b7-315290bc26ad" />
+<img width="134" height="52" alt="Scherm­afbeelding 2026-12-17 om 20 40 48" src="https://github.com/user-attachments/assets/0884ad88-d2cb-4a86-8b2b-1fd60e894214" />
+<img width="122" height="52" alt="Scherm­afbeelding 2026-12-17 om 20 40 42" src="https://github.com/user-attachments/assets/d9923e05-ab9a-4f53-af02-237bf5d4ed99" />
+<img width="135" height="56" alt="Scherm­afbeelding 2026-12-17 om 20 39 42" src="https://github.com/user-attachments/assets/958335d8-fec3-42c6-9c4f-05e4fb3554ce" />
+<img width="115" height="46" alt="Scherm­afbeelding 2026-12-17 om 20 38 57" src="https://github.com/user-attachments/assets/18db822d-c31d-4de0-a41b-fb44688d8f5b" />
+
+Het ging niet slecht.
+
+Ik heb ook tussendoor, toen ik mij niet meer kon concentreren op het practicum, naar mijn website gekeken en een paar kleine dingen verbeterd. Ik had eerst de afbeeldingen in een volgorde gezet zodat de kleuren van de covers goed bij elkaar zouden passen en de overgang van kleur naar kleur goed zou gaan (niet een groot verschil in felheid van de kleur of de tint). Maar ik had in mijn hoofd dat er 2 elementen naar elkaar zouden staan op desktop, dus had ik van elke kleur een even aantal gekozen. Maar van sommige kleuren had ik maar twee (geel en paars) dus nu staan ze samen met een andere kleur. En bij paars clashte de donkerpaarse cover heel erg met de lichtroze die ernaast stond. Dus heb ik de donkerpaarse met de lichtpaarse verwisseld. En bij rood had ik 1 rode cover die meer oranjerood was en 1 die echt meer rood was en die oranjerode stond voor de echte rode, dus heb ik die verwisseld omdat oranje na rood komt en je dan beter de oranjerode cover neer kan zetten tussen de echte rode en oranje covers, voor een goede overgang.
+<img width="142" height="59" alt="Scherm­afbeelding 2026-12-17 om 20 20 21" src="https://github.com/user-attachments/assets/c0e5848b-1747-4cae-82e1-d5cc3623e6ef" />
+<img width="141" height="75" alt="Scherm­afbeelding 2026-12-17 om 20 18 51" src="https://github.com/user-attachments/assets/8ca05678-c6de-495c-a690-e151d116da08" />
+
+
+
 
 
 
