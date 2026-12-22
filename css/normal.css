@@ -122,8 +122,8 @@ MARK: List
 
 li {
   display: flex;
-  flex-direction: right;
-  justify-content: space-evenly;
+  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
   list-style: none;
   margin: 0;
@@ -131,10 +131,12 @@ li {
 
   @media (min-width: 450px) {
     justify-content: space-between;
+    flex-direction: right;
   }
 
   @media (min-width: 1000px) {
     justify-content: space-between;
+    flex-direction: right;
   }
 }
 
@@ -167,8 +169,8 @@ nav ul a {
   padding: 5px 8px;
   background-color: var(--mainbackground);
   color: var(--color);
-  text-decoration: none; /* haalt de streepjes onder de linkjes weg */
-  border-radius: 8px; /* maakt de hoekjes van de boxen rond */
+  text-decoration: none;
+  border-radius: 8px;
 
   /*media (min-width: 1080px) {}*/
 }
