@@ -122,21 +122,19 @@ MARK: List
 
 li {
   display: flex;
-  flex-direction: column;
+  flex-direction: right;
   justify-content: space-evenly;
   align-items: center;
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: auto;
 
   @media (min-width: 450px) {
     justify-content: space-between;
-    flex-direction: column;
   }
 
   @media (min-width: 1000px) {
     justify-content: space-between;
-    flex-direction: column;
   }
 }
 
@@ -166,7 +164,7 @@ nav ul {
 nav ul a {
   display: inline-block; /* zorgt ervoor dat de linkjes een box worden ipv alleen de tekst en alles op 1 regel blijft */
   flex-wrap: wrap;
-  padding: 10px 16px;
+  padding: 5px 8px;
   background-color: var(--mainbackground);
   color: var(--color);
   text-decoration: none; /* haalt de streepjes onder de linkjes weg */
