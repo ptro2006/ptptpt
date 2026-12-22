@@ -64,7 +64,11 @@ img {
   height: auto;
   padding: 0px;
   justify-self: center;
-  box-shadow: #ffffff 0px 0px 0px 1px, #ffffff 0px 0px 0px 2px, #b37dff 0px 0px 0px 4px, #b37dff 0px 0px 0px 6px;
+  box-shadow:
+    #ffffff 0px 0px 0px 1px,
+    #ffffff 0px 0px 0px 2px,
+    #b37dff 0px 0px 0px 4px,
+    #b37dff 0px 0px 0px 6px;
 }
 
 body {
@@ -96,8 +100,7 @@ article {
   height: auto;
   border-radius: 10px;
   gap: 1.5em;
-  text-shadow:
-    0 0 0.2em rgb(128, 0, 255);
+  text-shadow: 0 0 0.2em rgb(128, 0, 255);
 }
 
 section {
@@ -310,7 +313,6 @@ textarea:valid:focus {
 /*********************************
  * MARK: Pixel corner 
  ********************************/
-
 
 /*
 .pixel {
