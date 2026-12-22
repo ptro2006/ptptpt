@@ -108,6 +108,7 @@ section {
   justify-content: left;
   flex-direction: column;
   min-width: 10em;
+  text-shadow: 0 0 0.3em rgb(128, 0, 255);
 }
 
 /********** 
@@ -181,7 +182,7 @@ main {
   display: grid;
   justify-content: center;
   grid-template-columns: 1fr;
-  gap: 5em;
+  gap: 4em 3em;
 
   @media (min-width: 450px) {
     grid-template-columns: 1fr 1fr;
@@ -194,8 +195,23 @@ main {
 
 h1 {
   font-size: 2em;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+
   /*stroke: 1px;
   stroke-color: white;  is lijn om letters heen ? */
+
+  @media (min-width: 450px) {
+    font-size: 2em;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  @media (min-width: 1000px) {
+    font-size: 3em;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
 }
 
 h2 {
@@ -206,23 +222,6 @@ p {
   text-wrap: wrap;
   padding: 0.1em;
 }
-
-/**************************
-* MARK: Section ...
-**************************/
-
-.jacquard-24-charted-regular {
-  font-family: "Jacquard 24 Charted", system-ui;
-  font-weight: 400;
-  font-style: normal;
-}
-
-/*@media screen {
-  img {
-    width: 90vw;
-  }
-}
-
 
 /**********************
 * MARK: Form 
