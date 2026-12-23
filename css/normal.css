@@ -250,6 +250,16 @@ p {
 * MARK: Form 
 **********************/
 
+.contact-form {
+  display: grid;
+  justify-content: center;
+  margin: 10px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 50em;
+  background-color: #350179;
+}
+
 textarea {
   field-sizing: content;
   min-height: 5em;
@@ -333,7 +343,7 @@ textarea:valid:focus {
 }
 
 /*********************************
- * MARK: Pixel corner 
+ * MARK: Pixel corner sections
  ********************************/
 
 /*
