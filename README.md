@@ -979,9 +979,35 @@ Ik heb ook tussendoor, toen ik mij niet meer kon concentreren op het practicum, 
 <img width="141" height="75" alt="Scherm­afbeelding 2026-12-17 om 20 18 51" src="https://github.com/user-attachments/assets/8ca05678-c6de-495c-a690-e151d116da08" />
 
 
-<h2> Zondag 22 December </h2>
+<h2> Zondag 20 December </h2>
 
 Ik probeerde een oplossing te vinden voor de border, ik kon maar geen goede borderkleur uitzoeken die niet clashte met de kleuren van alle covers en met de achtergrond. Ik heb nog best wat kleuren geprobeerd vandaag. Uiteindelijk ben ik op het idee gekomen om een border met meerdere randen, de eerste rand die daadwerkelijk om de covers heenzit is wit (= neutraal) en degene eromheen is paars (licht genoeg dat het past bij de achtergrondkleur van de light mode en donker genoeg dat het past bij de kleur van de tekst op dark mode en niet clasht met de achtergrondkleur van de dark mode). Ik wist zelf niet hoe ik dit moest doen, maar ik wist nog dat ik dit vorig jaar ook heb gedaan bij wijzer op het web dus heb ik het mirobord van dit blok opgezocht om de bron te kunnen vinden die ik toen heb gebruikt ervoor. Dit is de bron voor de border met meerdere randen (of kleuren): https://getcssscan.com/css-box-shadow-examples. Ik heb de nu de code van #61 gebruikt.
+
+
+<h2> Dinsdag 22 December </h2>
+Ik heb vandaag de ......
+
+<h2> Woensdag 23 December </h2>
+
+Vandaag de form aangepast: in het midden gezet in de footer en ook een pixelborder gegeven (form heb ik een class gegeven en in css die class aangesproken, net zoals bij de articles). Ik heb ook nog de form een gradient achtergrond gegeven, maar ik weet niet of ik ze wil houden nu, want ik weet niet zeker of het goed past. Ik heb nog een keer de borderkleur aangepast en met de text-shadows en textkleuren gespeeld en nu weet ik nog minder goed wat ik wil. Terwijl ik bezig was met de textkleur en textshadow deed ik wel de hele tijd de door-je-wimpers-heen-kijken-is-het-leesbaar test, en daarom weet ik nu niet meer wat ik wil. De tekst op de dark mode is lichtpaars maar ik had het bij de form heel even snel wit gemaakt toen ik bezig was met de textshadow en ik vond het opeens mooier staan en misschien makkelijker te lezen maar ik weet niet of het handig is als ik nu alles verander. Of dat het lichtpaarse wel beter staat. Daarom stop ik nu heel even, morgen nog een dag (of daarna).
+
+Ik heb de titel van de website aangepast naar 'Row's playlist', Row is 1 van mijn bijnamen en ik heb voor de website een paar van mijn favoriete liedjes (de meeste waarvan de tekst een mooie betekenis heeft) uitgekozen voor op de website. Mijn playlist. Mijn idee is ook om in de korte intro dinges (eerste grid onderdeel) een link naar 1 van mijn playlists neer te zetten. 
+
+Ik had de pixel image die ik had gemaakt ook nog verbeterd, ik had eerst veel witruimte om het plaatje heen en dat heb ik nu dus geminimaliseerd. Ik heb Liz een tijdje geleden om hulp gevraagd hiermee en die had een tutorial gestuurd, en die heb ik gebruikt om dus de witruimte te verminderen om het plaatje heen. Ik ga hem ergens binnenkort hopelijk op de website zetten. Ik heb een idee voor waar maar ik weet niet zeker of dat goed komt.
+
+<img width="128" height="71" alt="Scherm­afbeelding 2026-12-23 om 21 11 50" src="https://github.com/user-attachments/assets/eda4f7af-a5b0-4bf4-9da2-d6a24c05a88e" />
+
+Ik heb met de gradient heel erg moeten zoeken. Ik was eerst van plan om eigenlijk op de dark en lightmode de gradient hetzelfde te houden maar voor dark mode leek het mij wel mooi om geel bij de gradient te doen (geel en paars complementaire kleuren.. mijn favoriete kleurencombinatie). En bij de lightmode zou dat gele TE licht zijn, en zou de tekst helemaal wegvallen, ik heb het gecheckt.
+Ik heb dus de gradient ook dat light-dark stukje code gegeven, en eerst deed het het niet maar nadat ik de procenten weg had gehaald. Ik was eerst bang dat het misschien niet kon maar ik dacht, ik blijf het toch proberen.
+
+
+Ik heb bij de form ook nog tekst bovenin gezet, want de form zelf onderaan vond ik een beetje random. Als bezoeker weet je dan ook niet wat je ermee moet. Ik ben dus van plan om de website in het Engels te doen helemaal, omdat ik het eigenlijk ook wil delen met wat online vrienden van mij die alleen Engels spreken en zo kunnen ook meer mensen bij de website? Er staat wel .nl bij de website, ik weet niet of dit uitmaakt.......
+
+
+
+Pietie lightstick concert nog niet geweest.?
+
+
 
 
 
