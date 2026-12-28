@@ -77,6 +77,11 @@ img {
     #b37dff 0px 0px 0px 8px;
 }
 
+.pietie {
+  box-shadow: none;
+  justify-content: left;
+}
+
 body {
   margin: 0;
   font-family: "BitcountSingle", system-ui;
@@ -246,7 +251,7 @@ h2 {
 }
 
 h2::nth-last-child {
-color: white;
+  color: white;
 }
 
 h3 {
@@ -335,7 +340,6 @@ button {
 
 button:hover {
   background-color: light-dark(#ed2aff, #9a5fff);
-  
 }
 
 input:focus,
