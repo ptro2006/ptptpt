@@ -80,7 +80,6 @@ img {
 .pietie {
   box-shadow: none;
   justify-content: left;
-  
 }
 
 body {
@@ -230,9 +229,9 @@ main {
 }
 
 h1 {
-  font-size: 1em;
+  font-size: 1.5em;
   writing-mode: vertical-rl;
-  text-orientation: mixed;
+  text-orientation: upright;
 
   @media (min-width: 450px) {
     font-size: 2em;
