@@ -43,6 +43,7 @@ html {
   --gradienttwo: #f15bff92;
   --gradientthree: #ffed9291;
   --gradientfour: #9e63fda1;
+  --textshadow: rgb(128, 0, 255);
 }
 
 html:has([value="light"]:checked) {
@@ -105,7 +106,7 @@ article {
   height: auto;
   border-radius: 10px;
   gap: 1.5em;
-  text-shadow: 0 0 0.2em rgb(128, 0, 255);
+  /*text-shadow: 0 0 0.2em rgb(128, 0, 255);*/
 }
 
 section::first-child {
@@ -119,7 +120,7 @@ section {
   justify-content: left;
   flex-direction: column;
   min-width: 10em;
-  text-shadow: 0 0 0.3em rgb(128, 0, 255);
+  /*text-shadow: 0 0 0.3em rgb(128, 0, 255);*/
 }
 
 /********** 
@@ -223,12 +224,9 @@ main {
 }
 
 h1 {
-  font-size: 2em;
+  font-size: 1em;
   writing-mode: vertical-rl;
   text-orientation: mixed;
-
-  /*stroke: 1px;
-  stroke-color: white;  is lijn om letters heen ? */
 
   @media (min-width: 450px) {
     font-size: 2em;
@@ -249,8 +247,8 @@ h2 {
 
 h3 {
   font-size: 1.5em;
-  color: white;
-  text-shadow: 0 0 0.2em rgb(128, 0, 255);
+  color: var(--color);
+  /*text-shadow: 0 0 0.2em rgb(128, 0, 255); */
 }
 
 p {
