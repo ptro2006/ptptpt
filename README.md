@@ -1005,6 +1005,25 @@ Ik heb bij de form ook nog tekst bovenin gezet, want de form zelf onderaan vond 
 
 
 
+
+<h2> Maandag 28 December </h2>
+
+Vandaag heb ik weer opnieuw gekeken naar de gradient van de form, kleuren van de text-shadow en de andere dingen die ik nog wilde toevoegen aan de website. Ik heb eerst geprobeerd het eerste article de eerste rij van de grid in te laten nemen...wat mij niet is gelukt. Dus heb ik Thanja (IT friend) om hulp gevraagd en nu is het wel gelukt.
+
+Ik heb om eerst op de 'belangrijke' dingen te focussen even de text-shadow uitgezet (met /*) omdat het heel afleidend was (ik wilde steeds dat veranderen tot ik er blij mee was i.p.v. dingen doe die ik al een tijdje aan het uitstellen was). Ik heb nog een keer naar de gradient van de darkmode gekeken, die is prima. Ik ben het alleen nog niet eens met de kleur van de button. Ik heb nog wit geprobeerd, maar toen zag je de witte tekst op de knop niet meer (waarvan ik niet weet of ik de kleur kan veranderen want het lettertype is ook anders en ik dacht ja misschien kan ik dat niet veranderen). Maar omdat dit geen voorrang heeft, laat ik het voor nu even.
+
+Ik heb ook meer content voor op de website geschreven / verzameld. Foto's van concerten van de artiest of van het scherm met de naam van de artiest en tour er op. En 1 uitzondering waar een vriendin en ik een foto hadden gemaakt van onze lightsticks in Barcelona tijdens Music Bank (waar ik o.a. ATEEZ heb gezien). Ik heb ook bedacht wat ik neer ga zetten bij een liedje van een artiest die ik nog niet live heb gezien.
+
+Ik heb ook nog een keer op mijn website van WOHW gekeken omdat ik daar een collapsible (?) had gemaakt en dat weer wilde doen. Maar ik wist niet meer hoe dus hoopte ik dat ik het daar kon vinden maar helaas niet. Daarna heb ik op een bestaande website gekeken met een collapsible en daar op inspect gedrukt maar ik weet niet genoeg van code om daar uit te halen hoe je zo'n ding kan maken helaas. En ik was ook de naam ervan vergeten dus goed opzoeken kon ik het ook niet. Heb uiteindelijk aan Thanja gevraagd hoe het het en of het mogelijk is en dan ben ik van plan om nu zelf nog verder te gaan googlen erover.
+
+Ik heb ook nog een soort van inleiding geschreven voor de pagina. Wat ik opzich ook onderaan de pagina kan zetten.
+
+Ik heb vandaag vooral veel kleine dingen gedaan.
+
+
+
+
+
 Pietie lightstick concert nog niet geweest.?
 
 
