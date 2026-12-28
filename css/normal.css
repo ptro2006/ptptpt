@@ -245,6 +245,10 @@ h2 {
   text-wrap: wrap;
 }
 
+h2::nth-last-child {
+color: white;
+}
+
 h3 {
   font-size: 1.5em;
   color: var(--color);
@@ -331,6 +335,7 @@ button {
 
 button:hover {
   background-color: light-dark(#ed2aff, #9a5fff);
+  
 }
 
 input:focus,
@@ -343,7 +348,7 @@ button:focus {
 input:hover,
 textarea:hover,
 button:hover {
-  outline: 2px dotted whitesmoke;
+  outline: 2px solid whitesmoke;
   outline-offset: 0.2em;
 }
 
