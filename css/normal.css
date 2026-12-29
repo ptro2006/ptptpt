@@ -139,14 +139,25 @@ section {
 MARK: Collapsible
 ************************/
 
-summary {
-  margin: 1em;
+details {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
 }
+
+
 
 span {
   padding: 1em;
   font-size: 1em;
   justify-content: left;
+  grid-row-start: -1;
+  grid-row-end: -1;
+}
+
+.withlekkie {
+  padding: .5em;
+  grid-row-start: 1;
+  grid-row-end: 1;
 }
 
 
