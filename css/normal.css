@@ -36,7 +36,7 @@
 
 html {
   color-scheme: light dark;
-  --color: light-dark(#fffefe, #c297ff);
+  --color: light-dark(#fffefe, #e9e9e9);
   --mainbackground: light-dark(#e2c9ff, #27005a);
   --bordercolor: light-dark(#000000, #c297ff);
   --gradientone: #7f4dffa1;
@@ -140,24 +140,21 @@ MARK: Collapsible
 ************************/
 
 details {
-  display: grid;
-  grid-template-rows: 1fr 1fr;
+  font-size:1.2em;
+  justify-content: center;
+  padding-top: .5em;
 }
-
-
 
 span {
   padding: 1em;
   font-size: 1em;
   justify-content: left;
-  grid-row-start: -1;
-  grid-row-end: -1;
 }
 
 .withlekkie {
-  padding: .5em;
-  grid-row-start: 1;
-  grid-row-end: 1;
+  padding-top: .5em;
+  box-shadow: none;
+  justify-content: center;
 }
 
 
