@@ -80,16 +80,19 @@ img {
 .pietie {
   box-shadow: none;
   justify-content: left;
-  width: 150px;
+  width: 100px;
   height: auto;
   animation: pietie 6.7s linear infinite;
 }
 
 @keyframes pietie {
-  from{transform: rotate(0deg);}
-  to {transform: rotate(360deg);}
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
-
 
 body {
   margin: 0;
@@ -130,6 +133,22 @@ section {
   min-width: 10em;
   /*text-shadow: 0 0 0.3em rgb(128, 0, 255);*/
 }
+
+
+/************************
+MARK: Collapsible
+************************/
+
+summary {
+  margin: 1em;
+}
+
+span {
+  padding: 1em;
+  font-size: 1em;
+  justify-content: left;
+}
+
 
 /********** 
 MARK: List 
