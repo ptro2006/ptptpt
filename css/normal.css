@@ -80,7 +80,16 @@ img {
 .pietie {
   box-shadow: none;
   justify-content: left;
+  width: 150px;
+  height: auto;
+  animation: pietie 6.7s linear infinite;
 }
+
+@keyframes pietie {
+  from{transform: rotate(0deg);}
+  to {transform: rotate(360deg);}
+}
+
 
 body {
   margin: 0;
@@ -100,11 +109,10 @@ MARK:  article en section - voor de album covers
 
 article {
   display: grid;
-  flex-direction: right;
-  align-items: center;
+  align-items: start;
   color: var(--color);
   background-color: var(--mainbackground);
-  padding: 1em;
+  padding: 2em;
   margin: 1em;
   width: auto;
   max-width: 40em;
@@ -112,11 +120,6 @@ article {
   border-radius: 10px;
   gap: 1.5em;
   /*text-shadow: 0 0 0.2em rgb(128, 0, 255);*/
-}
-
-section::first-child {
-  grid-column-start: 1;
-  grid-column-end: -1;
 }
 
 section {
@@ -138,8 +141,6 @@ li {
   justify-content: space-between;
   align-items: center;
   list-style: none;
-  margin: 0;
-  padding: auto;
 
   @media (min-width: 450px) {
     justify-content: space-between;
@@ -226,6 +227,12 @@ main {
   @media (min-width: 1000px) {
     grid-template-columns: 1fr 1fr 1fr;
   }
+}
+
+main > :first-child {
+  grid-column: 1 / -1;
+  max-width: none;
+  margin-bottom: -2em;
 }
 
 h1 {
