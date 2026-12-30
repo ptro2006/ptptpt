@@ -125,6 +125,21 @@ article {
   /*text-shadow: 0 0 0.2em rgb(128, 0, 255);*/
 }
 
+article.pixel {
+  grid-template-rows: auto 1fr auto;
+  text-align: center;
+}
+
+article.pixel h2 {
+  line-height: 1.2;
+  min-block-size: 2lh;
+}
+
+article.pixel p {
+  line-height: 1.4;
+  min-block-size: 5lh;
+}
+
 section {
   color: white;
   display: flex;
@@ -134,15 +149,14 @@ section {
   /*text-shadow: 0 0 0.3em rgb(128, 0, 255);*/
 }
 
-
 /************************
 MARK: Collapsible
 ************************/
 
 details {
-  font-size:1.2em;
+  font-size: 1.2em;
   justify-content: center;
-  padding-top: .5em;
+  padding-top: 0.5em;
 }
 
 span {
@@ -152,11 +166,11 @@ span {
 }
 
 .concert {
-  padding-top: .5em;
+  padding: 0.5em;
   box-shadow: none;
+  display: block;
   justify-content: center;
 }
-
 
 /********** 
 MARK: List 
@@ -244,6 +258,7 @@ main {
   width: 100%;
   display: grid;
   justify-content: center;
+  align-items: start;
   grid-template-columns: 1fr;
   gap: 4em 3em;
 
